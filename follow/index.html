@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Follow Narra</title>
+<style>
+  :root { color-scheme: dark; }
+  body { box-sizing: border-box; margin: 0;min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #0d0b2b; color: #e9e6ff; font-family: system-ui, sans-serif; text-align: center; padding: 16px; }
+  main { width: 100%; max-width: 360px; }
+  h1 { font-weight: 500; letter-spacing: .06em; margin: 0 0 8px; }
+  p { color: #b9b3e6; margin: 0 0 24px; line-height: 1.6; }
+  .link { display: block; margin: 12px 0; padding: 15px; border: 1px solid #5b52a8; border-radius: 28px;
+          color: #e9e6ff; text-decoration: none; }
+  .link:hover, .link:focus-visible { background: #8b7cf0; color: #14113a; }
+  nav { margin-top: 28px; font-size: 14px; }
+  nav a { color: #b9a8ff; margin: 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Follow Narra</h1>
+  <p id="intro">Hear about new stories first.</p>
+  <div id="links"></div>
+  <nav><a href="#en">English</a><a href="#zh-Hans">简体</a><a href="#zh-Hant">繁體</a></nav>
+</main>
+<script>
+// 账号网址只改这里；留空的不显示。
+var LINKS = [
+  ["YouTube",   "https://www.youtube.com/@narrastoriesgame"],
+  ["Facebook",  "https://www.facebook.com/narrastoriesgame"],
+  ["Instagram", "https://www.instagram.com/narrastoriesgame/"],
+  ["TikTok",    "https://www.tiktok.com/@narra.stories.game"]
+];
+var TEXT = {
+  "en":      ["Follow Narra", "Hear about new stories first."],
+  "zh-Hans": ["关注叙界 Narra", "新故事上线，第一时间知道。"],
+  "zh-Hant": ["追蹤敘界 Narra", "新故事上線，第一時間知道。"]
+};
+LINKS.forEach(function (l) {
+  if (!l[1]) return;
+  var a = document.createElement("a");
+  a.className = "link"; a.href = l[1]; a.textContent = l[0]; a.rel = "noopener";
+  document.getElementById("links").appendChild(a);
+});
+function show() {
+  var lang = location.hash.slice(1);
+  if (!TEXT[lang]) {
+    var n = (navigator.language || "en").toLowerCase();
+    lang = n.indexOf("zh") !== 0 ? "en" : /hant|tw|hk|mo/.test(n) ? "zh-Hant" : "zh-Hans";
+  }
+  document.documentElement.lang = lang;
+  document.title = TEXT[lang][0];
+  document.getElementById("title").textContent = TEXT[lang][0];
+  document.getElementById("intro").textContent = TEXT[lang][1];
+}
+window.addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>
