@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Narra Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&family=Inter:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&display=swap" rel="stylesheet">
+<style>
+/* 叙界全结局攻略模板（tools/make_guides.py 把 data/<故事>.json 填进 {"id":"bones","accent":"#b8925a","start":"two","ui":{"zh":{"title":"《验骨》","sub":"爹是县里的仵作，去年冬天「醉酒落水」。五个案子，五个结局：看你验得准不准、格目上写真话还是照办、县丞盯你多紧，最后怎么开爹的棺。"},"en":{"title":"Reading the Bones","sub":"Your father was the county coroner, and last winter he “drowned drunk.” Five cases, five endings: how well you examine, whether your reports tell the truth, how closely the deputy watches you, and how you finally open your father's coffin."},"tc":{"title":"《驗骨》","sub":"爹是縣裡的仵作，去年冬天「醉酒落水」。五個案子，五個結局：看你驗得準不準、格目上寫真話還是照辦、縣丞盯你多緊，最後怎麼開爹的棺。"}},"ends":[{"id":"home","zh":["回家","第三、四章末县丞的眼睛 ≥ 8。"],"en":["Sent Home","The Deputy's Eye at 8+ after Ch. 3 or 4."],"tc":["回家","第三、四章末縣丞的眼睛 ≥ 8。"]},{"id":"paper","zh":["同一张纸","第四章末「照办」≥ 3 次。"],"en":["The Same Paper","Three or more reports written as told by Ch. 4."],"tc":["同一張紙","第四章末「照辦」≥ 3 次。"]},{"id":"road","zh":["远路","夜里开棺，带证据去州里。"],"en":["The Long Road","Open the coffin at night and take the evidence away."],"tc":["遠路","夜裡開棺，帶證據去州里。"]},{"id":"clear","zh":["洗冤","当着全县的人开棺。"],"en":["Wrongs Righted","Open the coffin in front of the whole county."],"tc":["洗冤","當著全縣的人開棺。"]},{"id":"two","hid":true,"zh":["两份格目","五案验准、四行小字全读到、许嫂信你。"],"en":["Two Reports","All five cases right, all four margin notes, and Mrs. Xu's trust."],"tc":["兩份格目","五案驗準、四行小字全讀到、許嫂信你。"]}],"ch":{"zh":[["第一章","落水"],["第二章","火场"],["第三章","悬梁"],["第四章","旧井"],["第五章","验父"]],"en":[["Chapter 1","The River"],["Chapter 2","The Fire"],["Chapter 3","The Beam"],["Chapter 4","The Old Well"],["Chapter 5","My Father"]],"tc":[["第一章","落水"],["第二章","火場"],["第三章","懸梁"],["第四章","舊井"],["第五章","驗父"]]},"lanes":[{"id":"case","zh":["验尸","验准 + 小字"],"en":["Examination","Get it right, find the note"],"tc":["驗屍","驗準 + 小字"]},{"id":"pen","zh":["格目・眼睛","≥ 8 就回家"],"en":["Report · the Eye","8+ and you're sent home"],"tc":["格目・眼睛","≥ 8 就回家"]},{"id":"xu","zh":["许嫂","隐藏结局要 ≥ 3"],"en":["Mrs. Xu","3+ for the hidden ending"],"hid":true,"tc":["許嫂","隱藏結局要 ≥ 3"]},{"id":"final","zh":["开棺","决定结局"],"en":["The coffin","Decides the ending"],"tc":["開棺","決定結局"]}],"nodes":[{"ch":0,"lane":"case","zh":["第一案：打更人陈老三",[["死后入水，另有死处；依据：口鼻干净 ＋ 指甲缝干净","★ 小字：看＋手（掌心的铜扣）"],["别的死因","没验准"]]],"en":["Case 1: Old Chen, the night watchman",[["Put in the water after death; basis: clean mouth and nose + clean nails","★ Note: Look + Hands (the brass button)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第一案：打更人陳老三",[["死後入水，另有死處；依據：口鼻乾淨 ＋ 指甲縫乾淨","★ 小字：看＋手（掌心的銅釦）"],["別的死因","沒驗準"]]]},{"ch":0,"lane":"pen","zh":["第一案的格目",[["如实","眼睛 +1"],["存疑","眼睛不变"],["照办","眼睛 −2，照办 +1"]]],"en":["Case 1 report",[["The truth","Eye +1"],["Doubtful","No change"],["As told","Eye −2, as-told +1"]]],"p":{"two":"r0","clear":"r0","paper":2},"tc":["第一案的格目",[["如實","眼睛 +1"],["存疑","眼睛不變"],["照辦","眼睛 −2，照辦 +1"]]]},{"ch":1,"lane":"case","zh":["第二案：账房胡先生",[["先被人打死，再放火焚尸；依据：喉咙没有烟灰 ＋ 手脚舒展","★ 小字：葱白＋项（四个指印）"],["别的死因","没验准"]]],"en":["Case 2: Mr. Hu, the bookkeeper",[["Beaten to death first, then burned; basis: no soot in the throat + limbs straight","★ Note: Scallion + Neck (four finger marks)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第二案：賬房胡先生",[["先被人打死，再放火焚屍；依據：喉嚨沒有菸灰 ＋ 手腳舒展","★ 小字：蔥白＋項（四個指印）"],["別的死因","沒驗準"]]]},{"ch":1,"lane":"pen","zh":["第二案的格目、腰牌",[["如实；腰牌交给谁都行","眼睛 +2（交给严伯 −2）"],["照办","眼睛 −2，照办 +1"]]],"en":["Case 2 report, the badge",[["The truth; the badge to anyone","Eye +2 (giving it to Uncle Yan −2)"],["As told","Eye −2, as-told +1"]]],"p":{"two":"r0","clear":"r0","paper":1,"home":0},"tc":["第二案的格目、腰牌",[["如實；腰牌交給誰都行","眼睛 +2（交給嚴伯 −2）"],["照辦","眼睛 −2，照辦 +1"]]]},{"ch":1,"lane":"xu","zh":["豆腐坊",[["（把钱捡起来，轻轻放回案板上，拿了豆腐走）","许嫂 +1"],["别的",""]]],"en":["The tofu shop",[["(Pick up the coins, set them gently back on the counter, take the tofu and go)","Mrs. Xu +1"],["Anything else",""]]],"p":{"two":0},"tc":["豆腐坊",[["（把錢撿起來，輕輕放回案板上，拿了豆腐走）","許嫂 +1"],["別的",""]]]},{"ch":2,"lane":"case","zh":["第三案：书办刘小川",[["被人勒死，再吊上房梁；依据：两道绳痕 ＋ 平的那道有血荫","★ 小字：看＋指甲（抓伤过谁）"],["别的死因","没验准"]]],"en":["Case 3: Liu Xiaochuan, archive clerk",[["Strangled, then hung from the beam; basis: two rope marks + the flat one shows a blood shadow","★ Note: Look + Nails (he scratched someone)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第三案：書辦劉小川",[["被人勒死，再吊上房梁；依據：兩道繩痕 ＋ 平的那道有血蔭","★ 小字：看＋指甲（抓傷過誰）"],["別的死因","沒驗準"]]]},{"ch":2,"lane":"pen","zh":["第三章：当众、格目、桂花糕",[["别当众说「小川不赌钱」；格目如实；桂花糕收不收都行","眼睛 +2（收糕 −1）"],["（当着所有人说）「小川不赌钱。」","眼睛 +1"]]],"en":["Ch. 3: in public, the report, the cakes",[["Don't say it in public; report the truth; take the cakes or not","Eye +2 (cakes −1)"],["(In front of everyone) “Xiaochuan didn't gamble.”","Eye +1"]]],"p":{"two":"r0","clear":"r0","home":1},"tc":["第三章：當眾、格目、桂花糕",[["別當眾說「小川不賭錢」；格目如實；桂花糕收不收都行","眼睛 +2（收糕 −1）"],["（當著所有人說）「小川不賭錢。」","眼睛 +1"]]]},{"ch":2,"lane":"xu","zh":["第二天早上",[["（第二天早上，照旧去买一块豆腐）","许嫂 +1"],["不去",""]]],"en":["The next morning",[["(Next morning, go buy a block of tofu as usual)","Mrs. Xu +1"],["Don't",""]]],"p":{"two":0},"tc":["第二天早上",[["（第二天早上，照舊去買一塊豆腐）","許嫂 +1"],["不去",""]]]},{"ch":3,"lane":"pen","zh":["要手令",[["（夜里去书房，私下找周砚）",""],["（在大堂上，当着全衙门的人，跪下请手令）","眼睛 +1"]]],"en":["Asking for the warrant",[["(Go to his study at night and ask Zhou Yan in private)",""],["(In the main hall, before the whole yamen, kneel and ask for a warrant)","Eye +1"]]],"p":{"two":"r0","clear":"r0","home":1},"tc":["要手令",[["（夜裡去書房，私下找周硯）",""],["（在大堂上，當著全衙門的人，跪下請手令）","眼睛 +1"]]]},{"ch":3,"lane":"case","zh":["第四案：书吏许长青",[["被人勒死，扔进井里；依据：喉骨碎裂有血荫 ＋ 头骨完好","★ 小字：看＋牙（咬住过谁的手指）"],["别的死因","没验准"]]],"en":["Case 4: Xu Changqing, clerk",[["Strangled, then thrown into the well; basis: throat bone broken with blood shadow + skull whole","★ Note: Look + Teeth (he bit someone's finger)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第四案：書吏許長青",[["被人勒死，扔進井裡；依據：喉骨碎裂有血蔭 ＋ 頭骨完好","★ 小字：看＋牙（咬住過誰的手指）"],["別的死因","沒驗準"]]]},{"ch":3,"lane":"xu","zh":["告诉许嫂、请她来",[["「许先生是被人勒死的。他没有自尽。」；「许嫂，端午那天，我要开我爹的棺。请你来看。」","许嫂 +2"],["不说","格目照办还会 −1"]]],"en":["Tell Mrs. Xu, invite her",[["“Mr. Xu was strangled. He didn't kill himself.”; “Mrs. Xu, on the Dragon Boat Festival I'm opening my father's coffin…”","Mrs. Xu +2"],["Say nothing","An as-told report also costs −1"]]],"p":{"two":0},"tc":["告訴許嫂、請她來",[["「許先生是被人勒死的。他沒有自盡。」；「許嫂，端午那天，我要開我爹的棺。請你來看。」","許嫂 +2"],["不說","格目照辦還會 −1"]]]},{"ch":3,"lane":"pen","zh":["第四案的格目",[["如实","眼睛 +2"],["照办","眼睛 −2，照办 +1"]]],"en":["Case 4 report",[["The truth","Eye +2"],["As told","Eye −2, as-told +1"]]],"p":{"two":0,"clear":"r0","home":0,"paper":1},"tc":["第四案的格目",[["如實","眼睛 +2"],["照辦","眼睛 −2，照辦 +1"]]]},{"ch":4,"lane":"case","zh":["第五案：爹",[["被人从背后打死，再推进溪里；依据：后脑血荫 ＋ 牙齿没有酒渍",""],["别的死因","没验准"]]],"en":["Case 5: Father",[["Struck from behind, then pushed into the river; basis: blood shadow on the skull + clean teeth",""],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第五案：爹",[["被人從背後打死，再推進溪裡；依據：後腦血蔭 ＋ 牙齒沒有酒漬",""],["別的死因","沒驗準"]]]},{"ch":4,"lane":"final","zh":["怎么开爹的棺",[["「端午那天，在县衙门口，当着全县的人开。」","条件够 → 两份格目，不够 → 洗冤"],["「今夜就开。验完了，我带着东西去州里提刑司。」","→ 远路"]]],"en":["Opening Father's coffin",[["“On the festival day, at the yamen gate, in front of the whole county.”","If you qualify → Two Reports; otherwise → Wrongs Righted"],["“Tonight. When I'm done, I'll take everything to the Judicial Commission.”","→ The Long Road"]]],"p":{"two":0,"clear":0,"road":1},"hidNote":[0],"tc":["怎麼開爹的棺",[["「端午那天，在縣衙門口，當著全縣的人開。」","條件夠 → 兩份格目，不夠 → 洗冤"],["「今夜就開。驗完了，我帶著東西去州里提刑司。」","→ 遠路"]]]}],"lede":{"zh":{"home":"四案都写如实（1+2+2+2=7），再当众说「小川不赌钱」、在大堂上跪下请手令，别交腰牌给严伯、别收糕：眼睛到 8，第四章末就被送回家。","paper":"前四案里至少三案的格目写「照办」。","road":"第五章选「今夜就开」。","clear":"第五章当众开棺。没满足隐藏结局的条件，就是洗冤。","two":"五案都验准（死因＋两条依据），前四案各找到一处藏着小字的地方（★），许嫂信任 ≥ 3，最后当众开棺。四案如实，眼睛只到 7，不会被送回家。"},"en":{"home":"Report the truth in all four cases (1+2+2+2=7), then speak up for Xiaochuan in public and kneel for the warrant in the hall; don't give the badge to Uncle Yan or take his cakes. The Eye hits 8 and you're sent home after Ch. 4.","paper":"Write at least three of the first four reports as told.","road":"Choose “Tonight” in Ch. 5.","clear":"Open the coffin in public in Ch. 5. Without the hidden ending's conditions, this is Wrongs Righted.","two":"All five cases right (cause + two bases), the hidden note (★) in each of the first four, Mrs. Xu at 3+, then open the coffin in public. Four truthful reports only bring the Eye to 7."},"tc":{"home":"四案都寫如實（1+2+2+2=7），再當眾說「小川不賭錢」、在大堂上跪下請手令，別交腰牌給嚴伯、別收糕：眼睛到 8，第四章末就被送回家。","paper":"前四案裡至少三案的格目寫「照辦」。","road":"第五章選「今夜就開」。","clear":"第五章當眾開棺。沒滿足隱藏結局的條件，就是洗冤。","two":"五案都驗準（死因＋兩條依據），前四案各找到一處藏著小字的地方（★），許嫂信任 ≥ 3，最後當眾開棺。四案如實，眼睛只到 7，不會被送回家。"}},"meters":[{"max":10,"seg":5,"vals":{"two":7,"clear":7,"home":9},"zh":{"t":"县丞的眼睛","l":"第三、四章结束时检查：≥ 8 就被送回家。","need":"< 8","items":[["第二～四案格目如实",2],["第一案格目如实",1],["存疑（第二案起）",1],["当众说「小川不赌钱」",1],["在大堂上跪下请手令",1],["格目照办",-2],["腰牌交给严伯",-2],["收下严伯的桂花糕",-1]]},"en":{"t":"The Deputy's Eye","l":"Checked after Ch. 3 and Ch. 4: 8 or more and you're sent home.","need":"Below 8","items":[["Truthful report, cases 2–4",2],["Truthful report, case 1",1],["Doubtful (from case 2)",1],["Speak up for Xiaochuan in public",1],["Kneel for the warrant in the hall",1],["Report as told",-2],["Give the badge to Uncle Yan",-2],["Take Uncle Yan's cakes",-1]]},"tc":{"t":"縣丞的眼睛","l":"第三、四章結束時檢查：≥ 8 就被送回家。","need":"< 8","items":[["第二～四案格目如實",2],["第一案格目如實",1],["存疑（第二案起）",1],["當眾說「小川不賭錢」",1],["在大堂上跪下請手令",1],["格目照辦",-2],["腰牌交給嚴伯",-2],["收下嚴伯的桂花糕",-1]]}}],"tables":[{"zh":{"t":"五个案子怎么验","l":"「工具＋部位」是要验的地方，★ 是藏着爹书页小字的那一处。同一处验第二次不扣漏刻。","head":["案子","要验的地方","死因","依据挑这两条"],"rows":[["一 陈老三（6 滴）","看＋口鼻、看＋指甲、看＋胸腹、★看＋手","死后入水，另有死处","口鼻干净 ＋ 指甲缝干净"],["二 胡先生（6 滴）","银钗＋口鼻、看＋手、葱白＋背、★葱白＋项","先被人打死，再放火焚尸","喉咙没有烟灰 ＋ 手脚舒展"],["三 刘小川（6 滴）","看＋项、葱白＋项、看＋足、★看＋指甲","被人勒死，再吊上房梁","两道绳痕 ＋ 平的那道有血荫"],["四 许长青（5 滴）","红伞＋喉骨、红伞＋头骨、★看＋牙","被人勒死，扔进井里","喉骨碎裂有血荫 ＋ 头骨完好"],["五 沈守义（5 滴）","红伞＋头骨、看＋肋骨、看＋牙","被人从背后打死，再推进溪里","后脑血荫 ＋ 牙齿没有酒渍"]]},"en":{"t":"How to examine each case","l":"“Tool + part” is where to examine; ★ marks the spot that reveals a note in Father's book. Examining the same spot again costs no water.","head":["Case","Examine","Cause","Pick these two"],"rows":[["1 Old Chen (6 drops)","Look+Mouth & Nose, Look+Nails, Look+Chest & Belly, ★Look+Hands","Put in the water after death","Clean mouth and nose + clean nails"],["2 Mr. Hu (6 drops)","Silver Pin+Mouth & Nose, Look+Hands, Scallion+Back, ★Scallion+Neck","Beaten to death first, then burned","No soot in the throat + limbs straight"],["3 Liu Xiaochuan (6 drops)","Look+Neck, Scallion+Neck, Look+Feet, ★Look+Nails","Strangled, then hung from the beam","Two marks + blood shadow on the flat one"],["4 Xu Changqing (5 drops)","Red Umbrella+Throat Bone, Red Umbrella+Skull, ★Look+Teeth","Strangled, then thrown into the well","Broken throat bone + whole skull"],["5 Shen Shouyi (5 drops)","Red Umbrella+Skull, Look+Ribs, Look+Teeth","Struck from behind, then pushed into the river","Blood shadow on the skull + clean teeth"]]},"tc":{"t":"五個案子怎麼驗","l":"「工具＋部位」是要驗的地方，★ 是藏著爹書頁小字的那一處。同一處驗第二次不扣漏刻。","head":["案子","要驗的地方","死因","依據挑這兩條"],"rows":[["一 陳老三（6 滴）","看＋口鼻、看＋指甲、看＋胸腹、★看＋手","死後入水，另有死處","口鼻乾淨 ＋ 指甲縫乾淨"],["二 胡先生（6 滴）","銀釵＋口鼻、看＋手、蔥白＋背、★蔥白＋項","先被人打死，再放火焚屍","喉嚨沒有菸灰 ＋ 手腳舒展"],["三 劉小川（6 滴）","看＋項、蔥白＋項、看＋足、★看＋指甲","被人勒死，再吊上房梁","兩道繩痕 ＋ 平的那道有血蔭"],["四 許長青（5 滴）","紅傘＋喉骨、紅傘＋頭骨、★看＋牙","被人勒死，扔進井裡","喉骨碎裂有血蔭 ＋ 頭骨完好"],["五 沈守義（5 滴）","紅傘＋頭骨、看＋肋骨、看＋牙","被人從背後打死，再推進溪裡","後腦血蔭 ＋ 牙齒沒有酒漬"]]}}],"steps":{"zh":{"base":[["#1"],["第一案按表验，记得 ★看＋手",1],["格目：如实",0,"P1"],["#2"],["第二案按表验，记得 ★葱白＋项",1],["格目：如实",0,"P2"],["腰牌：交给谁都行（交给严伯更保险）"],["豆腐坊：（把钱捡起来，轻轻放回案板上，拿了豆腐走）",0,"X"],["#3"],["不要当众说「小川不赌钱」"],["第三案按表验，记得 ★看＋指甲",1],["格目：如实",0,"P3"],["（第二天早上，照旧去买一块豆腐）",0,"X"],["#4"],["手令：（夜里去书房，私下找周砚）"],["告诉许嫂：「许先生是被人勒死的。他没有自尽。」",0,"X"],["第四案按表验，记得 ★看＋牙",1],["格目：如实",0,"P4"],["「许嫂，端午那天，我要开我爹的棺。请你来看。」",0,"X"],["#5"],["「端午那天，在县衙门口，当着全县的人开。」",1,"F"],["按表验爹的骨头",1]],"over":{"clear":{"X":null},"road":{"X":null,"F":["「今夜就开。验完了，我带着东西去州里提刑司。」",1]}},"own":{"paper":[["#1"],["第一案格目：照办",1],["#2"],["第二案格目：照办",1],["#3"],["第三案格目：照办（三次了）",1],["#4"],["第四章结束 → 同一张纸"]],"home":[["#1"],["格目：如实"],["#2"],["格目：如实；腰牌别交给严伯"],["#3"],["（当着所有人说）「小川不赌钱。」",1],["格目：如实；别收桂花糕"],["#4"],["（在大堂上，当着全衙门的人，跪下请手令）",1],["格目：如实 → 眼睛到 8",1]]}},"en":{"base":[["#1"],["Examine case 1 by the table; don't miss ★ Look + Hands",1],["Report: the truth",0,"P1"],["#2"],["Examine case 2; don't miss ★ Scallion + Neck",1],["Report: the truth",0,"P2"],["The badge: anyone (Uncle Yan is safer)"],["Tofu shop: (Pick up the coins, set them gently back…)",0,"X"],["#3"],["Don't speak up for Xiaochuan in public"],["Examine case 3; don't miss ★ Look + Nails",1],["Report: the truth",0,"P3"],["(Next morning, go buy a block of tofu as usual)",0,"X"],["#4"],["Warrant: (Go to his study at night and ask Zhou Yan in private)"],["Tell Mrs. Xu: “Mr. Xu was strangled. He didn't kill himself.”",0,"X"],["Examine case 4; don't miss ★ Look + Teeth",1],["Report: the truth",0,"P4"],["“Mrs. Xu, on the Dragon Boat Festival I'm opening my father's coffin. Please come and see.”",0,"X"],["#5"],["“On the festival day, at the yamen gate, in front of the whole county.”",1,"F"],["Examine Father's bones by the table",1]],"over":{"clear":{"X":null},"road":{"X":null,"F":["“Tonight. When I'm done, I'll take everything to the Judicial Commission.”",1]}},"own":{"paper":[["#1"],["Case 1 report: as told",1],["#2"],["Case 2 report: as told",1],["#3"],["Case 3 report: as told (three times)",1],["#4"],["End of Ch. 4 → The Same Paper"]],"home":[["#1"],["Report: the truth"],["#2"],["Report: the truth; don't give the badge to Uncle Yan"],["#3"],["(In front of everyone) “Xiaochuan didn't gamble.”",1],["Report: the truth; don't take the cakes"],["#4"],["(In the main hall… kneel and ask for a warrant)",1],["Report: the truth → the Eye reaches 8",1]]}},"tc":{"base":[["#1"],["第一案按表驗，記得 ★看＋手",1],["格目：如實",0,"P1"],["#2"],["第二案按表驗，記得 ★蔥白＋項",1],["格目：如實",0,"P2"],["腰牌：交給誰都行（交給嚴伯更保險）"],["豆腐坊：（把錢撿起來，輕輕放回案板上，拿了豆腐走）",0,"X"],["#3"],["不要當眾說「小川不賭錢」"],["第三案按表驗，記得 ★看＋指甲",1],["格目：如實",0,"P3"],["（第二天早上，照舊去買一塊豆腐）",0,"X"],["#4"],["手令：（夜裡去書房，私下找周硯）"],["告訴許嫂：「許先生是被人勒死的。他沒有自盡。」",0,"X"],["第四案按表驗，記得 ★看＋牙",1],["格目：如實",0,"P4"],["「許嫂，端午那天，我要開我爹的棺。請你來看。」",0,"X"],["#5"],["「端午那天，在縣衙門口，當著全縣的人開。」",1,"F"],["按表驗爹的骨頭",1]],"over":{"clear":{"X":null},"road":{"X":null,"F":["「今夜就開。驗完了，我帶著東西去州里提刑司。」",1]}},"own":{"paper":[["#1"],["第一案格目：照辦",1],["#2"],["第二案格目：照辦",1],["#3"],["第三案格目：照辦（三次了）",1],["#4"],["第四章結束 → 同一張紙"]],"home":[["#1"],["格目：如實"],["#2"],["格目：如實；腰牌別交給嚴伯"],["#3"],["（當著所有人說）「小川不賭錢。」",1],["格目：如實；別收桂花糕"],["#4"],["（在大堂上，當著全衙門的人，跪下請手令）",1],["格目：如實 → 眼睛到 8",1]]}}}}，生成独立网页）
+   版式：标题 + 语言切换 + 结局卡；全宽路线图（章节 × 线索）；分数条、对照表；逐步攻略 */
+:root{color-scheme:dark;--bg:#0b0f1e;--panel:#131a30;--panel2:#18213d;--line:#26304f;--ink:#e9ecf7;--dim:#9aa3c2;--faint:#636c8f;--vio:#8f7ff5;--vio2:#2a2457;--acc:#ef7a45;--gold:#e8c27a;--gold2:#3a3020;--bad:#e2697a;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--serif:"Noto Serif SC",serif}
+:root[lang=en]{--sans:Inter,"Noto Sans SC",system-ui,sans-serif;--serif:"Source Serif 4","Noto Serif SC",Georgia,serif}
+:root[lang=zh-TW]{--sans:"Noto Sans TC","Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 22%,var(--bg)) 0%,var(--bg) 60%);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.brand{color:var(--dim);font-size:14px;margin:0}
+.brand b{color:var(--ink);font-weight:500}
+.brand a{color:inherit;text-decoration:none}
+.brand a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;border-radius:999px;padding:6px 12px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--vio);color:#fff}
+h1{font:900 clamp(34px,5vw,52px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
+.sub{color:var(--dim);margin:10px 0 0;max-width:46em}
+.ends{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:26px}
+.end{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;min-height:104px;transition:border-color .15s,background .15s}
+.end:hover{border-color:#3a4570}
+.end:focus-visible,.node:focus-visible{outline:2px solid var(--vio);outline-offset:2px}
+.end .n{font:600 19px/1.3 var(--serif);display:block}
+.end .c{display:block;color:var(--dim);font-size:14px;margin-top:6px;line-height:1.5}
+.end[aria-pressed=true]{border-color:var(--vio);background:var(--vio2)}
+.end.hid{border-style:dashed;border-color:#5a4a2a}
+.end.hid[aria-pressed=true]{border-color:var(--gold);background:var(--gold2);border-style:solid}
+.end.hid .n,.lock{color:var(--gold)}
+.lock{font-size:14px}
+h2{font:600 24px/1.3 var(--serif);margin:0 0 6px}
+.lede{color:var(--dim);margin:0 0 14px;font-size:15px;max-width:60em}
+.tools{display:flex;justify-content:flex-end;margin:0 0 10px}
+.ghost{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.map{display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.ch{padding:12px 12px 10px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);font-size:13px;color:var(--dim);line-height:1.4}
+.ch b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.lane{padding:14px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-direction:column;justify-content:center;gap:2px;line-height:1.4}
+.lane b{color:var(--ink);font-weight:500;font-size:15px}
+.cell{border-left:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.lastrow{border-bottom:0}
+.node{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 11px;text-align:left;cursor:pointer;width:100%;transition:opacity .2s,border-color .2s}
+.node h3{font-size:14px;font-weight:700;margin:0;line-height:1.4;display:flex;justify-content:space-between;gap:8px}
+.node h3 span{color:var(--faint);font-weight:400;white-space:nowrap}
+.opt{font-size:13.5px;line-height:1.45;padding:5px 8px;border-radius:8px;color:var(--dim);margin-top:5px}
+.opt i{font-style:normal;color:var(--faint);display:block;font-size:13px}
+.opt.on{background:var(--vio);color:#fff}
+.opt.on i{color:#e4dfff}
+.hidmode .opt.on{background:var(--gold);color:#241a08}
+.hidmode .opt.on i{color:#4a3a18}
+.opt.no{text-decoration:line-through;text-decoration-color:var(--bad)}
+.opt.on.rec{background:none;outline:1px solid var(--vio);outline-offset:-1px;color:var(--ink)}
+.opt.on.rec i{color:var(--dim)}
+.hidmode .opt.on.rec{background:none;outline-color:var(--gold);color:var(--ink)}
+.opt.any{color:var(--faint);padding-inline:0}
+.node.on{border-color:var(--vio)}
+.hidmode .node.on{border-color:var(--gold)}
+.node.off{opacity:.4}
+.lower{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.lower.solo{grid-template-columns:minmax(0,1fr)}
+.col{display:grid;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.gauge{display:grid;gap:4px;margin:14px 0 6px}
+.gauge span{height:14px;border-radius:4px;background:var(--line)}
+.gauge span.f{background:var(--acc)}
+.gnote{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
+.tl{list-style:none;padding:0;margin:14px 0 0}
+.tl li{display:flex;gap:10px;justify-content:space-between;font-size:14px;padding:6px 0;border-top:1px solid var(--line)}
+.tl .v{white-space:nowrap;font-weight:700}
+.up{color:#7fd6a4}.dn{color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}
+th{text-align:left;color:var(--dim);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--ink);font-weight:500}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0}
+.steps .chh{font-weight:700;color:var(--acc);font-size:14px;margin:16px 0 4px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px;padding:5px 0;font-size:15px}
+.steps li::before{content:counter(s);color:var(--faint);font-variant-numeric:tabular-nums}
+.steps li.key{color:#fff}
+.steps li.key::before{color:var(--vio);font-weight:700}
+.hidmode .steps li.key::before{color:var(--gold)}
+.foot{color:var(--faint);font-size:13px}
+.mapm{display:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:4px 12px 12px}
+.mch{font-size:14px;color:var(--acc);font-weight:700;margin:14px 0 8px}
+.mch b{color:var(--ink);font-weight:500;margin-left:6px}
+.mapm .node{margin-bottom:8px}
+.lt{display:inline-block;font-size:12px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+@media(max-width:900px){.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.ends{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map{display:none}
+.mapm{display:block}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}
+.stack td::before{content:attr(data-l);color:var(--faint);font-weight:400}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="bar"><p class="brand" id="brand"></p>
+  <div class="lang" role="group" aria-label="Language"><button data-l="zh">简体</button><button data-l="tc">繁體</button><button data-l="en">English</button></div></div>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="ends" id="ends"></div>
+</div></header>
+<main>
+<section class="band"><div class="wrap">
+  <h2 id="mapTitle"></h2>
+  <p class="lede" id="mapLede"></p>
+  <div class="tools"><button class="ghost" id="expand"></button></div>
+  <div class="map" id="map"></div>
+  <div class="mapm" id="mapm"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap lower" id="lower">
+  <div class="col" id="side"></div>
+  <div class="card">
+    <h2 id="stepTitle"></h2>
+    <p class="lede" style="margin:0" id="stepLede"></p>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></footer>
+</main>
+<script>
+{
+const STORY={"id":"bones","accent":"#b8925a","start":"two","ui":{"zh":{"title":"《验骨》","sub":"爹是县里的仵作，去年冬天「醉酒落水」。五个案子，五个结局：看你验得准不准、格目上写真话还是照办、县丞盯你多紧，最后怎么开爹的棺。"},"en":{"title":"Reading the Bones","sub":"Your father was the county coroner, and last winter he “drowned drunk.” Five cases, five endings: how well you examine, whether your reports tell the truth, how closely the deputy watches you, and how you finally open your father's coffin."},"tc":{"title":"《驗骨》","sub":"爹是縣裡的仵作，去年冬天「醉酒落水」。五個案子，五個結局：看你驗得準不準、格目上寫真話還是照辦、縣丞盯你多緊，最後怎麼開爹的棺。"}},"ends":[{"id":"home","zh":["回家","第三、四章末县丞的眼睛 ≥ 8。"],"en":["Sent Home","The Deputy's Eye at 8+ after Ch. 3 or 4."],"tc":["回家","第三、四章末縣丞的眼睛 ≥ 8。"]},{"id":"paper","zh":["同一张纸","第四章末「照办」≥ 3 次。"],"en":["The Same Paper","Three or more reports written as told by Ch. 4."],"tc":["同一張紙","第四章末「照辦」≥ 3 次。"]},{"id":"road","zh":["远路","夜里开棺，带证据去州里。"],"en":["The Long Road","Open the coffin at night and take the evidence away."],"tc":["遠路","夜裡開棺，帶證據去州里。"]},{"id":"clear","zh":["洗冤","当着全县的人开棺。"],"en":["Wrongs Righted","Open the coffin in front of the whole county."],"tc":["洗冤","當著全縣的人開棺。"]},{"id":"two","hid":true,"zh":["两份格目","五案验准、四行小字全读到、许嫂信你。"],"en":["Two Reports","All five cases right, all four margin notes, and Mrs. Xu's trust."],"tc":["兩份格目","五案驗準、四行小字全讀到、許嫂信你。"]}],"ch":{"zh":[["第一章","落水"],["第二章","火场"],["第三章","悬梁"],["第四章","旧井"],["第五章","验父"]],"en":[["Chapter 1","The River"],["Chapter 2","The Fire"],["Chapter 3","The Beam"],["Chapter 4","The Old Well"],["Chapter 5","My Father"]],"tc":[["第一章","落水"],["第二章","火場"],["第三章","懸梁"],["第四章","舊井"],["第五章","驗父"]]},"lanes":[{"id":"case","zh":["验尸","验准 + 小字"],"en":["Examination","Get it right, find the note"],"tc":["驗屍","驗準 + 小字"]},{"id":"pen","zh":["格目・眼睛","≥ 8 就回家"],"en":["Report · the Eye","8+ and you're sent home"],"tc":["格目・眼睛","≥ 8 就回家"]},{"id":"xu","zh":["许嫂","隐藏结局要 ≥ 3"],"en":["Mrs. Xu","3+ for the hidden ending"],"hid":true,"tc":["許嫂","隱藏結局要 ≥ 3"]},{"id":"final","zh":["开棺","决定结局"],"en":["The coffin","Decides the ending"],"tc":["開棺","決定結局"]}],"nodes":[{"ch":0,"lane":"case","zh":["第一案：打更人陈老三",[["死后入水，另有死处；依据：口鼻干净 ＋ 指甲缝干净","★ 小字：看＋手（掌心的铜扣）"],["别的死因","没验准"]]],"en":["Case 1: Old Chen, the night watchman",[["Put in the water after death; basis: clean mouth and nose + clean nails","★ Note: Look + Hands (the brass button)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第一案：打更人陳老三",[["死後入水，另有死處；依據：口鼻乾淨 ＋ 指甲縫乾淨","★ 小字：看＋手（掌心的銅釦）"],["別的死因","沒驗準"]]]},{"ch":0,"lane":"pen","zh":["第一案的格目",[["如实","眼睛 +1"],["存疑","眼睛不变"],["照办","眼睛 −2，照办 +1"]]],"en":["Case 1 report",[["The truth","Eye +1"],["Doubtful","No change"],["As told","Eye −2, as-told +1"]]],"p":{"two":"r0","clear":"r0","paper":2},"tc":["第一案的格目",[["如實","眼睛 +1"],["存疑","眼睛不變"],["照辦","眼睛 −2，照辦 +1"]]]},{"ch":1,"lane":"case","zh":["第二案：账房胡先生",[["先被人打死，再放火焚尸；依据：喉咙没有烟灰 ＋ 手脚舒展","★ 小字：葱白＋项（四个指印）"],["别的死因","没验准"]]],"en":["Case 2: Mr. Hu, the bookkeeper",[["Beaten to death first, then burned; basis: no soot in the throat + limbs straight","★ Note: Scallion + Neck (four finger marks)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第二案：賬房胡先生",[["先被人打死，再放火焚屍；依據：喉嚨沒有菸灰 ＋ 手腳舒展","★ 小字：蔥白＋項（四個指印）"],["別的死因","沒驗準"]]]},{"ch":1,"lane":"pen","zh":["第二案的格目、腰牌",[["如实；腰牌交给谁都行","眼睛 +2（交给严伯 −2）"],["照办","眼睛 −2，照办 +1"]]],"en":["Case 2 report, the badge",[["The truth; the badge to anyone","Eye +2 (giving it to Uncle Yan −2)"],["As told","Eye −2, as-told +1"]]],"p":{"two":"r0","clear":"r0","paper":1,"home":0},"tc":["第二案的格目、腰牌",[["如實；腰牌交給誰都行","眼睛 +2（交給嚴伯 −2）"],["照辦","眼睛 −2，照辦 +1"]]]},{"ch":1,"lane":"xu","zh":["豆腐坊",[["（把钱捡起来，轻轻放回案板上，拿了豆腐走）","许嫂 +1"],["别的",""]]],"en":["The tofu shop",[["(Pick up the coins, set them gently back on the counter, take the tofu and go)","Mrs. Xu +1"],["Anything else",""]]],"p":{"two":0},"tc":["豆腐坊",[["（把錢撿起來，輕輕放回案板上，拿了豆腐走）","許嫂 +1"],["別的",""]]]},{"ch":2,"lane":"case","zh":["第三案：书办刘小川",[["被人勒死，再吊上房梁；依据：两道绳痕 ＋ 平的那道有血荫","★ 小字：看＋指甲（抓伤过谁）"],["别的死因","没验准"]]],"en":["Case 3: Liu Xiaochuan, archive clerk",[["Strangled, then hung from the beam; basis: two rope marks + the flat one shows a blood shadow","★ Note: Look + Nails (he scratched someone)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第三案：書辦劉小川",[["被人勒死，再吊上房梁；依據：兩道繩痕 ＋ 平的那道有血蔭","★ 小字：看＋指甲（抓傷過誰）"],["別的死因","沒驗準"]]]},{"ch":2,"lane":"pen","zh":["第三章：当众、格目、桂花糕",[["别当众说「小川不赌钱」；格目如实；桂花糕收不收都行","眼睛 +2（收糕 −1）"],["（当着所有人说）「小川不赌钱。」","眼睛 +1"]]],"en":["Ch. 3: in public, the report, the cakes",[["Don't say it in public; report the truth; take the cakes or not","Eye +2 (cakes −1)"],["(In front of everyone) “Xiaochuan didn't gamble.”","Eye +1"]]],"p":{"two":"r0","clear":"r0","home":1},"tc":["第三章：當眾、格目、桂花糕",[["別當眾說「小川不賭錢」；格目如實；桂花糕收不收都行","眼睛 +2（收糕 −1）"],["（當著所有人說）「小川不賭錢。」","眼睛 +1"]]]},{"ch":2,"lane":"xu","zh":["第二天早上",[["（第二天早上，照旧去买一块豆腐）","许嫂 +1"],["不去",""]]],"en":["The next morning",[["(Next morning, go buy a block of tofu as usual)","Mrs. Xu +1"],["Don't",""]]],"p":{"two":0},"tc":["第二天早上",[["（第二天早上，照舊去買一塊豆腐）","許嫂 +1"],["不去",""]]]},{"ch":3,"lane":"pen","zh":["要手令",[["（夜里去书房，私下找周砚）",""],["（在大堂上，当着全衙门的人，跪下请手令）","眼睛 +1"]]],"en":["Asking for the warrant",[["(Go to his study at night and ask Zhou Yan in private)",""],["(In the main hall, before the whole yamen, kneel and ask for a warrant)","Eye +1"]]],"p":{"two":"r0","clear":"r0","home":1},"tc":["要手令",[["（夜裡去書房，私下找周硯）",""],["（在大堂上，當著全衙門的人，跪下請手令）","眼睛 +1"]]]},{"ch":3,"lane":"case","zh":["第四案：书吏许长青",[["被人勒死，扔进井里；依据：喉骨碎裂有血荫 ＋ 头骨完好","★ 小字：看＋牙（咬住过谁的手指）"],["别的死因","没验准"]]],"en":["Case 4: Xu Changqing, clerk",[["Strangled, then thrown into the well; basis: throat bone broken with blood shadow + skull whole","★ Note: Look + Teeth (he bit someone's finger)"],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第四案：書吏許長青",[["被人勒死，扔進井裡；依據：喉骨碎裂有血蔭 ＋ 頭骨完好","★ 小字：看＋牙（咬住過誰的手指）"],["別的死因","沒驗準"]]]},{"ch":3,"lane":"xu","zh":["告诉许嫂、请她来",[["「许先生是被人勒死的。他没有自尽。」；「许嫂，端午那天，我要开我爹的棺。请你来看。」","许嫂 +2"],["不说","格目照办还会 −1"]]],"en":["Tell Mrs. Xu, invite her",[["“Mr. Xu was strangled. He didn't kill himself.”; “Mrs. Xu, on the Dragon Boat Festival I'm opening my father's coffin…”","Mrs. Xu +2"],["Say nothing","An as-told report also costs −1"]]],"p":{"two":0},"tc":["告訴許嫂、請她來",[["「許先生是被人勒死的。他沒有自盡。」；「許嫂，端午那天，我要開我爹的棺。請你來看。」","許嫂 +2"],["不說","格目照辦還會 −1"]]]},{"ch":3,"lane":"pen","zh":["第四案的格目",[["如实","眼睛 +2"],["照办","眼睛 −2，照办 +1"]]],"en":["Case 4 report",[["The truth","Eye +2"],["As told","Eye −2, as-told +1"]]],"p":{"two":0,"clear":"r0","home":0,"paper":1},"tc":["第四案的格目",[["如實","眼睛 +2"],["照辦","眼睛 −2，照辦 +1"]]]},{"ch":4,"lane":"case","zh":["第五案：爹",[["被人从背后打死，再推进溪里；依据：后脑血荫 ＋ 牙齿没有酒渍",""],["别的死因","没验准"]]],"en":["Case 5: Father",[["Struck from behind, then pushed into the river; basis: blood shadow on the skull + clean teeth",""],["Any other cause","Not right"]]],"p":{"two":0,"clear":"r0","road":"r0"},"tc":["第五案：爹",[["被人從背後打死，再推進溪裡；依據：後腦血蔭 ＋ 牙齒沒有酒漬",""],["別的死因","沒驗準"]]]},{"ch":4,"lane":"final","zh":["怎么开爹的棺",[["「端午那天，在县衙门口，当着全县的人开。」","条件够 → 两份格目，不够 → 洗冤"],["「今夜就开。验完了，我带着东西去州里提刑司。」","→ 远路"]]],"en":["Opening Father's coffin",[["“On the festival day, at the yamen gate, in front of the whole county.”","If you qualify → Two Reports; otherwise → Wrongs Righted"],["“Tonight. When I'm done, I'll take everything to the Judicial Commission.”","→ The Long Road"]]],"p":{"two":0,"clear":0,"road":1},"hidNote":[0],"tc":["怎麼開爹的棺",[["「端午那天，在縣衙門口，當著全縣的人開。」","條件夠 → 兩份格目，不夠 → 洗冤"],["「今夜就開。驗完了，我帶著東西去州里提刑司。」","→ 遠路"]]]}],"lede":{"zh":{"home":"四案都写如实（1+2+2+2=7），再当众说「小川不赌钱」、在大堂上跪下请手令，别交腰牌给严伯、别收糕：眼睛到 8，第四章末就被送回家。","paper":"前四案里至少三案的格目写「照办」。","road":"第五章选「今夜就开」。","clear":"第五章当众开棺。没满足隐藏结局的条件，就是洗冤。","two":"五案都验准（死因＋两条依据），前四案各找到一处藏着小字的地方（★），许嫂信任 ≥ 3，最后当众开棺。四案如实，眼睛只到 7，不会被送回家。"},"en":{"home":"Report the truth in all four cases (1+2+2+2=7), then speak up for Xiaochuan in public and kneel for the warrant in the hall; don't give the badge to Uncle Yan or take his cakes. The Eye hits 8 and you're sent home after Ch. 4.","paper":"Write at least three of the first four reports as told.","road":"Choose “Tonight” in Ch. 5.","clear":"Open the coffin in public in Ch. 5. Without the hidden ending's conditions, this is Wrongs Righted.","two":"All five cases right (cause + two bases), the hidden note (★) in each of the first four, Mrs. Xu at 3+, then open the coffin in public. Four truthful reports only bring the Eye to 7."},"tc":{"home":"四案都寫如實（1+2+2+2=7），再當眾說「小川不賭錢」、在大堂上跪下請手令，別交腰牌給嚴伯、別收糕：眼睛到 8，第四章末就被送回家。","paper":"前四案裡至少三案的格目寫「照辦」。","road":"第五章選「今夜就開」。","clear":"第五章當眾開棺。沒滿足隱藏結局的條件，就是洗冤。","two":"五案都驗準（死因＋兩條依據），前四案各找到一處藏著小字的地方（★），許嫂信任 ≥ 3，最後當眾開棺。四案如實，眼睛只到 7，不會被送回家。"}},"meters":[{"max":10,"seg":5,"vals":{"two":7,"clear":7,"home":9},"zh":{"t":"县丞的眼睛","l":"第三、四章结束时检查：≥ 8 就被送回家。","need":"< 8","items":[["第二～四案格目如实",2],["第一案格目如实",1],["存疑（第二案起）",1],["当众说「小川不赌钱」",1],["在大堂上跪下请手令",1],["格目照办",-2],["腰牌交给严伯",-2],["收下严伯的桂花糕",-1]]},"en":{"t":"The Deputy's Eye","l":"Checked after Ch. 3 and Ch. 4: 8 or more and you're sent home.","need":"Below 8","items":[["Truthful report, cases 2–4",2],["Truthful report, case 1",1],["Doubtful (from case 2)",1],["Speak up for Xiaochuan in public",1],["Kneel for the warrant in the hall",1],["Report as told",-2],["Give the badge to Uncle Yan",-2],["Take Uncle Yan's cakes",-1]]},"tc":{"t":"縣丞的眼睛","l":"第三、四章結束時檢查：≥ 8 就被送回家。","need":"< 8","items":[["第二～四案格目如實",2],["第一案格目如實",1],["存疑（第二案起）",1],["當眾說「小川不賭錢」",1],["在大堂上跪下請手令",1],["格目照辦",-2],["腰牌交給嚴伯",-2],["收下嚴伯的桂花糕",-1]]}}],"tables":[{"zh":{"t":"五个案子怎么验","l":"「工具＋部位」是要验的地方，★ 是藏着爹书页小字的那一处。同一处验第二次不扣漏刻。","head":["案子","要验的地方","死因","依据挑这两条"],"rows":[["一 陈老三（6 滴）","看＋口鼻、看＋指甲、看＋胸腹、★看＋手","死后入水，另有死处","口鼻干净 ＋ 指甲缝干净"],["二 胡先生（6 滴）","银钗＋口鼻、看＋手、葱白＋背、★葱白＋项","先被人打死，再放火焚尸","喉咙没有烟灰 ＋ 手脚舒展"],["三 刘小川（6 滴）","看＋项、葱白＋项、看＋足、★看＋指甲","被人勒死，再吊上房梁","两道绳痕 ＋ 平的那道有血荫"],["四 许长青（5 滴）","红伞＋喉骨、红伞＋头骨、★看＋牙","被人勒死，扔进井里","喉骨碎裂有血荫 ＋ 头骨完好"],["五 沈守义（5 滴）","红伞＋头骨、看＋肋骨、看＋牙","被人从背后打死，再推进溪里","后脑血荫 ＋ 牙齿没有酒渍"]]},"en":{"t":"How to examine each case","l":"“Tool + part” is where to examine; ★ marks the spot that reveals a note in Father's book. Examining the same spot again costs no water.","head":["Case","Examine","Cause","Pick these two"],"rows":[["1 Old Chen (6 drops)","Look+Mouth & Nose, Look+Nails, Look+Chest & Belly, ★Look+Hands","Put in the water after death","Clean mouth and nose + clean nails"],["2 Mr. Hu (6 drops)","Silver Pin+Mouth & Nose, Look+Hands, Scallion+Back, ★Scallion+Neck","Beaten to death first, then burned","No soot in the throat + limbs straight"],["3 Liu Xiaochuan (6 drops)","Look+Neck, Scallion+Neck, Look+Feet, ★Look+Nails","Strangled, then hung from the beam","Two marks + blood shadow on the flat one"],["4 Xu Changqing (5 drops)","Red Umbrella+Throat Bone, Red Umbrella+Skull, ★Look+Teeth","Strangled, then thrown into the well","Broken throat bone + whole skull"],["5 Shen Shouyi (5 drops)","Red Umbrella+Skull, Look+Ribs, Look+Teeth","Struck from behind, then pushed into the river","Blood shadow on the skull + clean teeth"]]},"tc":{"t":"五個案子怎麼驗","l":"「工具＋部位」是要驗的地方，★ 是藏著爹書頁小字的那一處。同一處驗第二次不扣漏刻。","head":["案子","要驗的地方","死因","依據挑這兩條"],"rows":[["一 陳老三（6 滴）","看＋口鼻、看＋指甲、看＋胸腹、★看＋手","死後入水，另有死處","口鼻乾淨 ＋ 指甲縫乾淨"],["二 胡先生（6 滴）","銀釵＋口鼻、看＋手、蔥白＋背、★蔥白＋項","先被人打死，再放火焚屍","喉嚨沒有菸灰 ＋ 手腳舒展"],["三 劉小川（6 滴）","看＋項、蔥白＋項、看＋足、★看＋指甲","被人勒死，再吊上房梁","兩道繩痕 ＋ 平的那道有血蔭"],["四 許長青（5 滴）","紅傘＋喉骨、紅傘＋頭骨、★看＋牙","被人勒死，扔進井裡","喉骨碎裂有血蔭 ＋ 頭骨完好"],["五 沈守義（5 滴）","紅傘＋頭骨、看＋肋骨、看＋牙","被人從背後打死，再推進溪裡","後腦血蔭 ＋ 牙齒沒有酒漬"]]}}],"steps":{"zh":{"base":[["#1"],["第一案按表验，记得 ★看＋手",1],["格目：如实",0,"P1"],["#2"],["第二案按表验，记得 ★葱白＋项",1],["格目：如实",0,"P2"],["腰牌：交给谁都行（交给严伯更保险）"],["豆腐坊：（把钱捡起来，轻轻放回案板上，拿了豆腐走）",0,"X"],["#3"],["不要当众说「小川不赌钱」"],["第三案按表验，记得 ★看＋指甲",1],["格目：如实",0,"P3"],["（第二天早上，照旧去买一块豆腐）",0,"X"],["#4"],["手令：（夜里去书房，私下找周砚）"],["告诉许嫂：「许先生是被人勒死的。他没有自尽。」",0,"X"],["第四案按表验，记得 ★看＋牙",1],["格目：如实",0,"P4"],["「许嫂，端午那天，我要开我爹的棺。请你来看。」",0,"X"],["#5"],["「端午那天，在县衙门口，当着全县的人开。」",1,"F"],["按表验爹的骨头",1]],"over":{"clear":{"X":null},"road":{"X":null,"F":["「今夜就开。验完了，我带着东西去州里提刑司。」",1]}},"own":{"paper":[["#1"],["第一案格目：照办",1],["#2"],["第二案格目：照办",1],["#3"],["第三案格目：照办（三次了）",1],["#4"],["第四章结束 → 同一张纸"]],"home":[["#1"],["格目：如实"],["#2"],["格目：如实；腰牌别交给严伯"],["#3"],["（当着所有人说）「小川不赌钱。」",1],["格目：如实；别收桂花糕"],["#4"],["（在大堂上，当着全衙门的人，跪下请手令）",1],["格目：如实 → 眼睛到 8",1]]}},"en":{"base":[["#1"],["Examine case 1 by the table; don't miss ★ Look + Hands",1],["Report: the truth",0,"P1"],["#2"],["Examine case 2; don't miss ★ Scallion + Neck",1],["Report: the truth",0,"P2"],["The badge: anyone (Uncle Yan is safer)"],["Tofu shop: (Pick up the coins, set them gently back…)",0,"X"],["#3"],["Don't speak up for Xiaochuan in public"],["Examine case 3; don't miss ★ Look + Nails",1],["Report: the truth",0,"P3"],["(Next morning, go buy a block of tofu as usual)",0,"X"],["#4"],["Warrant: (Go to his study at night and ask Zhou Yan in private)"],["Tell Mrs. Xu: “Mr. Xu was strangled. He didn't kill himself.”",0,"X"],["Examine case 4; don't miss ★ Look + Teeth",1],["Report: the truth",0,"P4"],["“Mrs. Xu, on the Dragon Boat Festival I'm opening my father's coffin. Please come and see.”",0,"X"],["#5"],["“On the festival day, at the yamen gate, in front of the whole county.”",1,"F"],["Examine Father's bones by the table",1]],"over":{"clear":{"X":null},"road":{"X":null,"F":["“Tonight. When I'm done, I'll take everything to the Judicial Commission.”",1]}},"own":{"paper":[["#1"],["Case 1 report: as told",1],["#2"],["Case 2 report: as told",1],["#3"],["Case 3 report: as told (three times)",1],["#4"],["End of Ch. 4 → The Same Paper"]],"home":[["#1"],["Report: the truth"],["#2"],["Report: the truth; don't give the badge to Uncle Yan"],["#3"],["(In front of everyone) “Xiaochuan didn't gamble.”",1],["Report: the truth; don't take the cakes"],["#4"],["(In the main hall… kneel and ask for a warrant)",1],["Report: the truth → the Eye reaches 8",1]]}},"tc":{"base":[["#1"],["第一案按表驗，記得 ★看＋手",1],["格目：如實",0,"P1"],["#2"],["第二案按表驗，記得 ★蔥白＋項",1],["格目：如實",0,"P2"],["腰牌：交給誰都行（交給嚴伯更保險）"],["豆腐坊：（把錢撿起來，輕輕放回案板上，拿了豆腐走）",0,"X"],["#3"],["不要當眾說「小川不賭錢」"],["第三案按表驗，記得 ★看＋指甲",1],["格目：如實",0,"P3"],["（第二天早上，照舊去買一塊豆腐）",0,"X"],["#4"],["手令：（夜裡去書房，私下找周硯）"],["告訴許嫂：「許先生是被人勒死的。他沒有自盡。」",0,"X"],["第四案按表驗，記得 ★看＋牙",1],["格目：如實",0,"P4"],["「許嫂，端午那天，我要開我爹的棺。請你來看。」",0,"X"],["#5"],["「端午那天，在縣衙門口，當著全縣的人開。」",1,"F"],["按表驗爹的骨頭",1]],"over":{"clear":{"X":null},"road":{"X":null,"F":["「今夜就開。驗完了，我帶著東西去州里提刑司。」",1]}},"own":{"paper":[["#1"],["第一案格目：照辦",1],["#2"],["第二案格目：照辦",1],["#3"],["第三案格目：照辦（三次了）",1],["#4"],["第四章結束 → 同一張紙"]],"home":[["#1"],["格目：如實"],["#2"],["格目：如實；腰牌別交給嚴伯"],["#3"],["（當著所有人說）「小川不賭錢。」",1],["格目：如實；別收桂花糕"],["#4"],["（在大堂上，當著全衙門的人，跪下請手令）",1],["格目：如實 → 眼睛到 8",1]]}}}};
+const UI={
+ zh:{brand:"<a href=\"./\"><b>叙界 Narra</b> ・ 全结局攻略</a>",lockN:"？？？",lockC:"隐藏结局。不怕剧透的话，点开看。",lockB:"点开 ›",mapT:e=>"路线图：走到「"+e+"」",offNote:" 灰掉的格子，这个结局选什么都不影响；只有框线的是推荐，不选也行。点任意一格看全部选项。",expand:["展开全部选项","只看要选的"],any:"这个结局选哪个都行",more:n=>"全部 "+n+" 项",gval:v=>"照这条路线："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色编号是关键的一步。其余照着选更稳，但不是必须。",chSep:"　",foot:"路线按剧本的结局判定倒推，并用可达性测试实走核对过。游戏里看过一个结局后，故事页的「？？？」也能点开看提示。"},
+ tc:{brand:"<a href=\"./\"><b>敘界 Narra</b> ・ 全結局攻略</a>",lockN:"？？？",lockC:"隱藏結局。不怕劇透的話，點開看。",lockB:"點開 ›",mapT:e=>"路線圖：走到「"+e+"」",offNote:" 灰掉的格子，這個結局選什麼都不影響；只有框線的是推薦，不選也行。點任意一格看全部選項。",expand:["展開全部選項","只看要選的"],any:"這個結局選哪個都行",more:n=>"全部 "+n+" 項",gval:v=>"照這條路線："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色編號是關鍵的一步。其餘照著選更穩，但不是必須。",chSep:"　",foot:"路線按劇本的結局判定倒推，並用可達性測試實走核對過。遊戲裡看過一個結局後，故事頁的「？？？」也能點開看提示。"},
+ en:{brand:"<a href=\"./\"><b>Narra</b> · Every Ending Guide</a>",lockN:"???",lockC:"Hidden ending. Open it if you don't mind spoilers.",lockB:"Reveal ›",mapT:e=>"Route map: "+e,offNote:" Greyed-out cells don't matter for this ending; outlined picks are recommended but optional. Tap any cell to see every option.",expand:["Show all options","Show only the picks"],any:"Any option works for this ending",more:n=>"all "+n,gval:v=>"On this route: "+v,stepT:e=>"Step by step: "+e,stepL:"Highlighted numbers are the key steps. The rest make the run safer but aren't required.",chSep:": ",foot:"Routes are worked back from the game's ending checks and verified by an automated playthrough. After you've seen one ending, the ??? on the story page in the game also opens a hint."}
+};
+const HKEY="narra_hid_"+STORY.id;
+const hasHid=STORY.ends.some(e=>e.hid);
+document.documentElement.style.setProperty("--acc",STORY.accent);
+let L=(navigator.language||"zh").toLowerCase();L=L.startsWith("zh")?(/tw|hk|mo|hant/.test(L)?"tc":"zh"):"en";
+let cur=STORY.start||STORY.ends[0].id,open=!hasHid,all=false;const opened=new Set();
+try{const s=localStorage.getItem("narra_guide_lang");if(UI[s])L=s;if(localStorage.getItem(HKEY)==="1")open=true}catch(e){}
+/* 从游戏里打开时网址带 #zh-Hans / #zh-Hant / #en，跟游戏语言走 */
+{const h={"#zh-Hans":"zh","#zh-Hant":"tc","#en":"en"}[location.hash];if(h)L=h}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const U=()=>UI[L],T=o=>o[L];
+const endName=id=>T(STORY.ends.find(e=>e.id===id))[0];
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const NCH=STORY.ch.zh.length;
+function renderEnds(){
+ $("ends").innerHTML=STORY.ends.map(e=>{const locked=e.hid&&!open;
+  return `<button class="end${e.hid?" hid":""}" data-id="${e.id}" aria-pressed="${cur===e.id}">`+
+  (locked?`<span class="n">${U().lockN}</span><span class="c">${esc(U().lockC)}</span><span class="lock">${esc(U().lockB)}</span>`
+  :`<span class="n">${esc(T(e)[0])}</span><span class="c">${esc(T(e)[1])}</span>`)+`</button>`}).join("");
+ $("ends").querySelectorAll(".end").forEach(b=>b.onclick=()=>{const e=STORY.ends.find(x=>x.id===b.dataset.id);
+  if(e.hid&&!open){open=true;save(HKEY,"1")}cur=e.id;render()});
+}
+function nodeHTML(n,k,tag){
+    const p0=n.p[cur],rec=typeof p0==="string"&&p0[0]==="r",p=rec?+p0.slice(1):p0,rel=p0!==undefined,[t,opts]=T(n),full=all||opened.has(k);
+    const shown=opts.map((o,i)=>[o,i]).filter(([o,i])=>full||(rel&&p===i));
+    let body=shown.map(([o,i])=>{let cls="opt";if(p===i)cls+=" on"+(rec?" rec":"");else if(rel&&p!=="any"&&!rec)cls+=" no";
+     let note=o[1]||"";if(n.hidNote&&n.hidNote.includes(i)&&!open)note="";return `<div class="${cls}">${esc(o[0])}${note?`<i>${esc(note)}</i>`:""}</div>`}).join("");
+    if(p==="any"&&!full)body+=`<div class="opt any">${esc(U().any)}</div>`;
+    return `<button class="node ${rel?"on":"off"}" data-k="${k}" aria-expanded="${full}"><h3><span style="color:inherit;white-space:normal;font-weight:inherit">${tag}${esc(t)}</span><span>${full?"▴":esc(U().more(opts.length))+" ▾"}</span></h3>${body}</button>`}
+function renderMap(){
+ const lanes=STORY.lanes.filter(l=>!l.hid||open);
+ $("map").style.gridTemplateColumns=`96px repeat(${NCH},minmax(0,1fr))`;
+ let h=`<div class="ch" style="border-left:0"></div>`+T(STORY.ch).map(c=>`<div class="ch">${esc(c[0])}<b>${esc(c[1])}</b></div>`).join("");
+ lanes.forEach((ln,li)=>{const last=li===lanes.length-1?" lastrow":"";
+  h+=`<div class="lane${last}"><b>${esc(T(ln)[0])}</b>${esc(T(ln)[1])}</div>`;
+  for(let c=0;c<NCH;c++){
+   const ns=STORY.nodes.map((n,k)=>[n,k]).filter(([n])=>n.ch===c&&n.lane===ln.id);
+   h+=`<div class="cell${ns.length?" has":""}${last}">`+ns.map(([n,k])=>nodeHTML(n,k,"")).join("")+`</div>`;
+  }});
+ $("map").innerHTML=h;
+ /* 手机：按章节顺序排，同一章里按线索顺序，每格前面标是哪条线 */
+ let m="";
+ for(let c=0;c<NCH;c++){
+  const ns=[];lanes.forEach(ln=>STORY.nodes.forEach((n,k)=>{if(n.ch===c&&n.lane===ln.id)ns.push([n,k,ln])}));
+  if(!ns.length)continue;
+  m+=`<div class="mch">${esc(T(STORY.ch)[c][0])}<b>${esc(T(STORY.ch)[c][1])}</b></div>`+ns.map(([n,k,ln])=>nodeHTML(n,k,`<span class="lt">${esc(T(ln)[0])}</span>`)).join("");
+ }
+ $("mapm").innerHTML=m;
+ document.querySelectorAll("#map .node,#mapm .node").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;opened.has(k)?opened.delete(k):opened.add(k);renderMap()});
+ $("mapTitle").textContent=U().mapT(endName(cur));
+ $("mapLede").textContent=(T(STORY.lede)[cur]||"")+U().offNote;
+ $("expand").textContent=U().expand[all?1:0];
+}
+function stepsFor(){const S=T(STORY.steps);if(S.own&&S.own[cur])return S.own[cur];
+ const ov=(S.over&&S.over[cur])||{};
+ return S.base.filter(s=>!(s[2]&&ov[s[2]]===null)).map(s=>s[2]&&ov[s[2]]?ov[s[2]]:s);}
+function renderSide(){
+ $("stepTitle").textContent=U().stepT(endName(cur));$("stepLede").textContent=U().stepL;
+ $("steps").innerHTML=stepsFor().map(s=>s[0][0]==="#"?`<div class="chh">${esc(T(STORY.ch)[+s[0].slice(1)-1].join(U().chSep))}</div>`:`<li class="${s[1]?"key":""}">${esc(s[0])}</li>`).join("");
+ let h="";
+ (STORY.meters||[]).forEach(m=>{const t=T(m),v=m.vals[cur],max=m.max,seg=m.seg||5;
+  h+=`<div class="card"><h2>${esc(t.t)}</h2><p class="lede" style="margin:0">${esc(t.l)}</p>`;
+  if(v!==undefined&&v!==null){h+=`<div class="gauge" style="grid-template-columns:repeat(${seg},minmax(0,1fr))">`+Array.from({length:seg},(_,i)=>`<span class="${(i+1)*max/seg<=v+1e-9?"f":""}"></span>`).join("")+`</div><div class="gnote"><span>${esc(U().gval(v))}</span><span>${esc(t.need||"")}</span><span>${max}</span></div>`}
+  h+=`<ul class="tl">`+t.items.map(x=>`<li><span>${esc(x[0])}</span><span class="v ${x[1]>0?"up":"dn"}">${typeof x[1]==="number"?(x[1]>0?"+":"−")+Math.abs(x[1]):esc(x[1])}</span></li>`).join("")+`</ul></div>`});
+ (STORY.tables||[]).forEach(tb=>{if(tb.hid&&!open)return;const t=T(tb);
+  h+=`<div class="card"><h2>${esc(t.t)}</h2>${t.l?`<p class="lede" style="margin:0">${esc(t.l)}</p>`:""}<div class="scroll"><table class="stack"><thead><tr>${t.head.map(x=>`<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>`+
+  t.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${esc(t.head[i])}">${esc(c)}</td>`).join("")}</tr>`).join("")+`</tbody></table></div></div>`});
+ $("side").innerHTML=h;$("lower").classList.toggle("solo",!h);
+}
+function render(){
+ document.documentElement.lang={zh:"zh-CN",tc:"zh-TW",en:"en"}[L];
+ document.title=T(STORY.ui).title+(L==="en"?": Every Ending Guide":"　全結局攻略".replace("結",L==="zh"?"结":"結"));
+ document.body.classList.toggle("hidmode",!!(STORY.ends.find(e=>e.id===cur)||{}).hid);
+ $("brand").innerHTML=U().brand;$("title").textContent=T(STORY.ui).title;$("sub").textContent=T(STORY.ui).sub;$("foot").textContent=U().foot;
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ renderEnds();renderMap();renderSide();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;save("narra_guide_lang",L);render()});
+$("expand").onclick=()=>{all=!all;opened.clear();renderMap()};
+render();
+}
+</script>
+</body>
+</html>

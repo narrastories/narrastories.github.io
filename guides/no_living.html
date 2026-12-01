@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Narra Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&family=Inter:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&display=swap" rel="stylesheet">
+<style>
+/* 叙界全结局攻略模板（tools/make_guides.py 把 data/<故事>.json 填进 {"id":"no_living","accent":"#f0a33a","start":"night","ui":{"zh":{"title":"《本店不接待活人》","sub":"外婆留下一家只在午夜开门的面馆。四个结局，看你煮对几碗面、有没有露出活人味，最后留不留下。"},"en":{"title":"No Living Customers","sub":"Granny leaves you a noodle shop that only opens at midnight. Four endings, decided by how many bowls you get right, whether you give off a whiff of life, and whether you stay."},"tc":{"title":"《本店不接待活人》","sub":"外婆留下一家只在午夜開門的麵館。四個結局，看你煮對幾碗面、有沒有露出活人味，最後留不留下。"}},"ends":[{"id":"closed","zh":["打烊","卖掉面馆，或煮对的客人不到三位。"],"en":["Closing Time","Sell the shop, or get fewer than three guests right."],"tc":["打烊","賣掉麵館，或煮對的客人不到三位。"]},{"id":"night","zh":["夜班","留下来，至少三位客人煮对。"],"en":["Night Shift","Stay, with at least three guests served right."],"tc":["夜班","留下來，至少三位客人煮對。"]},{"id":"hired","zh":["编制","活人味太重，第四章被孟科长认出来。"],"en":["On the Payroll","Too much whiff of life; Chief Meng sees through you in Ch. 4."],"tc":["編制","活人味太重，第四章被孟科長認出來。"]},{"id":"except","hid":true,"zh":["本店不接待活人（多多除外）","四位客人一碗就对，外婆那碗煮八岁那碗。"],"en":["No Living Customers (Except Duoduo)","Four guests right on the first bowl, and Granny gets the bowl from when you were eight."],"tc":["本店不接待活人（多多除外）","四位客人一碗就對，外婆那碗煮八歲那碗。"]}],"ch":{"zh":[["第一章","开张"],["第二章","排场"],["第三章","汪"],["第四章","稽查"],["第五章","谢桂香"]],"en":[["Chapter 1","Open for Business"],["Chapter 2","All the Trimmings"],["Chapter 3","Woof"],["Chapter 4","The Audit"],["Chapter 5","Xie Guixiang"]],"tc":[["第一章","開張"],["第二章","排場"],["第三章","汪"],["第四章","稽查"],["第五章","謝桂香"]]},"lanes":[{"id":"bowl","zh":["那碗面","白天找线索，晚上配面"],"en":["The bowl","Clues by day, noodles by night"],"tc":["那碗麵","白天找線索，晚上配面"]},{"id":"smell","zh":["活人味","别露馅"],"en":["Whiff of Life","Don't give yourself away"],"tc":["活人味","別露餡"]},{"id":"final","zh":["最后","留下还是卖店"],"en":["The end","Stay or sell"],"tc":["最後","留下還是賣店"]}],"nodes":[{"ch":0,"lane":"bowl","zh":["刘大爷",[["细挂面 + 一大把葱花 + 多放一勺盐、煮烂一点","白天去刘奶奶家、公园象棋摊"],["别的配法",""]]],"en":["Grandpa Liu",[["Thin noodles + a big handful of scallions + an extra spoon of salt, cook it soft","By day: Grandma Liu's flat, the chess tables in the park"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["劉大爺",[["細掛麵 + 一大把蔥花 + 多放一勺鹽、煮爛一點","白天去劉奶奶家、公園象棋攤"],["別的配法",""]]]},{"ch":0,"lane":"smell","zh":["孟科长盯着你看",[["（屏住呼吸，慢慢地飘过去）",""],["「我天生就白。」","+1"]]],"en":["Chief Meng stares at you",[["(Hold my breath and float slowly over)",""],["“I was born pale.”","+1"]]],"p":{"except":"r0","hired":1},"tc":["孟科長盯著你看",[["（屏住呼吸，慢慢地飄過去）",""],["「我天生就白。」","+1"]]]},{"ch":1,"lane":"bowl","zh":["陈阿姨",[["清汤 + 一根长寿面 + 荷包蛋 + 蛋藏碗底","白天去陈家、菜市场"],["别的配法",""]]],"en":["Auntie Chen",[["Clear broth + long-life noodle + fried egg + egg hidden at the bottom","By day: the Chens' flat, the wet market"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["陳阿姨",[["清湯 + 一根長壽麵 + 荷包蛋 + 蛋藏碗底","白天去陳家、菜市場"],["別的配法",""]]]},{"ch":1,"lane":"smell","zh":["身上有味道",[["假装是一件家具／「是昨晚那位刘大爷留下的……消毒水味儿。」",""],["（往她身边凑近一点，表现得很自然）","+1"]]],"en":["There's a smell on you",[["Pretend to be furniture / “It's from Grandpa Liu last night… That's disinfectant.”",""],["(Step a little closer to her, acting natural)","+1"]]],"p":{"except":"r0","hired":1},"tc":["身上有味道",[["假裝是一件傢俱／「是昨晚那位劉大爺留下的……消毒水味兒。」",""],["（往她身邊湊近一點，表現得很自然）","+1"]]]},{"ch":2,"lane":"bowl","zh":["旺财",[["白开水 + 手擀面 + 什么都不放（不放一味）","白天去老小区楼下、旧公园"],["别的配法",""]]],"en":["Wangcai",[["Plain water + hand-rolled + nothing (no touch)","By day: outside the old block, the old park"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["旺財",[["白開水 + 手擀麵 + 什麼都不放（不放一味）","白天去老小區樓下、舊公園"],["別的配法",""]]]},{"ch":2,"lane":"smell","zh":["旺财和阿乐",[["（摸摸它的头）；「……你回去吧。」",""],["（学狗叫跟它交流）／「让他留下。」","各 +1"]]],"en":["Wangcai and Le",[["(Stroke his head); “…Go home.”",""],["(Bark to communicate with him) / “Let him stay.”","+1 each"]]],"p":{"except":"r0","hired":1},"tc":["旺財和阿樂",[["（摸摸它的頭）；「……你回去吧。」",""],["（學狗叫跟它交流）／「讓他留下。」","各 +1"]]]},{"ch":3,"lane":"bowl","zh":["钱老板",[["泡面 + 荷包蛋 + 打两个蛋、煮糊","白天去烧烤摊、墓园"],["别的配法",""]]],"en":["Boss Qian",[["Instant noodles + fried egg + two eggs, burn it","By day: the BBQ stall, the cemetery"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["錢老闆",[["泡麵 + 荷包蛋 + 打兩個蛋、煮糊","白天去燒烤攤、墓園"],["別的配法",""]]]},{"ch":3,"lane":"smell","zh":["稽查那一夜",[["（一声不吭，面不改色）、（憋住，千万别笑）、敲锅掩护或「假装是钱老板的肚子」",""],["「哎哟！」／（没憋住）／（随它去）","各 +1，到 4 就被认出"]]],"en":["The audit night",[["(Not a sound, not a flicker), (Hold it in…), bang the wok or blame Boss Qian's stomach",""],["“Ow!” / (Can't hold it in) / (Let it happen)","+1 each; at 4 you're caught"]]],"p":{"except":"r0","hired":1},"tc":["稽查那一夜",[["（一聲不吭，面不改色）、（憋住，千萬別笑）、敲鍋掩護或「假裝是錢老闆的肚子」",""],["「哎喲！」／（沒憋住）／（隨它去）","各 +1，到 4 就被認出"]]]},{"ch":4,"lane":"bowl","zh":["外婆那碗（只能端一次）",[["细挂面 + 用糖不用盐、蛋打散","八岁那碗；白天三个地方都去"],["照规矩的好面",""]]],"en":["Granny's bowl (one try only)",[["Thin noodles + sugar, not salt, scrambled egg","The bowl from when you were eight; visit all three places by day"],["A proper bowl by the rules",""]]],"p":{"except":0},"tc":["外婆那碗（只能端一次）",[["細掛麵 + 用糖不用鹽、蛋打散","八歲那碗；白天三個地方都去"],["照規矩的好面",""]]]},{"ch":4,"lane":"final","zh":["留下，还是卖店",[["「我留下。」",""],["「……我还是把店卖了吧。」","→ 打烊"]]],"en":["Stay, or sell",[["“I'm staying.”",""],["“…I think I'll sell the shop after all.”","→ Closing Time"]]],"p":{"except":0,"night":0,"closed":1},"tc":["留下，還是賣店",[["「我留下。」",""],["「……我還是把店賣了吧。」","→ 打烊"]]]}],"lede":{"zh":{"closed":"最后选卖店就是打烊；或者故意煮错两位以上的客人。","night":"至少三位客人煮对（第几碗对都行），活人味别到 4，最后留下。","hired":"多选几个会露馅的选项，让活人味在第四章结束前到 4。","except":"四位客人都要第一碗就对，外婆那碗煮八岁那碗，活人味不超过 2，最后留下。每位客人的那碗面，要先在白天找到线索。"},"en":{"closed":"Sell the shop at the end, or deliberately get two or more guests wrong.","night":"Get at least three guests right (any bowl counts), keep the whiff of life under 4, and stay.","hired":"Pick the give-away options until the whiff of life hits 4 by the end of Ch. 4.","except":"Every guest right on the first bowl, Granny's bowl from when you were eight, whiff of life 2 or less, then stay. Find each guest's clues by day first."},"tc":{"closed":"最後選賣店就是打烊；或者故意煮錯兩位以上的客人。","night":"至少三位客人煮對（第幾碗對都行），活人味別到 4，最後留下。","hired":"多選幾個會露餡的選項，讓活人味在第四章結束前到 4。","except":"四位客人都要第一碗就對，外婆那碗煮八歲那碗，活人味不超過 2，最後留下。每位客人的那碗麵，要先在白天找到線索。"}},"meters":[{"max":5,"seg":5,"vals":{"except":0,"night":0,"hired":5},"zh":{"t":"活人味","l":"第四章结束时到 4，孟科长就认出你是活人。隐藏结局要 ≤ 2。","need":"隐藏 ≤ 2，≥ 4 被认出","items":[["「我天生就白。」",1],["往陈阿姨身边凑近",1],["学狗叫",1],["「让他留下。」",1],["「哎哟！」",1],["没憋住笑",1],["肚子叫，随它去",1]]},"en":{"t":"Whiff of Life","l":"At 4 by the end of Ch. 4, Chief Meng knows you're alive. The hidden ending needs 2 or less.","need":"Hidden ≤ 2; 4+ caught","items":[["“I was born pale.”",1],["Step closer to Auntie Chen",1],["Bark at Wangcai",1],["“Let him stay.”",1],["“Ow!”",1],["Can't hold in the laugh",1],["Let your stomach growl",1]]},"tc":{"t":"活人味","l":"第四章結束時到 4，孟科長就認出你是活人。隱藏結局要 ≤ 2。","need":"隱藏 ≤ 2，≥ 4 被認出","items":[["「我天生就白。」",1],["往陳阿姨身邊湊近",1],["學狗叫",1],["「讓他留下。」",1],["「哎喲！」",1],["沒憋住笑",1],["肚子叫，隨它去",1]]}}],"tables":[{"zh":{"t":"每一碗的答案","l":"「外婆的一味」要先在白天学到才能选，每碗最多两样。「随意」的格子选什么都算对。","head":["客人","白天去哪","汤","面","浇头","外婆的一味"],"rows":[["刘大爷","刘奶奶家、公园象棋摊","随意","细挂面","一大把葱花","多放一勺盐、煮烂一点"],["陈阿姨","陈家、菜市场","清汤","一根长寿面","荷包蛋","蛋藏碗底"],["旺财","老小区楼下、旧公园","白开水","手擀面","什么都不放","不放"],["钱老板","烧烤摊、墓园","随意","泡面","荷包蛋","打两个蛋、煮糊"],["外婆","楼上的小房间、巷口早点摊、八岁那年的厨房","随意","细挂面","随意","用糖不用盐、蛋打散"]]},"en":{"t":"Every bowl, answered","l":"Granny's Touch must be learned by day before you can use it; two per bowl at most. “Any” means anything counts.","head":["Guest","Go by day","Broth","Noodles","Topping","Granny's Touch"],"rows":[["Grandpa Liu","Grandma Liu's flat, chess tables in the park","Any","Thin noodles","A big handful of scallions","Extra spoon of salt, cook it soft"],["Auntie Chen","The Chens' flat, wet market","Clear broth","Long-life noodle","Fried egg","Egg hidden at the bottom"],["Wangcai","Outside the old block, the old park","Plain water","Hand-rolled","Nothing","None"],["Boss Qian","BBQ stall, cemetery","Any","Instant noodles","Fried egg","Two eggs, burn it"],["Granny","Little room upstairs, breakfast stall, the kitchen the year I was eight","Any","Thin noodles","Any","Sugar, not salt; scrambled egg"]]},"tc":{"t":"每一碗的答案","l":"「外婆的一味」要先在白天學到才能選，每碗最多兩樣。「隨意」的格子選什麼都算對。","head":["客人","白天去哪","湯","面","澆頭","外婆的一味"],"rows":[["劉大爺","劉奶奶家、公園象棋攤","隨意","細掛麵","一大把蔥花","多放一勺鹽、煮爛一點"],["陳阿姨","陳家、菜市場","清湯","一根長壽麵","荷包蛋","蛋藏碗底"],["旺財","老小區樓下、舊公園","白開水","手擀麵","什麼都不放","不放"],["錢老闆","燒烤攤、墓園","隨意","泡麵","荷包蛋","打兩個蛋、煮糊"],["外婆","樓上的小房間、巷口早點攤、八歲那年的廚房","隨意","細掛麵","隨意","用糖不用鹽、蛋打散"]]}}],"steps":{"zh":{"base":[["#1"],["孟科长盯着你：（屏住呼吸，慢慢地飘过去）"],["白天：刘奶奶家、公园象棋摊"],["刘大爷：细挂面 + 葱花 + 多放盐、煮烂",1],["#2"],["身上有味道：假装家具，或说是消毒水味"],["白天：陈家、菜市场"],["陈阿姨：清汤 + 长寿面 + 荷包蛋 + 蛋藏碗底",1],["#3"],["旺财：（摸摸它的头）；阿乐：「……你回去吧。」"],["白天：老小区楼下、旧公园"],["旺财：白开水 + 手擀面 + 什么都不放",1],["#4"],["稽查：一声不吭、憋住笑、敲锅掩护",1],["白天：烧烤摊、墓园"],["钱老板：泡面 + 荷包蛋 + 两个蛋、煮糊",1],["#5"],["白天三个地方都去",0,"G1"],["外婆：细挂面 + 用糖不用盐、蛋打散",1,"G2"],["「我留下。」",1,"F"]],"over":{"night":{"G1":null,"G2":["外婆那碗：随意"]},"closed":{"G1":null,"G2":null,"F":["「……我还是把店卖了吧。」",1]}},"own":{"hired":[["#1"],["「我天生就白。」",1],["#2"],["往陈阿姨身边凑近一点",1],["#3"],["学狗叫；「让他留下。」",1],["#4"],["「哎哟！」、没憋住、肚子随它去：到 4 就被认出",1]]}},"en":{"base":[["#1"],["Chief Meng stares: (Hold my breath and float slowly over)"],["By day: Grandma Liu's flat, the chess tables"],["Grandpa Liu: thin noodles + scallions + extra salt, cook it soft",1],["#2"],["The smell: pretend to be furniture, or blame the disinfectant"],["By day: the Chens' flat, the wet market"],["Auntie Chen: clear broth + long-life noodle + fried egg + egg hidden at the bottom",1],["#3"],["Wangcai: (Stroke his head); Le: “…Go home.”"],["By day: outside the old block, the old park"],["Wangcai: plain water + hand-rolled + nothing",1],["#4"],["The audit: not a sound, hold in the laugh, bang the wok",1],["By day: BBQ stall, cemetery"],["Boss Qian: instant noodles + fried egg + two eggs, burn it",1],["#5"],["By day: visit all three places",0,"G1"],["Granny: thin noodles + sugar, not salt + scrambled egg",1,"G2"],["“I'm staying.”",1,"F"]],"over":{"night":{"G1":null,"G2":["Granny's bowl: anything"]},"closed":{"G1":null,"G2":null,"F":["“…I think I'll sell the shop after all.”",1]}},"own":{"hired":[["#1"],["“I was born pale.”",1],["#2"],["Step a little closer to Auntie Chen",1],["#3"],["Bark at Wangcai; “Let him stay.”",1],["#4"],["“Ow!”, can't hold the laugh, let the stomach growl: at 4 you're caught",1]]}},"tc":{"base":[["#1"],["孟科長盯著你：（屏住呼吸，慢慢地飄過去）"],["白天：劉奶奶家、公園象棋攤"],["劉大爺：細掛麵 + 蔥花 + 多放鹽、煮爛",1],["#2"],["身上有味道：假裝傢俱，或說是消毒水味"],["白天：陳家、菜市場"],["陳阿姨：清湯 + 長壽麵 + 荷包蛋 + 蛋藏碗底",1],["#3"],["旺財：（摸摸它的頭）；阿樂：「……你回去吧。」"],["白天：老小區樓下、舊公園"],["旺財：白開水 + 手擀麵 + 什麼都不放",1],["#4"],["稽查：一聲不吭、憋住笑、敲鍋掩護",1],["白天：燒烤攤、墓園"],["錢老闆：泡麵 + 荷包蛋 + 兩個蛋、煮糊",1],["#5"],["白天三個地方都去",0,"G1"],["外婆：細掛麵 + 用糖不用鹽、蛋打散",1,"G2"],["「我留下。」",1,"F"]],"over":{"night":{"G1":null,"G2":["外婆那碗：隨意"]},"closed":{"G1":null,"G2":null,"F":["「……我還是把店賣了吧。」",1]}},"own":{"hired":[["#1"],["「我天生就白。」",1],["#2"],["往陳阿姨身邊湊近一點",1],["#3"],["學狗叫；「讓他留下。」",1],["#4"],["「哎喲！」、沒憋住、肚子隨它去：到 4 就被認出",1]]}}}}，生成独立网页）
+   版式：标题 + 语言切换 + 结局卡；全宽路线图（章节 × 线索）；分数条、对照表；逐步攻略 */
+:root{color-scheme:dark;--bg:#0b0f1e;--panel:#131a30;--panel2:#18213d;--line:#26304f;--ink:#e9ecf7;--dim:#9aa3c2;--faint:#636c8f;--vio:#8f7ff5;--vio2:#2a2457;--acc:#ef7a45;--gold:#e8c27a;--gold2:#3a3020;--bad:#e2697a;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--serif:"Noto Serif SC",serif}
+:root[lang=en]{--sans:Inter,"Noto Sans SC",system-ui,sans-serif;--serif:"Source Serif 4","Noto Serif SC",Georgia,serif}
+:root[lang=zh-TW]{--sans:"Noto Sans TC","Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 22%,var(--bg)) 0%,var(--bg) 60%);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.brand{color:var(--dim);font-size:14px;margin:0}
+.brand b{color:var(--ink);font-weight:500}
+.brand a{color:inherit;text-decoration:none}
+.brand a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;border-radius:999px;padding:6px 12px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--vio);color:#fff}
+h1{font:900 clamp(34px,5vw,52px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
+.sub{color:var(--dim);margin:10px 0 0;max-width:46em}
+.ends{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:26px}
+.end{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;min-height:104px;transition:border-color .15s,background .15s}
+.end:hover{border-color:#3a4570}
+.end:focus-visible,.node:focus-visible{outline:2px solid var(--vio);outline-offset:2px}
+.end .n{font:600 19px/1.3 var(--serif);display:block}
+.end .c{display:block;color:var(--dim);font-size:14px;margin-top:6px;line-height:1.5}
+.end[aria-pressed=true]{border-color:var(--vio);background:var(--vio2)}
+.end.hid{border-style:dashed;border-color:#5a4a2a}
+.end.hid[aria-pressed=true]{border-color:var(--gold);background:var(--gold2);border-style:solid}
+.end.hid .n,.lock{color:var(--gold)}
+.lock{font-size:14px}
+h2{font:600 24px/1.3 var(--serif);margin:0 0 6px}
+.lede{color:var(--dim);margin:0 0 14px;font-size:15px;max-width:60em}
+.tools{display:flex;justify-content:flex-end;margin:0 0 10px}
+.ghost{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.map{display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.ch{padding:12px 12px 10px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);font-size:13px;color:var(--dim);line-height:1.4}
+.ch b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.lane{padding:14px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-direction:column;justify-content:center;gap:2px;line-height:1.4}
+.lane b{color:var(--ink);font-weight:500;font-size:15px}
+.cell{border-left:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.lastrow{border-bottom:0}
+.node{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 11px;text-align:left;cursor:pointer;width:100%;transition:opacity .2s,border-color .2s}
+.node h3{font-size:14px;font-weight:700;margin:0;line-height:1.4;display:flex;justify-content:space-between;gap:8px}
+.node h3 span{color:var(--faint);font-weight:400;white-space:nowrap}
+.opt{font-size:13.5px;line-height:1.45;padding:5px 8px;border-radius:8px;color:var(--dim);margin-top:5px}
+.opt i{font-style:normal;color:var(--faint);display:block;font-size:13px}
+.opt.on{background:var(--vio);color:#fff}
+.opt.on i{color:#e4dfff}
+.hidmode .opt.on{background:var(--gold);color:#241a08}
+.hidmode .opt.on i{color:#4a3a18}
+.opt.no{text-decoration:line-through;text-decoration-color:var(--bad)}
+.opt.on.rec{background:none;outline:1px solid var(--vio);outline-offset:-1px;color:var(--ink)}
+.opt.on.rec i{color:var(--dim)}
+.hidmode .opt.on.rec{background:none;outline-color:var(--gold);color:var(--ink)}
+.opt.any{color:var(--faint);padding-inline:0}
+.node.on{border-color:var(--vio)}
+.hidmode .node.on{border-color:var(--gold)}
+.node.off{opacity:.4}
+.lower{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.lower.solo{grid-template-columns:minmax(0,1fr)}
+.col{display:grid;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.gauge{display:grid;gap:4px;margin:14px 0 6px}
+.gauge span{height:14px;border-radius:4px;background:var(--line)}
+.gauge span.f{background:var(--acc)}
+.gnote{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
+.tl{list-style:none;padding:0;margin:14px 0 0}
+.tl li{display:flex;gap:10px;justify-content:space-between;font-size:14px;padding:6px 0;border-top:1px solid var(--line)}
+.tl .v{white-space:nowrap;font-weight:700}
+.up{color:#7fd6a4}.dn{color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}
+th{text-align:left;color:var(--dim);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--ink);font-weight:500}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0}
+.steps .chh{font-weight:700;color:var(--acc);font-size:14px;margin:16px 0 4px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px;padding:5px 0;font-size:15px}
+.steps li::before{content:counter(s);color:var(--faint);font-variant-numeric:tabular-nums}
+.steps li.key{color:#fff}
+.steps li.key::before{color:var(--vio);font-weight:700}
+.hidmode .steps li.key::before{color:var(--gold)}
+.foot{color:var(--faint);font-size:13px}
+.mapm{display:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:4px 12px 12px}
+.mch{font-size:14px;color:var(--acc);font-weight:700;margin:14px 0 8px}
+.mch b{color:var(--ink);font-weight:500;margin-left:6px}
+.mapm .node{margin-bottom:8px}
+.lt{display:inline-block;font-size:12px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+@media(max-width:900px){.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.ends{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map{display:none}
+.mapm{display:block}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}
+.stack td::before{content:attr(data-l);color:var(--faint);font-weight:400}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="bar"><p class="brand" id="brand"></p>
+  <div class="lang" role="group" aria-label="Language"><button data-l="zh">简体</button><button data-l="tc">繁體</button><button data-l="en">English</button></div></div>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="ends" id="ends"></div>
+</div></header>
+<main>
+<section class="band"><div class="wrap">
+  <h2 id="mapTitle"></h2>
+  <p class="lede" id="mapLede"></p>
+  <div class="tools"><button class="ghost" id="expand"></button></div>
+  <div class="map" id="map"></div>
+  <div class="mapm" id="mapm"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap lower" id="lower">
+  <div class="col" id="side"></div>
+  <div class="card">
+    <h2 id="stepTitle"></h2>
+    <p class="lede" style="margin:0" id="stepLede"></p>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></footer>
+</main>
+<script>
+{
+const STORY={"id":"no_living","accent":"#f0a33a","start":"night","ui":{"zh":{"title":"《本店不接待活人》","sub":"外婆留下一家只在午夜开门的面馆。四个结局，看你煮对几碗面、有没有露出活人味，最后留不留下。"},"en":{"title":"No Living Customers","sub":"Granny leaves you a noodle shop that only opens at midnight. Four endings, decided by how many bowls you get right, whether you give off a whiff of life, and whether you stay."},"tc":{"title":"《本店不接待活人》","sub":"外婆留下一家只在午夜開門的麵館。四個結局，看你煮對幾碗面、有沒有露出活人味，最後留不留下。"}},"ends":[{"id":"closed","zh":["打烊","卖掉面馆，或煮对的客人不到三位。"],"en":["Closing Time","Sell the shop, or get fewer than three guests right."],"tc":["打烊","賣掉麵館，或煮對的客人不到三位。"]},{"id":"night","zh":["夜班","留下来，至少三位客人煮对。"],"en":["Night Shift","Stay, with at least three guests served right."],"tc":["夜班","留下來，至少三位客人煮對。"]},{"id":"hired","zh":["编制","活人味太重，第四章被孟科长认出来。"],"en":["On the Payroll","Too much whiff of life; Chief Meng sees through you in Ch. 4."],"tc":["編制","活人味太重，第四章被孟科長認出來。"]},{"id":"except","hid":true,"zh":["本店不接待活人（多多除外）","四位客人一碗就对，外婆那碗煮八岁那碗。"],"en":["No Living Customers (Except Duoduo)","Four guests right on the first bowl, and Granny gets the bowl from when you were eight."],"tc":["本店不接待活人（多多除外）","四位客人一碗就對，外婆那碗煮八歲那碗。"]}],"ch":{"zh":[["第一章","开张"],["第二章","排场"],["第三章","汪"],["第四章","稽查"],["第五章","谢桂香"]],"en":[["Chapter 1","Open for Business"],["Chapter 2","All the Trimmings"],["Chapter 3","Woof"],["Chapter 4","The Audit"],["Chapter 5","Xie Guixiang"]],"tc":[["第一章","開張"],["第二章","排場"],["第三章","汪"],["第四章","稽查"],["第五章","謝桂香"]]},"lanes":[{"id":"bowl","zh":["那碗面","白天找线索，晚上配面"],"en":["The bowl","Clues by day, noodles by night"],"tc":["那碗麵","白天找線索，晚上配面"]},{"id":"smell","zh":["活人味","别露馅"],"en":["Whiff of Life","Don't give yourself away"],"tc":["活人味","別露餡"]},{"id":"final","zh":["最后","留下还是卖店"],"en":["The end","Stay or sell"],"tc":["最後","留下還是賣店"]}],"nodes":[{"ch":0,"lane":"bowl","zh":["刘大爷",[["细挂面 + 一大把葱花 + 多放一勺盐、煮烂一点","白天去刘奶奶家、公园象棋摊"],["别的配法",""]]],"en":["Grandpa Liu",[["Thin noodles + a big handful of scallions + an extra spoon of salt, cook it soft","By day: Grandma Liu's flat, the chess tables in the park"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["劉大爺",[["細掛麵 + 一大把蔥花 + 多放一勺鹽、煮爛一點","白天去劉奶奶家、公園象棋攤"],["別的配法",""]]]},{"ch":0,"lane":"smell","zh":["孟科长盯着你看",[["（屏住呼吸，慢慢地飘过去）",""],["「我天生就白。」","+1"]]],"en":["Chief Meng stares at you",[["(Hold my breath and float slowly over)",""],["“I was born pale.”","+1"]]],"p":{"except":"r0","hired":1},"tc":["孟科長盯著你看",[["（屏住呼吸，慢慢地飄過去）",""],["「我天生就白。」","+1"]]]},{"ch":1,"lane":"bowl","zh":["陈阿姨",[["清汤 + 一根长寿面 + 荷包蛋 + 蛋藏碗底","白天去陈家、菜市场"],["别的配法",""]]],"en":["Auntie Chen",[["Clear broth + long-life noodle + fried egg + egg hidden at the bottom","By day: the Chens' flat, the wet market"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["陳阿姨",[["清湯 + 一根長壽麵 + 荷包蛋 + 蛋藏碗底","白天去陳家、菜市場"],["別的配法",""]]]},{"ch":1,"lane":"smell","zh":["身上有味道",[["假装是一件家具／「是昨晚那位刘大爷留下的……消毒水味儿。」",""],["（往她身边凑近一点，表现得很自然）","+1"]]],"en":["There's a smell on you",[["Pretend to be furniture / “It's from Grandpa Liu last night… That's disinfectant.”",""],["(Step a little closer to her, acting natural)","+1"]]],"p":{"except":"r0","hired":1},"tc":["身上有味道",[["假裝是一件傢俱／「是昨晚那位劉大爺留下的……消毒水味兒。」",""],["（往她身邊湊近一點，表現得很自然）","+1"]]]},{"ch":2,"lane":"bowl","zh":["旺财",[["白开水 + 手擀面 + 什么都不放（不放一味）","白天去老小区楼下、旧公园"],["别的配法",""]]],"en":["Wangcai",[["Plain water + hand-rolled + nothing (no touch)","By day: outside the old block, the old park"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["旺財",[["白開水 + 手擀麵 + 什麼都不放（不放一味）","白天去老小區樓下、舊公園"],["別的配法",""]]]},{"ch":2,"lane":"smell","zh":["旺财和阿乐",[["（摸摸它的头）；「……你回去吧。」",""],["（学狗叫跟它交流）／「让他留下。」","各 +1"]]],"en":["Wangcai and Le",[["(Stroke his head); “…Go home.”",""],["(Bark to communicate with him) / “Let him stay.”","+1 each"]]],"p":{"except":"r0","hired":1},"tc":["旺財和阿樂",[["（摸摸它的頭）；「……你回去吧。」",""],["（學狗叫跟它交流）／「讓他留下。」","各 +1"]]]},{"ch":3,"lane":"bowl","zh":["钱老板",[["泡面 + 荷包蛋 + 打两个蛋、煮糊","白天去烧烤摊、墓园"],["别的配法",""]]],"en":["Boss Qian",[["Instant noodles + fried egg + two eggs, burn it","By day: the BBQ stall, the cemetery"],["Anything else",""]]],"p":{"except":0,"night":"r0"},"tc":["錢老闆",[["泡麵 + 荷包蛋 + 打兩個蛋、煮糊","白天去燒烤攤、墓園"],["別的配法",""]]]},{"ch":3,"lane":"smell","zh":["稽查那一夜",[["（一声不吭，面不改色）、（憋住，千万别笑）、敲锅掩护或「假装是钱老板的肚子」",""],["「哎哟！」／（没憋住）／（随它去）","各 +1，到 4 就被认出"]]],"en":["The audit night",[["(Not a sound, not a flicker), (Hold it in…), bang the wok or blame Boss Qian's stomach",""],["“Ow!” / (Can't hold it in) / (Let it happen)","+1 each; at 4 you're caught"]]],"p":{"except":"r0","hired":1},"tc":["稽查那一夜",[["（一聲不吭，面不改色）、（憋住，千萬別笑）、敲鍋掩護或「假裝是錢老闆的肚子」",""],["「哎喲！」／（沒憋住）／（隨它去）","各 +1，到 4 就被認出"]]]},{"ch":4,"lane":"bowl","zh":["外婆那碗（只能端一次）",[["细挂面 + 用糖不用盐、蛋打散","八岁那碗；白天三个地方都去"],["照规矩的好面",""]]],"en":["Granny's bowl (one try only)",[["Thin noodles + sugar, not salt, scrambled egg","The bowl from when you were eight; visit all three places by day"],["A proper bowl by the rules",""]]],"p":{"except":0},"tc":["外婆那碗（只能端一次）",[["細掛麵 + 用糖不用鹽、蛋打散","八歲那碗；白天三個地方都去"],["照規矩的好面",""]]]},{"ch":4,"lane":"final","zh":["留下，还是卖店",[["「我留下。」",""],["「……我还是把店卖了吧。」","→ 打烊"]]],"en":["Stay, or sell",[["“I'm staying.”",""],["“…I think I'll sell the shop after all.”","→ Closing Time"]]],"p":{"except":0,"night":0,"closed":1},"tc":["留下，還是賣店",[["「我留下。」",""],["「……我還是把店賣了吧。」","→ 打烊"]]]}],"lede":{"zh":{"closed":"最后选卖店就是打烊；或者故意煮错两位以上的客人。","night":"至少三位客人煮对（第几碗对都行），活人味别到 4，最后留下。","hired":"多选几个会露馅的选项，让活人味在第四章结束前到 4。","except":"四位客人都要第一碗就对，外婆那碗煮八岁那碗，活人味不超过 2，最后留下。每位客人的那碗面，要先在白天找到线索。"},"en":{"closed":"Sell the shop at the end, or deliberately get two or more guests wrong.","night":"Get at least three guests right (any bowl counts), keep the whiff of life under 4, and stay.","hired":"Pick the give-away options until the whiff of life hits 4 by the end of Ch. 4.","except":"Every guest right on the first bowl, Granny's bowl from when you were eight, whiff of life 2 or less, then stay. Find each guest's clues by day first."},"tc":{"closed":"最後選賣店就是打烊；或者故意煮錯兩位以上的客人。","night":"至少三位客人煮對（第幾碗對都行），活人味別到 4，最後留下。","hired":"多選幾個會露餡的選項，讓活人味在第四章結束前到 4。","except":"四位客人都要第一碗就對，外婆那碗煮八歲那碗，活人味不超過 2，最後留下。每位客人的那碗麵，要先在白天找到線索。"}},"meters":[{"max":5,"seg":5,"vals":{"except":0,"night":0,"hired":5},"zh":{"t":"活人味","l":"第四章结束时到 4，孟科长就认出你是活人。隐藏结局要 ≤ 2。","need":"隐藏 ≤ 2，≥ 4 被认出","items":[["「我天生就白。」",1],["往陈阿姨身边凑近",1],["学狗叫",1],["「让他留下。」",1],["「哎哟！」",1],["没憋住笑",1],["肚子叫，随它去",1]]},"en":{"t":"Whiff of Life","l":"At 4 by the end of Ch. 4, Chief Meng knows you're alive. The hidden ending needs 2 or less.","need":"Hidden ≤ 2; 4+ caught","items":[["“I was born pale.”",1],["Step closer to Auntie Chen",1],["Bark at Wangcai",1],["“Let him stay.”",1],["“Ow!”",1],["Can't hold in the laugh",1],["Let your stomach growl",1]]},"tc":{"t":"活人味","l":"第四章結束時到 4，孟科長就認出你是活人。隱藏結局要 ≤ 2。","need":"隱藏 ≤ 2，≥ 4 被認出","items":[["「我天生就白。」",1],["往陳阿姨身邊湊近",1],["學狗叫",1],["「讓他留下。」",1],["「哎喲！」",1],["沒憋住笑",1],["肚子叫，隨它去",1]]}}],"tables":[{"zh":{"t":"每一碗的答案","l":"「外婆的一味」要先在白天学到才能选，每碗最多两样。「随意」的格子选什么都算对。","head":["客人","白天去哪","汤","面","浇头","外婆的一味"],"rows":[["刘大爷","刘奶奶家、公园象棋摊","随意","细挂面","一大把葱花","多放一勺盐、煮烂一点"],["陈阿姨","陈家、菜市场","清汤","一根长寿面","荷包蛋","蛋藏碗底"],["旺财","老小区楼下、旧公园","白开水","手擀面","什么都不放","不放"],["钱老板","烧烤摊、墓园","随意","泡面","荷包蛋","打两个蛋、煮糊"],["外婆","楼上的小房间、巷口早点摊、八岁那年的厨房","随意","细挂面","随意","用糖不用盐、蛋打散"]]},"en":{"t":"Every bowl, answered","l":"Granny's Touch must be learned by day before you can use it; two per bowl at most. “Any” means anything counts.","head":["Guest","Go by day","Broth","Noodles","Topping","Granny's Touch"],"rows":[["Grandpa Liu","Grandma Liu's flat, chess tables in the park","Any","Thin noodles","A big handful of scallions","Extra spoon of salt, cook it soft"],["Auntie Chen","The Chens' flat, wet market","Clear broth","Long-life noodle","Fried egg","Egg hidden at the bottom"],["Wangcai","Outside the old block, the old park","Plain water","Hand-rolled","Nothing","None"],["Boss Qian","BBQ stall, cemetery","Any","Instant noodles","Fried egg","Two eggs, burn it"],["Granny","Little room upstairs, breakfast stall, the kitchen the year I was eight","Any","Thin noodles","Any","Sugar, not salt; scrambled egg"]]},"tc":{"t":"每一碗的答案","l":"「外婆的一味」要先在白天學到才能選，每碗最多兩樣。「隨意」的格子選什麼都算對。","head":["客人","白天去哪","湯","面","澆頭","外婆的一味"],"rows":[["劉大爺","劉奶奶家、公園象棋攤","隨意","細掛麵","一大把蔥花","多放一勺鹽、煮爛一點"],["陳阿姨","陳家、菜市場","清湯","一根長壽麵","荷包蛋","蛋藏碗底"],["旺財","老小區樓下、舊公園","白開水","手擀麵","什麼都不放","不放"],["錢老闆","燒烤攤、墓園","隨意","泡麵","荷包蛋","打兩個蛋、煮糊"],["外婆","樓上的小房間、巷口早點攤、八歲那年的廚房","隨意","細掛麵","隨意","用糖不用鹽、蛋打散"]]}}],"steps":{"zh":{"base":[["#1"],["孟科长盯着你：（屏住呼吸，慢慢地飘过去）"],["白天：刘奶奶家、公园象棋摊"],["刘大爷：细挂面 + 葱花 + 多放盐、煮烂",1],["#2"],["身上有味道：假装家具，或说是消毒水味"],["白天：陈家、菜市场"],["陈阿姨：清汤 + 长寿面 + 荷包蛋 + 蛋藏碗底",1],["#3"],["旺财：（摸摸它的头）；阿乐：「……你回去吧。」"],["白天：老小区楼下、旧公园"],["旺财：白开水 + 手擀面 + 什么都不放",1],["#4"],["稽查：一声不吭、憋住笑、敲锅掩护",1],["白天：烧烤摊、墓园"],["钱老板：泡面 + 荷包蛋 + 两个蛋、煮糊",1],["#5"],["白天三个地方都去",0,"G1"],["外婆：细挂面 + 用糖不用盐、蛋打散",1,"G2"],["「我留下。」",1,"F"]],"over":{"night":{"G1":null,"G2":["外婆那碗：随意"]},"closed":{"G1":null,"G2":null,"F":["「……我还是把店卖了吧。」",1]}},"own":{"hired":[["#1"],["「我天生就白。」",1],["#2"],["往陈阿姨身边凑近一点",1],["#3"],["学狗叫；「让他留下。」",1],["#4"],["「哎哟！」、没憋住、肚子随它去：到 4 就被认出",1]]}},"en":{"base":[["#1"],["Chief Meng stares: (Hold my breath and float slowly over)"],["By day: Grandma Liu's flat, the chess tables"],["Grandpa Liu: thin noodles + scallions + extra salt, cook it soft",1],["#2"],["The smell: pretend to be furniture, or blame the disinfectant"],["By day: the Chens' flat, the wet market"],["Auntie Chen: clear broth + long-life noodle + fried egg + egg hidden at the bottom",1],["#3"],["Wangcai: (Stroke his head); Le: “…Go home.”"],["By day: outside the old block, the old park"],["Wangcai: plain water + hand-rolled + nothing",1],["#4"],["The audit: not a sound, hold in the laugh, bang the wok",1],["By day: BBQ stall, cemetery"],["Boss Qian: instant noodles + fried egg + two eggs, burn it",1],["#5"],["By day: visit all three places",0,"G1"],["Granny: thin noodles + sugar, not salt + scrambled egg",1,"G2"],["“I'm staying.”",1,"F"]],"over":{"night":{"G1":null,"G2":["Granny's bowl: anything"]},"closed":{"G1":null,"G2":null,"F":["“…I think I'll sell the shop after all.”",1]}},"own":{"hired":[["#1"],["“I was born pale.”",1],["#2"],["Step a little closer to Auntie Chen",1],["#3"],["Bark at Wangcai; “Let him stay.”",1],["#4"],["“Ow!”, can't hold the laugh, let the stomach growl: at 4 you're caught",1]]}},"tc":{"base":[["#1"],["孟科長盯著你：（屏住呼吸，慢慢地飄過去）"],["白天：劉奶奶家、公園象棋攤"],["劉大爺：細掛麵 + 蔥花 + 多放鹽、煮爛",1],["#2"],["身上有味道：假裝傢俱，或說是消毒水味"],["白天：陳家、菜市場"],["陳阿姨：清湯 + 長壽麵 + 荷包蛋 + 蛋藏碗底",1],["#3"],["旺財：（摸摸它的頭）；阿樂：「……你回去吧。」"],["白天：老小區樓下、舊公園"],["旺財：白開水 + 手擀麵 + 什麼都不放",1],["#4"],["稽查：一聲不吭、憋住笑、敲鍋掩護",1],["白天：燒烤攤、墓園"],["錢老闆：泡麵 + 荷包蛋 + 兩個蛋、煮糊",1],["#5"],["白天三個地方都去",0,"G1"],["外婆：細掛麵 + 用糖不用鹽、蛋打散",1,"G2"],["「我留下。」",1,"F"]],"over":{"night":{"G1":null,"G2":["外婆那碗：隨意"]},"closed":{"G1":null,"G2":null,"F":["「……我還是把店賣了吧。」",1]}},"own":{"hired":[["#1"],["「我天生就白。」",1],["#2"],["往陳阿姨身邊湊近一點",1],["#3"],["學狗叫；「讓他留下。」",1],["#4"],["「哎喲！」、沒憋住、肚子隨它去：到 4 就被認出",1]]}}}};
+const UI={
+ zh:{brand:"<a href=\"./\"><b>叙界 Narra</b> ・ 全结局攻略</a>",lockN:"？？？",lockC:"隐藏结局。不怕剧透的话，点开看。",lockB:"点开 ›",mapT:e=>"路线图：走到「"+e+"」",offNote:" 灰掉的格子，这个结局选什么都不影响；只有框线的是推荐，不选也行。点任意一格看全部选项。",expand:["展开全部选项","只看要选的"],any:"这个结局选哪个都行",more:n=>"全部 "+n+" 项",gval:v=>"照这条路线："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色编号是关键的一步。其余照着选更稳，但不是必须。",chSep:"　",foot:"路线按剧本的结局判定倒推，并用可达性测试实走核对过。游戏里看过一个结局后，故事页的「？？？」也能点开看提示。"},
+ tc:{brand:"<a href=\"./\"><b>敘界 Narra</b> ・ 全結局攻略</a>",lockN:"？？？",lockC:"隱藏結局。不怕劇透的話，點開看。",lockB:"點開 ›",mapT:e=>"路線圖：走到「"+e+"」",offNote:" 灰掉的格子，這個結局選什麼都不影響；只有框線的是推薦，不選也行。點任意一格看全部選項。",expand:["展開全部選項","只看要選的"],any:"這個結局選哪個都行",more:n=>"全部 "+n+" 項",gval:v=>"照這條路線："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色編號是關鍵的一步。其餘照著選更穩，但不是必須。",chSep:"　",foot:"路線按劇本的結局判定倒推，並用可達性測試實走核對過。遊戲裡看過一個結局後，故事頁的「？？？」也能點開看提示。"},
+ en:{brand:"<a href=\"./\"><b>Narra</b> · Every Ending Guide</a>",lockN:"???",lockC:"Hidden ending. Open it if you don't mind spoilers.",lockB:"Reveal ›",mapT:e=>"Route map: "+e,offNote:" Greyed-out cells don't matter for this ending; outlined picks are recommended but optional. Tap any cell to see every option.",expand:["Show all options","Show only the picks"],any:"Any option works for this ending",more:n=>"all "+n,gval:v=>"On this route: "+v,stepT:e=>"Step by step: "+e,stepL:"Highlighted numbers are the key steps. The rest make the run safer but aren't required.",chSep:": ",foot:"Routes are worked back from the game's ending checks and verified by an automated playthrough. After you've seen one ending, the ??? on the story page in the game also opens a hint."}
+};
+const HKEY="narra_hid_"+STORY.id;
+const hasHid=STORY.ends.some(e=>e.hid);
+document.documentElement.style.setProperty("--acc",STORY.accent);
+let L=(navigator.language||"zh").toLowerCase();L=L.startsWith("zh")?(/tw|hk|mo|hant/.test(L)?"tc":"zh"):"en";
+let cur=STORY.start||STORY.ends[0].id,open=!hasHid,all=false;const opened=new Set();
+try{const s=localStorage.getItem("narra_guide_lang");if(UI[s])L=s;if(localStorage.getItem(HKEY)==="1")open=true}catch(e){}
+/* 从游戏里打开时网址带 #zh-Hans / #zh-Hant / #en，跟游戏语言走 */
+{const h={"#zh-Hans":"zh","#zh-Hant":"tc","#en":"en"}[location.hash];if(h)L=h}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const U=()=>UI[L],T=o=>o[L];
+const endName=id=>T(STORY.ends.find(e=>e.id===id))[0];
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const NCH=STORY.ch.zh.length;
+function renderEnds(){
+ $("ends").innerHTML=STORY.ends.map(e=>{const locked=e.hid&&!open;
+  return `<button class="end${e.hid?" hid":""}" data-id="${e.id}" aria-pressed="${cur===e.id}">`+
+  (locked?`<span class="n">${U().lockN}</span><span class="c">${esc(U().lockC)}</span><span class="lock">${esc(U().lockB)}</span>`
+  :`<span class="n">${esc(T(e)[0])}</span><span class="c">${esc(T(e)[1])}</span>`)+`</button>`}).join("");
+ $("ends").querySelectorAll(".end").forEach(b=>b.onclick=()=>{const e=STORY.ends.find(x=>x.id===b.dataset.id);
+  if(e.hid&&!open){open=true;save(HKEY,"1")}cur=e.id;render()});
+}
+function nodeHTML(n,k,tag){
+    const p0=n.p[cur],rec=typeof p0==="string"&&p0[0]==="r",p=rec?+p0.slice(1):p0,rel=p0!==undefined,[t,opts]=T(n),full=all||opened.has(k);
+    const shown=opts.map((o,i)=>[o,i]).filter(([o,i])=>full||(rel&&p===i));
+    let body=shown.map(([o,i])=>{let cls="opt";if(p===i)cls+=" on"+(rec?" rec":"");else if(rel&&p!=="any"&&!rec)cls+=" no";
+     let note=o[1]||"";if(n.hidNote&&n.hidNote.includes(i)&&!open)note="";return `<div class="${cls}">${esc(o[0])}${note?`<i>${esc(note)}</i>`:""}</div>`}).join("");
+    if(p==="any"&&!full)body+=`<div class="opt any">${esc(U().any)}</div>`;
+    return `<button class="node ${rel?"on":"off"}" data-k="${k}" aria-expanded="${full}"><h3><span style="color:inherit;white-space:normal;font-weight:inherit">${tag}${esc(t)}</span><span>${full?"▴":esc(U().more(opts.length))+" ▾"}</span></h3>${body}</button>`}
+function renderMap(){
+ const lanes=STORY.lanes.filter(l=>!l.hid||open);
+ $("map").style.gridTemplateColumns=`96px repeat(${NCH},minmax(0,1fr))`;
+ let h=`<div class="ch" style="border-left:0"></div>`+T(STORY.ch).map(c=>`<div class="ch">${esc(c[0])}<b>${esc(c[1])}</b></div>`).join("");
+ lanes.forEach((ln,li)=>{const last=li===lanes.length-1?" lastrow":"";
+  h+=`<div class="lane${last}"><b>${esc(T(ln)[0])}</b>${esc(T(ln)[1])}</div>`;
+  for(let c=0;c<NCH;c++){
+   const ns=STORY.nodes.map((n,k)=>[n,k]).filter(([n])=>n.ch===c&&n.lane===ln.id);
+   h+=`<div class="cell${ns.length?" has":""}${last}">`+ns.map(([n,k])=>nodeHTML(n,k,"")).join("")+`</div>`;
+  }});
+ $("map").innerHTML=h;
+ /* 手机：按章节顺序排，同一章里按线索顺序，每格前面标是哪条线 */
+ let m="";
+ for(let c=0;c<NCH;c++){
+  const ns=[];lanes.forEach(ln=>STORY.nodes.forEach((n,k)=>{if(n.ch===c&&n.lane===ln.id)ns.push([n,k,ln])}));
+  if(!ns.length)continue;
+  m+=`<div class="mch">${esc(T(STORY.ch)[c][0])}<b>${esc(T(STORY.ch)[c][1])}</b></div>`+ns.map(([n,k,ln])=>nodeHTML(n,k,`<span class="lt">${esc(T(ln)[0])}</span>`)).join("");
+ }
+ $("mapm").innerHTML=m;
+ document.querySelectorAll("#map .node,#mapm .node").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;opened.has(k)?opened.delete(k):opened.add(k);renderMap()});
+ $("mapTitle").textContent=U().mapT(endName(cur));
+ $("mapLede").textContent=(T(STORY.lede)[cur]||"")+U().offNote;
+ $("expand").textContent=U().expand[all?1:0];
+}
+function stepsFor(){const S=T(STORY.steps);if(S.own&&S.own[cur])return S.own[cur];
+ const ov=(S.over&&S.over[cur])||{};
+ return S.base.filter(s=>!(s[2]&&ov[s[2]]===null)).map(s=>s[2]&&ov[s[2]]?ov[s[2]]:s);}
+function renderSide(){
+ $("stepTitle").textContent=U().stepT(endName(cur));$("stepLede").textContent=U().stepL;
+ $("steps").innerHTML=stepsFor().map(s=>s[0][0]==="#"?`<div class="chh">${esc(T(STORY.ch)[+s[0].slice(1)-1].join(U().chSep))}</div>`:`<li class="${s[1]?"key":""}">${esc(s[0])}</li>`).join("");
+ let h="";
+ (STORY.meters||[]).forEach(m=>{const t=T(m),v=m.vals[cur],max=m.max,seg=m.seg||5;
+  h+=`<div class="card"><h2>${esc(t.t)}</h2><p class="lede" style="margin:0">${esc(t.l)}</p>`;
+  if(v!==undefined&&v!==null){h+=`<div class="gauge" style="grid-template-columns:repeat(${seg},minmax(0,1fr))">`+Array.from({length:seg},(_,i)=>`<span class="${(i+1)*max/seg<=v+1e-9?"f":""}"></span>`).join("")+`</div><div class="gnote"><span>${esc(U().gval(v))}</span><span>${esc(t.need||"")}</span><span>${max}</span></div>`}
+  h+=`<ul class="tl">`+t.items.map(x=>`<li><span>${esc(x[0])}</span><span class="v ${x[1]>0?"up":"dn"}">${typeof x[1]==="number"?(x[1]>0?"+":"−")+Math.abs(x[1]):esc(x[1])}</span></li>`).join("")+`</ul></div>`});
+ (STORY.tables||[]).forEach(tb=>{if(tb.hid&&!open)return;const t=T(tb);
+  h+=`<div class="card"><h2>${esc(t.t)}</h2>${t.l?`<p class="lede" style="margin:0">${esc(t.l)}</p>`:""}<div class="scroll"><table class="stack"><thead><tr>${t.head.map(x=>`<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>`+
+  t.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${esc(t.head[i])}">${esc(c)}</td>`).join("")}</tr>`).join("")+`</tbody></table></div></div>`});
+ $("side").innerHTML=h;$("lower").classList.toggle("solo",!h);
+}
+function render(){
+ document.documentElement.lang={zh:"zh-CN",tc:"zh-TW",en:"en"}[L];
+ document.title=T(STORY.ui).title+(L==="en"?": Every Ending Guide":"　全結局攻略".replace("結",L==="zh"?"结":"結"));
+ document.body.classList.toggle("hidmode",!!(STORY.ends.find(e=>e.id===cur)||{}).hid);
+ $("brand").innerHTML=U().brand;$("title").textContent=T(STORY.ui).title;$("sub").textContent=T(STORY.ui).sub;$("foot").textContent=U().foot;
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ renderEnds();renderMap();renderSide();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;save("narra_guide_lang",L);render()});
+$("expand").onclick=()=>{all=!all;opened.clear();renderMap()};
+render();
+}
+</script>
+</body>
+</html>

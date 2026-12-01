@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Narra Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&family=Inter:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&display=swap" rel="stylesheet">
+<style>
+/* 叙界全结局攻略模板（tools/make_guides.py 把 data/<故事>.json 填进 {"id":"echo_hollow","accent":"#c8473f","start":"return_voice","ui":{"zh":{"title":"《回音坳》","sub":"三个结局，都在第七夜子时那一刻分开。之前的每一夜，决定你那时手里有什么：外婆的全名、没被认出来的你，还有罗川。"},"en":{"title":"Echo Hollow","sub":"Three endings, all decided at midnight on the seventh night. Every night before it decides what you'll have by then: Granny's full name, a self that hasn't been recognized, and Luo Chuan."},"tc":{"title":"《迴音坳》","sub":"三個結局，都在第七夜子時那一刻分開。之前的每一夜，決定你那時手裡有什麼：外婆的全名、沒被認出來的你，還有羅川。"}},"ends":[{"id":"return_voice","zh":["还声","子时叫外婆的全名，而且没被认出来。"],"en":["Voice Returned","At midnight, call Granny's full name, without having been recognized."],"tc":["還聲","子時叫外婆的全名，而且沒被認出來。"]},{"id":"substitute","zh":["替","子时不动，罗川足够信你。"],"en":["Stand-In","At midnight, stay still, with Luo Chuan trusting you enough."],"tc":["替","子時不動，羅川足夠信你。"]},{"id":"answered","zh":["应声","子时上后山，应它一声。"],"en":["Answered","At midnight, go up the back hill and answer it."],"tc":["應聲","子時上後山，應它一聲。"]}],"ch":{"zh":[["第一章","红纸"],["第二章","叫名"],["第三章","哑婆"],["第四章","回音"],["第五章","头七"]],"en":[["Chapter 1","The Red Paper"],["Chapter 2","The Calling"],["Chapter 3","The Mute Granny"],["Chapter 4","The Echo"],["Chapter 5","The Seventh Night"]],"tc":[["第一章","紅紙"],["第二章","叫名"],["第三章","啞婆"],["第四章","迴音"],["第五章","頭七"]]},"lanes":[{"id":"name","zh":["外婆的名字","还声要全名"],"en":["Granny's name","Voice Returned needs it"],"tc":["外婆的名字","還聲要全名"]},{"id":"mark","zh":["被认出","还声要 ≤ 3"],"en":["Recognized","Voice Returned: 3 or less"],"tc":["被認出","還聲要 ≤ 3"]},{"id":"trust","zh":["罗川","替要信任 ≥ 7"],"en":["Luo Chuan","Stand-In: trust 7+"],"tc":["羅川","替要信任 ≥ 7"]},{"id":"final","zh":["子时","决定结局"],"en":["Midnight","Decides the ending"],"tc":["子時","決定結局"]}],"nodes":[{"ch":0,"lane":"mark","zh":["第一夜敲门",[["照规矩，隔着门问：「我小名叫什么？」",""],["「是风吧。」拉开门闩","被认出 +1"]]],"en":["The first knock",[["Follow the rules and ask through the door: “What's my childhood name?”",""],["“It's just the wind.” Lift the bar","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["第一夜敲門",[["照規矩，隔著門問：「我小名叫什麼？」",""],["「是風吧。」拉開門閂","被認出 +1"]]]},{"ch":0,"lane":"trust","zh":["罗川的叮嘱、守灵夜",[["「好。我听你的。」／「我怕。」","各 +1"],["顶回去／「工作忙。」",""]]],"en":["Luo Chuan's warning, the wake",[["“Okay. I'll do as you say.” / “I was scared.”","+1 each"],["Argue / “Work was busy.”",""]]],"p":{"substitute":"r0","return_voice":"r0"},"tc":["羅川的叮囑、守靈夜",[["「好。我聽你的。」／「我怕。」","各 +1"],["頂回去／「工作忙。」",""]]]},{"ch":1,"lane":"mark","zh":["夜里有人叫你的名字",[["不答应。咬着嘴唇，一声不出",""],["照门上的规矩，答应一声","被认出 +2"]]],"en":["Someone calls your name at night",[["Don't answer. Bite my lip and stay silent",""],["Follow the rule on the door and answer once","Recognized +2"]]],"p":{"return_voice":"r0"},"tc":["夜裡有人叫你的名字",[["不答應。咬著嘴唇，一聲不出",""],["照門上的規矩，答應一聲","被認出 +2"]]]},{"ch":1,"lane":"mark","zh":["长明灯灭了",[["按住罗川的手：「我来。」",""],["让罗川点","被认出 +1"]]],"en":["The lamp goes out",[["Press Luo Chuan's hand down: “I'll do it.”",""],["Let Luo Chuan light it","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["長明燈滅了",[["按住羅川的手：「我來。」",""],["讓羅川點","被認出 +1"]]]},{"ch":2,"lane":"name","zh":["规矩簿第七条",[["写「不对。外婆不会叫我一个人上山。」","子时才会有「叫外婆的名字」"],["写「对」／先不写","第四章末还能再判一次"]]],"en":["Rule seven in the Rule Book",[["Write: “Wrong. Granny wouldn't send me up the mountain alone.”","Unlocks calling her name at midnight"],["Write “Right” / leave it","You get one more chance at the end of Ch. 4"]]],"p":{"return_voice":0},"tc":["規矩簿第七條",[["寫「不對。外婆不會叫我一個人上山。」","子時才會有「叫外婆的名字」"],["寫「對」／先不寫","第四章末還能再判一次"]]]},{"ch":2,"lane":"mark","zh":["镜子上的白布不见了",[["闭上眼睛，摸过去，把白布蒙回去",""],["看一眼","被认出 +1"]]],"en":["The cloth is gone from the mirror",[["Close my eyes, feel my way over, and put the white cloth back",""],["Take a look","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["鏡子上的白布不見了",[["閉上眼睛，摸過去，把白布蒙回去",""],["看一眼","被認出 +1"]]]},{"ch":2,"lane":"trust","zh":["和罗川一起",[["一起送阿太、把字条和红纸指给他看、问他为什么留在坳里、「今晚，我们一起去。」","共 +5"],["「门上的红纸，是你换的。」","−1"]]],"en":["Time with Luo Chuan",[["Take Great-Granny home together, show him the note and the red paper, ask why he stayed, “Tonight, we go together.”","+5 in total"],["“You're the one who changed the red paper on the door.”","−1"]]],"p":{"substitute":"r0"},"tc":["和羅川一起",[["一起送阿太、把字條和紅紙指給他看、問他為什麼留在坳裡、「今晚，我們一起去。」","共 +5"],["「門上的紅紙，是你換的。」","−1"]]]},{"ch":3,"lane":"mark","zh":["凌晨「妈妈」打来的电话",[["让它响，不接／接了问它小名",""],["「妈，你别动。我马上来。」","去后山，被认出 +2"]]],"en":["“Mom” calls before dawn",[["Let it ring / pick up and ask my childhood name",""],["“Mom, don't move. I'm coming right now.”","Back hill, recognized +2"]]],"p":{"return_voice":"r0"},"tc":["凌晨「媽媽」打來的電話",[["讓它響，不接／接了問它小名",""],["「媽，你別動。我馬上來。」","去後山，被認出 +2"]]]},{"ch":3,"lane":"trust","zh":["早上罗川问你",[["把电话的事全告诉他","+1"],["「没什么。做了个梦。」","−1"]]],"en":["Luo Chuan asks in the morning",[["Tell him everything about the call","+1"],["“Nothing. Just a dream.”","−1"]]],"p":{"substitute":"r0"},"tc":["早上羅川問你",[["把電話的事全告訴他","+1"],["「沒什麼。做了個夢。」","−1"]]]},{"ch":3,"lane":"name","zh":["外婆的铁盒",[["「我要给我妈打个电话。真的那个。」","钥匙在外婆枕头里 → 全名「姜月娘」"],["「先去找秀姑。」","听过整首孝歌才会告诉你钥匙在哪"]]],"en":["Granny's tin box",[["“I'm going to call my mom. The real one.”","The key is in Granny's pillow → her full name, Jiang Yueniang"],["“Go find Aunt Xiu first.”","She only tells you if you've heard the whole song"]]],"p":{"return_voice":"r0"},"tc":["外婆的鐵盒",[["「我要給我媽打個電話。真的那個。」","鑰匙在外婆枕頭裡 → 全名「姜月娘」"],["「先去找秀姑。」","聽過整首孝歌才會告訴你鑰匙在哪"]]]},{"ch":3,"lane":"mark","zh":["回音崖",[["「外婆。」／「我回来了。」",""],["「我是姜禾。」","被认出 +1"]]],"en":["Echo Cliff",[["“Granny.” / “I'm back.”",""],["“I'm Jiang He.”","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["迴音崖",[["「外婆。」／「我回來了。」",""],["「我是姜禾。」","被認出 +1"]]]},{"ch":4,"lane":"mark","zh":["子时之前",[["用打火机自己点灯、闭眼蒙回白布、跟着秀姑唱",""],["借现成的火／回头看／捂耳朵","各 +1"]]],"en":["Before midnight",[["Light the lamp yourself, cover the mirror eyes closed, sing along with Aunt Xiu",""],["Borrow the flame / turn and look / cover your ears","+1 each"]]],"p":{"return_voice":"r0"},"tc":["子時之前",[["用打火機自己點燈、閉眼蒙回白布、跟著秀姑唱",""],["借現成的火／回頭看／捂耳朵","各 +1"]]]},{"ch":4,"lane":"final","zh":["子时",[["背对着门，对着长明灯，叫外婆的名字","要第七条写过「不对」"],["不动。一声也不出",""],["开门，跟罗村长上后山，应它一声",""]]],"en":["Midnight",[["Turn my back to the door, face the lamp, and call Granny's name","Needs rule seven marked “Wrong”"],["Stay still. Not a single sound",""],["Open the door, go up the back hill with Chief Luo, and answer it once",""]]],"p":{"return_voice":0,"substitute":1,"answered":2},"tc":["子時",[["背對著門，對著長明燈，叫外婆的名字","要第七條寫過「不對」"],["不動。一聲也不出",""],["開門，跟羅村長上後山，應它一聲",""]]]}],"lede":{"zh":{"return_voice":"还声要三样都齐：规矩簿第七条写「不对」，从铁盒里找到全名「姜月娘」，被认出不超过 3。夜里别应声、别开门、别看镜子、别去后山。","substitute":"替只看两件事：子时不动，罗川的信任到 7。多陪着他、信他，把电话的事告诉他。","answered":"子时开门上后山，就是应声。前面选什么都不影响。"},"en":{"return_voice":"Voice Returned needs all three: rule seven marked “Wrong”, Granny's full name, Jiang Yueniang, from the tin box, and being recognized 3 times or less. At night: don't answer, don't open the door, don't look in the mirror, don't go up the hill.","substitute":"Stand-In needs two things: stay still at midnight, and Luo Chuan's trust at 7+. Stay by him, trust him, and tell him about the call.","answered":"Open the door at midnight and go up the hill. Nothing before it matters."},"tc":{"return_voice":"還聲要三樣都齊：規矩簿第七條寫「不對」，從鐵盒裡找到全名「姜月娘」，被認出不超過 3。夜裡別應聲、別開門、別看鏡子、別去後山。","substitute":"替只看兩件事：子時不動，羅川的信任到 7。多陪著他、信他，把電話的事告訴他。","answered":"子時開門上後山，就是應聲。前面選什麼都不影響。"}},"meters":[{"max":5,"seg":5,"vals":{"return_voice":0},"zh":{"t":"被认出","l":"子时结算：超过 3，叫外婆的名字也没用。","need":"还声要 ≤ 3","items":[["夜里答应一声",2],["凌晨去后山",2],["拉开门闩开门",1],["让罗川点灯",1],["看镜子／回头看",1],["回音崖说「我是姜禾」",1],["借现成的火",1],["捂住耳朵",1]]},"en":{"t":"Recognized","l":"Tallied at midnight: above 3, calling Granny's name won't work.","need":"Voice Returned: 3 or less","items":[["Answer at night",2],["Go up the hill before dawn",2],["Lift the bar and open the door",1],["Let Luo Chuan light the lamp",1],["Look in the mirror / turn and look",1],["“I'm Jiang He.” at Echo Cliff",1],["Borrow the flame",1],["Cover your ears",1]]},"tc":{"t":"被認出","l":"子時結算：超過 3，叫外婆的名字也沒用。","need":"還聲要 ≤ 3","items":[["夜裡答應一聲",2],["凌晨去後山",2],["拉開門閂開門",1],["讓羅川點燈",1],["看鏡子／回頭看",1],["迴音崖說「我是姜禾」",1],["借現成的火",1],["捂住耳朵",1]]}},{"max":10,"seg":5,"vals":{"substitute":8},"zh":{"t":"罗川的信任","l":"子时选「不动」时检查：到 7 才是替。","need":"替要 ≥ 7","items":[["「今晚，我们一起去。」",2],["「好。我听你的。」",1],["「我怕。」",1],["一起送阿太回去",1],["把字条和红纸指给他看",1],["问他为什么留在坳里",1],["把电话的事全告诉他",1],["「门上的红纸，是你换的。」",-1],["「没什么。做了个梦。」",-1]]},"en":{"t":"Luo Chuan's trust","l":"Checked if you stay still at midnight: 7 or more for Stand-In.","need":"Stand-In: 7+","items":[["“Tonight, we go together.”",2],["“Okay. I'll do as you say.”",1],["“I was scared.”",1],["Take Great-Granny home together",1],["Show him the note and the red paper",1],["Ask why he stayed in the hollow",1],["Tell him everything about the call",1],["“You changed the red paper.”",-1],["“Nothing. Just a dream.”",-1]]},"tc":{"t":"羅川的信任","l":"子時選「不動」時檢查：到 7 才是替。","need":"替要 ≥ 7","items":[["「今晚，我們一起去。」",2],["「好。我聽你的。」",1],["「我怕。」",1],["一起送阿太回去",1],["把字條和紅紙指給他看",1],["問他為什麼留在坳裡",1],["把電話的事全告訴他",1],["「門上的紅紙，是你換的。」",-1],["「沒什麼。做了個夢。」",-1]]}}],"steps":{"zh":{"own":{"return_voice":[["#1"],["守灵夜：「我怕。」"],["第一夜敲门：照规矩，隔着门问小名",1],["#2"],["夜里叫名：不答应",1],["长明灯：按住罗川的手「我来。」"],["规矩簿第二条：写「不对。外婆不会让我答应。」"],["#3"],["规矩簿第七条：写「不对。外婆不会叫我一个人上山。」",1],["镜子：闭上眼睛，把白布蒙回去"],["#4"],["凌晨的电话：不接，或问它小名"],["早上：「我要给我妈打个电话。真的那个。」",1],["打开铁盒：外婆的全名「姜月娘」",1],["回音崖：「外婆。」或「我回来了。」"],["#5"],["自己点灯、把白布蒙回去、跟着秀姑唱"],["子时：背对着门，叫外婆的名字",1]],"substitute":[["#1"],["「好。我听你的。」"],["守灵夜：「我怕。」"],["#3"],["「我跟你一起送阿太回去。」"],["把字条和红纸指给他看"],["「你为什么一直留在坳里？」"],["「今晚，我们一起去。」",1],["别说「门上的红纸，是你换的」"],["#4"],["早上：把电话的事全告诉他",1],["#5"],["子时：不动。一声也不出",1]],"answered":[["#1"],["前面随意"],["#5"],["子时：开门，跟罗村长上后山，应它一声",1]]}},"en":{"own":{"return_voice":[["#1"],["The wake: “I was scared.”"],["The first knock: ask through the door for your childhood name",1],["#2"],["Your name at night: don't answer",1],["The lamp: “I'll do it.”"],["Rule two: write “Wrong. Granny wouldn't want me to answer.”"],["#3"],["Rule seven: write “Wrong. Granny wouldn't send me up the mountain alone.”",1],["The mirror: close your eyes and put the cloth back"],["#4"],["The call before dawn: don't pick up, or ask its childhood name"],["Morning: “I'm going to call my mom. The real one.”",1],["Open the tin box: Granny's full name, Jiang Yueniang",1],["Echo Cliff: “Granny.” or “I'm back.”"],["#5"],["Light the lamp yourself, cover the mirror, sing along with Aunt Xiu"],["Midnight: turn your back to the door and call Granny's name",1]],"substitute":[["#1"],["“Okay. I'll do as you say.”"],["The wake: “I was scared.”"],["#3"],["“I'll come with you to take Great-Granny home.”"],["Show him the note and the red paper"],["“Why did you stay in the hollow all this time?”"],["“Tonight, we go together.”",1],["Don't accuse him of changing the red paper"],["#4"],["Morning: tell him everything about the call",1],["#5"],["Midnight: stay still. Not a single sound",1]],"answered":[["#1"],["Anything before midnight"],["#5"],["Midnight: open the door, go up the hill with Chief Luo, and answer it",1]]}},"tc":{"own":{"return_voice":[["#1"],["守靈夜：「我怕。」"],["第一夜敲門：照規矩，隔著門問小名",1],["#2"],["夜裡叫名：不答應",1],["長明燈：按住羅川的手「我來。」"],["規矩簿第二條：寫「不對。外婆不會讓我答應。」"],["#3"],["規矩簿第七條：寫「不對。外婆不會叫我一個人上山。」",1],["鏡子：閉上眼睛，把白布蒙回去"],["#4"],["凌晨的電話：不接，或問它小名"],["早上：「我要給我媽打個電話。真的那個。」",1],["打開鐵盒：外婆的全名「姜月娘」",1],["迴音崖：「外婆。」或「我回來了。」"],["#5"],["自己點燈、把白布蒙回去、跟著秀姑唱"],["子時：背對著門，叫外婆的名字",1]],"substitute":[["#1"],["「好。我聽你的。」"],["守靈夜：「我怕。」"],["#3"],["「我跟你一起送阿太回去。」"],["把字條和紅紙指給他看"],["「你為什麼一直留在坳裡？」"],["「今晚，我們一起去。」",1],["別說「門上的紅紙，是你換的」"],["#4"],["早上：把電話的事全告訴他",1],["#5"],["子時：不動。一聲也不出",1]],"answered":[["#1"],["前面隨意"],["#5"],["子時：開門，跟羅村長上後山，應它一聲",1]]}}}}，生成独立网页）
+   版式：标题 + 语言切换 + 结局卡；全宽路线图（章节 × 线索）；分数条、对照表；逐步攻略 */
+:root{color-scheme:dark;--bg:#0b0f1e;--panel:#131a30;--panel2:#18213d;--line:#26304f;--ink:#e9ecf7;--dim:#9aa3c2;--faint:#636c8f;--vio:#8f7ff5;--vio2:#2a2457;--acc:#ef7a45;--gold:#e8c27a;--gold2:#3a3020;--bad:#e2697a;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--serif:"Noto Serif SC",serif}
+:root[lang=en]{--sans:Inter,"Noto Sans SC",system-ui,sans-serif;--serif:"Source Serif 4","Noto Serif SC",Georgia,serif}
+:root[lang=zh-TW]{--sans:"Noto Sans TC","Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 22%,var(--bg)) 0%,var(--bg) 60%);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.brand{color:var(--dim);font-size:14px;margin:0}
+.brand b{color:var(--ink);font-weight:500}
+.brand a{color:inherit;text-decoration:none}
+.brand a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;border-radius:999px;padding:6px 12px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--vio);color:#fff}
+h1{font:900 clamp(34px,5vw,52px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
+.sub{color:var(--dim);margin:10px 0 0;max-width:46em}
+.ends{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:26px}
+.end{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;min-height:104px;transition:border-color .15s,background .15s}
+.end:hover{border-color:#3a4570}
+.end:focus-visible,.node:focus-visible{outline:2px solid var(--vio);outline-offset:2px}
+.end .n{font:600 19px/1.3 var(--serif);display:block}
+.end .c{display:block;color:var(--dim);font-size:14px;margin-top:6px;line-height:1.5}
+.end[aria-pressed=true]{border-color:var(--vio);background:var(--vio2)}
+.end.hid{border-style:dashed;border-color:#5a4a2a}
+.end.hid[aria-pressed=true]{border-color:var(--gold);background:var(--gold2);border-style:solid}
+.end.hid .n,.lock{color:var(--gold)}
+.lock{font-size:14px}
+h2{font:600 24px/1.3 var(--serif);margin:0 0 6px}
+.lede{color:var(--dim);margin:0 0 14px;font-size:15px;max-width:60em}
+.tools{display:flex;justify-content:flex-end;margin:0 0 10px}
+.ghost{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.map{display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.ch{padding:12px 12px 10px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);font-size:13px;color:var(--dim);line-height:1.4}
+.ch b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.lane{padding:14px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-direction:column;justify-content:center;gap:2px;line-height:1.4}
+.lane b{color:var(--ink);font-weight:500;font-size:15px}
+.cell{border-left:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.lastrow{border-bottom:0}
+.node{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 11px;text-align:left;cursor:pointer;width:100%;transition:opacity .2s,border-color .2s}
+.node h3{font-size:14px;font-weight:700;margin:0;line-height:1.4;display:flex;justify-content:space-between;gap:8px}
+.node h3 span{color:var(--faint);font-weight:400;white-space:nowrap}
+.opt{font-size:13.5px;line-height:1.45;padding:5px 8px;border-radius:8px;color:var(--dim);margin-top:5px}
+.opt i{font-style:normal;color:var(--faint);display:block;font-size:13px}
+.opt.on{background:var(--vio);color:#fff}
+.opt.on i{color:#e4dfff}
+.hidmode .opt.on{background:var(--gold);color:#241a08}
+.hidmode .opt.on i{color:#4a3a18}
+.opt.no{text-decoration:line-through;text-decoration-color:var(--bad)}
+.opt.on.rec{background:none;outline:1px solid var(--vio);outline-offset:-1px;color:var(--ink)}
+.opt.on.rec i{color:var(--dim)}
+.hidmode .opt.on.rec{background:none;outline-color:var(--gold);color:var(--ink)}
+.opt.any{color:var(--faint);padding-inline:0}
+.node.on{border-color:var(--vio)}
+.hidmode .node.on{border-color:var(--gold)}
+.node.off{opacity:.4}
+.lower{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.lower.solo{grid-template-columns:minmax(0,1fr)}
+.col{display:grid;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.gauge{display:grid;gap:4px;margin:14px 0 6px}
+.gauge span{height:14px;border-radius:4px;background:var(--line)}
+.gauge span.f{background:var(--acc)}
+.gnote{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
+.tl{list-style:none;padding:0;margin:14px 0 0}
+.tl li{display:flex;gap:10px;justify-content:space-between;font-size:14px;padding:6px 0;border-top:1px solid var(--line)}
+.tl .v{white-space:nowrap;font-weight:700}
+.up{color:#7fd6a4}.dn{color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}
+th{text-align:left;color:var(--dim);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--ink);font-weight:500}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0}
+.steps .chh{font-weight:700;color:var(--acc);font-size:14px;margin:16px 0 4px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px;padding:5px 0;font-size:15px}
+.steps li::before{content:counter(s);color:var(--faint);font-variant-numeric:tabular-nums}
+.steps li.key{color:#fff}
+.steps li.key::before{color:var(--vio);font-weight:700}
+.hidmode .steps li.key::before{color:var(--gold)}
+.foot{color:var(--faint);font-size:13px}
+.mapm{display:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:4px 12px 12px}
+.mch{font-size:14px;color:var(--acc);font-weight:700;margin:14px 0 8px}
+.mch b{color:var(--ink);font-weight:500;margin-left:6px}
+.mapm .node{margin-bottom:8px}
+.lt{display:inline-block;font-size:12px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+@media(max-width:900px){.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.ends{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map{display:none}
+.mapm{display:block}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}
+.stack td::before{content:attr(data-l);color:var(--faint);font-weight:400}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="bar"><p class="brand" id="brand"></p>
+  <div class="lang" role="group" aria-label="Language"><button data-l="zh">简体</button><button data-l="tc">繁體</button><button data-l="en">English</button></div></div>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="ends" id="ends"></div>
+</div></header>
+<main>
+<section class="band"><div class="wrap">
+  <h2 id="mapTitle"></h2>
+  <p class="lede" id="mapLede"></p>
+  <div class="tools"><button class="ghost" id="expand"></button></div>
+  <div class="map" id="map"></div>
+  <div class="mapm" id="mapm"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap lower" id="lower">
+  <div class="col" id="side"></div>
+  <div class="card">
+    <h2 id="stepTitle"></h2>
+    <p class="lede" style="margin:0" id="stepLede"></p>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></footer>
+</main>
+<script>
+{
+const STORY={"id":"echo_hollow","accent":"#c8473f","start":"return_voice","ui":{"zh":{"title":"《回音坳》","sub":"三个结局，都在第七夜子时那一刻分开。之前的每一夜，决定你那时手里有什么：外婆的全名、没被认出来的你，还有罗川。"},"en":{"title":"Echo Hollow","sub":"Three endings, all decided at midnight on the seventh night. Every night before it decides what you'll have by then: Granny's full name, a self that hasn't been recognized, and Luo Chuan."},"tc":{"title":"《迴音坳》","sub":"三個結局，都在第七夜子時那一刻分開。之前的每一夜，決定你那時手裡有什麼：外婆的全名、沒被認出來的你，還有羅川。"}},"ends":[{"id":"return_voice","zh":["还声","子时叫外婆的全名，而且没被认出来。"],"en":["Voice Returned","At midnight, call Granny's full name, without having been recognized."],"tc":["還聲","子時叫外婆的全名，而且沒被認出來。"]},{"id":"substitute","zh":["替","子时不动，罗川足够信你。"],"en":["Stand-In","At midnight, stay still, with Luo Chuan trusting you enough."],"tc":["替","子時不動，羅川足夠信你。"]},{"id":"answered","zh":["应声","子时上后山，应它一声。"],"en":["Answered","At midnight, go up the back hill and answer it."],"tc":["應聲","子時上後山，應它一聲。"]}],"ch":{"zh":[["第一章","红纸"],["第二章","叫名"],["第三章","哑婆"],["第四章","回音"],["第五章","头七"]],"en":[["Chapter 1","The Red Paper"],["Chapter 2","The Calling"],["Chapter 3","The Mute Granny"],["Chapter 4","The Echo"],["Chapter 5","The Seventh Night"]],"tc":[["第一章","紅紙"],["第二章","叫名"],["第三章","啞婆"],["第四章","迴音"],["第五章","頭七"]]},"lanes":[{"id":"name","zh":["外婆的名字","还声要全名"],"en":["Granny's name","Voice Returned needs it"],"tc":["外婆的名字","還聲要全名"]},{"id":"mark","zh":["被认出","还声要 ≤ 3"],"en":["Recognized","Voice Returned: 3 or less"],"tc":["被認出","還聲要 ≤ 3"]},{"id":"trust","zh":["罗川","替要信任 ≥ 7"],"en":["Luo Chuan","Stand-In: trust 7+"],"tc":["羅川","替要信任 ≥ 7"]},{"id":"final","zh":["子时","决定结局"],"en":["Midnight","Decides the ending"],"tc":["子時","決定結局"]}],"nodes":[{"ch":0,"lane":"mark","zh":["第一夜敲门",[["照规矩，隔着门问：「我小名叫什么？」",""],["「是风吧。」拉开门闩","被认出 +1"]]],"en":["The first knock",[["Follow the rules and ask through the door: “What's my childhood name?”",""],["“It's just the wind.” Lift the bar","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["第一夜敲門",[["照規矩，隔著門問：「我小名叫什麼？」",""],["「是風吧。」拉開門閂","被認出 +1"]]]},{"ch":0,"lane":"trust","zh":["罗川的叮嘱、守灵夜",[["「好。我听你的。」／「我怕。」","各 +1"],["顶回去／「工作忙。」",""]]],"en":["Luo Chuan's warning, the wake",[["“Okay. I'll do as you say.” / “I was scared.”","+1 each"],["Argue / “Work was busy.”",""]]],"p":{"substitute":"r0","return_voice":"r0"},"tc":["羅川的叮囑、守靈夜",[["「好。我聽你的。」／「我怕。」","各 +1"],["頂回去／「工作忙。」",""]]]},{"ch":1,"lane":"mark","zh":["夜里有人叫你的名字",[["不答应。咬着嘴唇，一声不出",""],["照门上的规矩，答应一声","被认出 +2"]]],"en":["Someone calls your name at night",[["Don't answer. Bite my lip and stay silent",""],["Follow the rule on the door and answer once","Recognized +2"]]],"p":{"return_voice":"r0"},"tc":["夜裡有人叫你的名字",[["不答應。咬著嘴唇，一聲不出",""],["照門上的規矩，答應一聲","被認出 +2"]]]},{"ch":1,"lane":"mark","zh":["长明灯灭了",[["按住罗川的手：「我来。」",""],["让罗川点","被认出 +1"]]],"en":["The lamp goes out",[["Press Luo Chuan's hand down: “I'll do it.”",""],["Let Luo Chuan light it","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["長明燈滅了",[["按住羅川的手：「我來。」",""],["讓羅川點","被認出 +1"]]]},{"ch":2,"lane":"name","zh":["规矩簿第七条",[["写「不对。外婆不会叫我一个人上山。」","子时才会有「叫外婆的名字」"],["写「对」／先不写","第四章末还能再判一次"]]],"en":["Rule seven in the Rule Book",[["Write: “Wrong. Granny wouldn't send me up the mountain alone.”","Unlocks calling her name at midnight"],["Write “Right” / leave it","You get one more chance at the end of Ch. 4"]]],"p":{"return_voice":0},"tc":["規矩簿第七條",[["寫「不對。外婆不會叫我一個人上山。」","子時才會有「叫外婆的名字」"],["寫「對」／先不寫","第四章末還能再判一次"]]]},{"ch":2,"lane":"mark","zh":["镜子上的白布不见了",[["闭上眼睛，摸过去，把白布蒙回去",""],["看一眼","被认出 +1"]]],"en":["The cloth is gone from the mirror",[["Close my eyes, feel my way over, and put the white cloth back",""],["Take a look","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["鏡子上的白布不見了",[["閉上眼睛，摸過去，把白布蒙回去",""],["看一眼","被認出 +1"]]]},{"ch":2,"lane":"trust","zh":["和罗川一起",[["一起送阿太、把字条和红纸指给他看、问他为什么留在坳里、「今晚，我们一起去。」","共 +5"],["「门上的红纸，是你换的。」","−1"]]],"en":["Time with Luo Chuan",[["Take Great-Granny home together, show him the note and the red paper, ask why he stayed, “Tonight, we go together.”","+5 in total"],["“You're the one who changed the red paper on the door.”","−1"]]],"p":{"substitute":"r0"},"tc":["和羅川一起",[["一起送阿太、把字條和紅紙指給他看、問他為什麼留在坳裡、「今晚，我們一起去。」","共 +5"],["「門上的紅紙，是你換的。」","−1"]]]},{"ch":3,"lane":"mark","zh":["凌晨「妈妈」打来的电话",[["让它响，不接／接了问它小名",""],["「妈，你别动。我马上来。」","去后山，被认出 +2"]]],"en":["“Mom” calls before dawn",[["Let it ring / pick up and ask my childhood name",""],["“Mom, don't move. I'm coming right now.”","Back hill, recognized +2"]]],"p":{"return_voice":"r0"},"tc":["凌晨「媽媽」打來的電話",[["讓它響，不接／接了問它小名",""],["「媽，你別動。我馬上來。」","去後山，被認出 +2"]]]},{"ch":3,"lane":"trust","zh":["早上罗川问你",[["把电话的事全告诉他","+1"],["「没什么。做了个梦。」","−1"]]],"en":["Luo Chuan asks in the morning",[["Tell him everything about the call","+1"],["“Nothing. Just a dream.”","−1"]]],"p":{"substitute":"r0"},"tc":["早上羅川問你",[["把電話的事全告訴他","+1"],["「沒什麼。做了個夢。」","−1"]]]},{"ch":3,"lane":"name","zh":["外婆的铁盒",[["「我要给我妈打个电话。真的那个。」","钥匙在外婆枕头里 → 全名「姜月娘」"],["「先去找秀姑。」","听过整首孝歌才会告诉你钥匙在哪"]]],"en":["Granny's tin box",[["“I'm going to call my mom. The real one.”","The key is in Granny's pillow → her full name, Jiang Yueniang"],["“Go find Aunt Xiu first.”","She only tells you if you've heard the whole song"]]],"p":{"return_voice":"r0"},"tc":["外婆的鐵盒",[["「我要給我媽打個電話。真的那個。」","鑰匙在外婆枕頭裡 → 全名「姜月娘」"],["「先去找秀姑。」","聽過整首孝歌才會告訴你鑰匙在哪"]]]},{"ch":3,"lane":"mark","zh":["回音崖",[["「外婆。」／「我回来了。」",""],["「我是姜禾。」","被认出 +1"]]],"en":["Echo Cliff",[["“Granny.” / “I'm back.”",""],["“I'm Jiang He.”","Recognized +1"]]],"p":{"return_voice":"r0"},"tc":["迴音崖",[["「外婆。」／「我回來了。」",""],["「我是姜禾。」","被認出 +1"]]]},{"ch":4,"lane":"mark","zh":["子时之前",[["用打火机自己点灯、闭眼蒙回白布、跟着秀姑唱",""],["借现成的火／回头看／捂耳朵","各 +1"]]],"en":["Before midnight",[["Light the lamp yourself, cover the mirror eyes closed, sing along with Aunt Xiu",""],["Borrow the flame / turn and look / cover your ears","+1 each"]]],"p":{"return_voice":"r0"},"tc":["子時之前",[["用打火機自己點燈、閉眼蒙回白布、跟著秀姑唱",""],["借現成的火／回頭看／捂耳朵","各 +1"]]]},{"ch":4,"lane":"final","zh":["子时",[["背对着门，对着长明灯，叫外婆的名字","要第七条写过「不对」"],["不动。一声也不出",""],["开门，跟罗村长上后山，应它一声",""]]],"en":["Midnight",[["Turn my back to the door, face the lamp, and call Granny's name","Needs rule seven marked “Wrong”"],["Stay still. Not a single sound",""],["Open the door, go up the back hill with Chief Luo, and answer it once",""]]],"p":{"return_voice":0,"substitute":1,"answered":2},"tc":["子時",[["背對著門，對著長明燈，叫外婆的名字","要第七條寫過「不對」"],["不動。一聲也不出",""],["開門，跟羅村長上後山，應它一聲",""]]]}],"lede":{"zh":{"return_voice":"还声要三样都齐：规矩簿第七条写「不对」，从铁盒里找到全名「姜月娘」，被认出不超过 3。夜里别应声、别开门、别看镜子、别去后山。","substitute":"替只看两件事：子时不动，罗川的信任到 7。多陪着他、信他，把电话的事告诉他。","answered":"子时开门上后山，就是应声。前面选什么都不影响。"},"en":{"return_voice":"Voice Returned needs all three: rule seven marked “Wrong”, Granny's full name, Jiang Yueniang, from the tin box, and being recognized 3 times or less. At night: don't answer, don't open the door, don't look in the mirror, don't go up the hill.","substitute":"Stand-In needs two things: stay still at midnight, and Luo Chuan's trust at 7+. Stay by him, trust him, and tell him about the call.","answered":"Open the door at midnight and go up the hill. Nothing before it matters."},"tc":{"return_voice":"還聲要三樣都齊：規矩簿第七條寫「不對」，從鐵盒裡找到全名「姜月娘」，被認出不超過 3。夜裡別應聲、別開門、別看鏡子、別去後山。","substitute":"替只看兩件事：子時不動，羅川的信任到 7。多陪著他、信他，把電話的事告訴他。","answered":"子時開門上後山，就是應聲。前面選什麼都不影響。"}},"meters":[{"max":5,"seg":5,"vals":{"return_voice":0},"zh":{"t":"被认出","l":"子时结算：超过 3，叫外婆的名字也没用。","need":"还声要 ≤ 3","items":[["夜里答应一声",2],["凌晨去后山",2],["拉开门闩开门",1],["让罗川点灯",1],["看镜子／回头看",1],["回音崖说「我是姜禾」",1],["借现成的火",1],["捂住耳朵",1]]},"en":{"t":"Recognized","l":"Tallied at midnight: above 3, calling Granny's name won't work.","need":"Voice Returned: 3 or less","items":[["Answer at night",2],["Go up the hill before dawn",2],["Lift the bar and open the door",1],["Let Luo Chuan light the lamp",1],["Look in the mirror / turn and look",1],["“I'm Jiang He.” at Echo Cliff",1],["Borrow the flame",1],["Cover your ears",1]]},"tc":{"t":"被認出","l":"子時結算：超過 3，叫外婆的名字也沒用。","need":"還聲要 ≤ 3","items":[["夜裡答應一聲",2],["凌晨去後山",2],["拉開門閂開門",1],["讓羅川點燈",1],["看鏡子／回頭看",1],["迴音崖說「我是姜禾」",1],["借現成的火",1],["捂住耳朵",1]]}},{"max":10,"seg":5,"vals":{"substitute":8},"zh":{"t":"罗川的信任","l":"子时选「不动」时检查：到 7 才是替。","need":"替要 ≥ 7","items":[["「今晚，我们一起去。」",2],["「好。我听你的。」",1],["「我怕。」",1],["一起送阿太回去",1],["把字条和红纸指给他看",1],["问他为什么留在坳里",1],["把电话的事全告诉他",1],["「门上的红纸，是你换的。」",-1],["「没什么。做了个梦。」",-1]]},"en":{"t":"Luo Chuan's trust","l":"Checked if you stay still at midnight: 7 or more for Stand-In.","need":"Stand-In: 7+","items":[["“Tonight, we go together.”",2],["“Okay. I'll do as you say.”",1],["“I was scared.”",1],["Take Great-Granny home together",1],["Show him the note and the red paper",1],["Ask why he stayed in the hollow",1],["Tell him everything about the call",1],["“You changed the red paper.”",-1],["“Nothing. Just a dream.”",-1]]},"tc":{"t":"羅川的信任","l":"子時選「不動」時檢查：到 7 才是替。","need":"替要 ≥ 7","items":[["「今晚，我們一起去。」",2],["「好。我聽你的。」",1],["「我怕。」",1],["一起送阿太回去",1],["把字條和紅紙指給他看",1],["問他為什麼留在坳裡",1],["把電話的事全告訴他",1],["「門上的紅紙，是你換的。」",-1],["「沒什麼。做了個夢。」",-1]]}}],"steps":{"zh":{"own":{"return_voice":[["#1"],["守灵夜：「我怕。」"],["第一夜敲门：照规矩，隔着门问小名",1],["#2"],["夜里叫名：不答应",1],["长明灯：按住罗川的手「我来。」"],["规矩簿第二条：写「不对。外婆不会让我答应。」"],["#3"],["规矩簿第七条：写「不对。外婆不会叫我一个人上山。」",1],["镜子：闭上眼睛，把白布蒙回去"],["#4"],["凌晨的电话：不接，或问它小名"],["早上：「我要给我妈打个电话。真的那个。」",1],["打开铁盒：外婆的全名「姜月娘」",1],["回音崖：「外婆。」或「我回来了。」"],["#5"],["自己点灯、把白布蒙回去、跟着秀姑唱"],["子时：背对着门，叫外婆的名字",1]],"substitute":[["#1"],["「好。我听你的。」"],["守灵夜：「我怕。」"],["#3"],["「我跟你一起送阿太回去。」"],["把字条和红纸指给他看"],["「你为什么一直留在坳里？」"],["「今晚，我们一起去。」",1],["别说「门上的红纸，是你换的」"],["#4"],["早上：把电话的事全告诉他",1],["#5"],["子时：不动。一声也不出",1]],"answered":[["#1"],["前面随意"],["#5"],["子时：开门，跟罗村长上后山，应它一声",1]]}},"en":{"own":{"return_voice":[["#1"],["The wake: “I was scared.”"],["The first knock: ask through the door for your childhood name",1],["#2"],["Your name at night: don't answer",1],["The lamp: “I'll do it.”"],["Rule two: write “Wrong. Granny wouldn't want me to answer.”"],["#3"],["Rule seven: write “Wrong. Granny wouldn't send me up the mountain alone.”",1],["The mirror: close your eyes and put the cloth back"],["#4"],["The call before dawn: don't pick up, or ask its childhood name"],["Morning: “I'm going to call my mom. The real one.”",1],["Open the tin box: Granny's full name, Jiang Yueniang",1],["Echo Cliff: “Granny.” or “I'm back.”"],["#5"],["Light the lamp yourself, cover the mirror, sing along with Aunt Xiu"],["Midnight: turn your back to the door and call Granny's name",1]],"substitute":[["#1"],["“Okay. I'll do as you say.”"],["The wake: “I was scared.”"],["#3"],["“I'll come with you to take Great-Granny home.”"],["Show him the note and the red paper"],["“Why did you stay in the hollow all this time?”"],["“Tonight, we go together.”",1],["Don't accuse him of changing the red paper"],["#4"],["Morning: tell him everything about the call",1],["#5"],["Midnight: stay still. Not a single sound",1]],"answered":[["#1"],["Anything before midnight"],["#5"],["Midnight: open the door, go up the hill with Chief Luo, and answer it",1]]}},"tc":{"own":{"return_voice":[["#1"],["守靈夜：「我怕。」"],["第一夜敲門：照規矩，隔著門問小名",1],["#2"],["夜裡叫名：不答應",1],["長明燈：按住羅川的手「我來。」"],["規矩簿第二條：寫「不對。外婆不會讓我答應。」"],["#3"],["規矩簿第七條：寫「不對。外婆不會叫我一個人上山。」",1],["鏡子：閉上眼睛，把白布蒙回去"],["#4"],["凌晨的電話：不接，或問它小名"],["早上：「我要給我媽打個電話。真的那個。」",1],["打開鐵盒：外婆的全名「姜月娘」",1],["迴音崖：「外婆。」或「我回來了。」"],["#5"],["自己點燈、把白布蒙回去、跟著秀姑唱"],["子時：背對著門，叫外婆的名字",1]],"substitute":[["#1"],["「好。我聽你的。」"],["守靈夜：「我怕。」"],["#3"],["「我跟你一起送阿太回去。」"],["把字條和紅紙指給他看"],["「你為什麼一直留在坳裡？」"],["「今晚，我們一起去。」",1],["別說「門上的紅紙，是你換的」"],["#4"],["早上：把電話的事全告訴他",1],["#5"],["子時：不動。一聲也不出",1]],"answered":[["#1"],["前面隨意"],["#5"],["子時：開門，跟羅村長上後山，應它一聲",1]]}}}};
+const UI={
+ zh:{brand:"<a href=\"./\"><b>叙界 Narra</b> ・ 全结局攻略</a>",lockN:"？？？",lockC:"隐藏结局。不怕剧透的话，点开看。",lockB:"点开 ›",mapT:e=>"路线图：走到「"+e+"」",offNote:" 灰掉的格子，这个结局选什么都不影响；只有框线的是推荐，不选也行。点任意一格看全部选项。",expand:["展开全部选项","只看要选的"],any:"这个结局选哪个都行",more:n=>"全部 "+n+" 项",gval:v=>"照这条路线："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色编号是关键的一步。其余照着选更稳，但不是必须。",chSep:"　",foot:"路线按剧本的结局判定倒推，并用可达性测试实走核对过。游戏里看过一个结局后，故事页的「？？？」也能点开看提示。"},
+ tc:{brand:"<a href=\"./\"><b>敘界 Narra</b> ・ 全結局攻略</a>",lockN:"？？？",lockC:"隱藏結局。不怕劇透的話，點開看。",lockB:"點開 ›",mapT:e=>"路線圖：走到「"+e+"」",offNote:" 灰掉的格子，這個結局選什麼都不影響；只有框線的是推薦，不選也行。點任意一格看全部選項。",expand:["展開全部選項","只看要選的"],any:"這個結局選哪個都行",more:n=>"全部 "+n+" 項",gval:v=>"照這條路線："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色編號是關鍵的一步。其餘照著選更穩，但不是必須。",chSep:"　",foot:"路線按劇本的結局判定倒推，並用可達性測試實走核對過。遊戲裡看過一個結局後，故事頁的「？？？」也能點開看提示。"},
+ en:{brand:"<a href=\"./\"><b>Narra</b> · Every Ending Guide</a>",lockN:"???",lockC:"Hidden ending. Open it if you don't mind spoilers.",lockB:"Reveal ›",mapT:e=>"Route map: "+e,offNote:" Greyed-out cells don't matter for this ending; outlined picks are recommended but optional. Tap any cell to see every option.",expand:["Show all options","Show only the picks"],any:"Any option works for this ending",more:n=>"all "+n,gval:v=>"On this route: "+v,stepT:e=>"Step by step: "+e,stepL:"Highlighted numbers are the key steps. The rest make the run safer but aren't required.",chSep:": ",foot:"Routes are worked back from the game's ending checks and verified by an automated playthrough. After you've seen one ending, the ??? on the story page in the game also opens a hint."}
+};
+const HKEY="narra_hid_"+STORY.id;
+const hasHid=STORY.ends.some(e=>e.hid);
+document.documentElement.style.setProperty("--acc",STORY.accent);
+let L=(navigator.language||"zh").toLowerCase();L=L.startsWith("zh")?(/tw|hk|mo|hant/.test(L)?"tc":"zh"):"en";
+let cur=STORY.start||STORY.ends[0].id,open=!hasHid,all=false;const opened=new Set();
+try{const s=localStorage.getItem("narra_guide_lang");if(UI[s])L=s;if(localStorage.getItem(HKEY)==="1")open=true}catch(e){}
+/* 从游戏里打开时网址带 #zh-Hans / #zh-Hant / #en，跟游戏语言走 */
+{const h={"#zh-Hans":"zh","#zh-Hant":"tc","#en":"en"}[location.hash];if(h)L=h}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const U=()=>UI[L],T=o=>o[L];
+const endName=id=>T(STORY.ends.find(e=>e.id===id))[0];
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const NCH=STORY.ch.zh.length;
+function renderEnds(){
+ $("ends").innerHTML=STORY.ends.map(e=>{const locked=e.hid&&!open;
+  return `<button class="end${e.hid?" hid":""}" data-id="${e.id}" aria-pressed="${cur===e.id}">`+
+  (locked?`<span class="n">${U().lockN}</span><span class="c">${esc(U().lockC)}</span><span class="lock">${esc(U().lockB)}</span>`
+  :`<span class="n">${esc(T(e)[0])}</span><span class="c">${esc(T(e)[1])}</span>`)+`</button>`}).join("");
+ $("ends").querySelectorAll(".end").forEach(b=>b.onclick=()=>{const e=STORY.ends.find(x=>x.id===b.dataset.id);
+  if(e.hid&&!open){open=true;save(HKEY,"1")}cur=e.id;render()});
+}
+function nodeHTML(n,k,tag){
+    const p0=n.p[cur],rec=typeof p0==="string"&&p0[0]==="r",p=rec?+p0.slice(1):p0,rel=p0!==undefined,[t,opts]=T(n),full=all||opened.has(k);
+    const shown=opts.map((o,i)=>[o,i]).filter(([o,i])=>full||(rel&&p===i));
+    let body=shown.map(([o,i])=>{let cls="opt";if(p===i)cls+=" on"+(rec?" rec":"");else if(rel&&p!=="any"&&!rec)cls+=" no";
+     let note=o[1]||"";if(n.hidNote&&n.hidNote.includes(i)&&!open)note="";return `<div class="${cls}">${esc(o[0])}${note?`<i>${esc(note)}</i>`:""}</div>`}).join("");
+    if(p==="any"&&!full)body+=`<div class="opt any">${esc(U().any)}</div>`;
+    return `<button class="node ${rel?"on":"off"}" data-k="${k}" aria-expanded="${full}"><h3><span style="color:inherit;white-space:normal;font-weight:inherit">${tag}${esc(t)}</span><span>${full?"▴":esc(U().more(opts.length))+" ▾"}</span></h3>${body}</button>`}
+function renderMap(){
+ const lanes=STORY.lanes.filter(l=>!l.hid||open);
+ $("map").style.gridTemplateColumns=`96px repeat(${NCH},minmax(0,1fr))`;
+ let h=`<div class="ch" style="border-left:0"></div>`+T(STORY.ch).map(c=>`<div class="ch">${esc(c[0])}<b>${esc(c[1])}</b></div>`).join("");
+ lanes.forEach((ln,li)=>{const last=li===lanes.length-1?" lastrow":"";
+  h+=`<div class="lane${last}"><b>${esc(T(ln)[0])}</b>${esc(T(ln)[1])}</div>`;
+  for(let c=0;c<NCH;c++){
+   const ns=STORY.nodes.map((n,k)=>[n,k]).filter(([n])=>n.ch===c&&n.lane===ln.id);
+   h+=`<div class="cell${ns.length?" has":""}${last}">`+ns.map(([n,k])=>nodeHTML(n,k,"")).join("")+`</div>`;
+  }});
+ $("map").innerHTML=h;
+ /* 手机：按章节顺序排，同一章里按线索顺序，每格前面标是哪条线 */
+ let m="";
+ for(let c=0;c<NCH;c++){
+  const ns=[];lanes.forEach(ln=>STORY.nodes.forEach((n,k)=>{if(n.ch===c&&n.lane===ln.id)ns.push([n,k,ln])}));
+  if(!ns.length)continue;
+  m+=`<div class="mch">${esc(T(STORY.ch)[c][0])}<b>${esc(T(STORY.ch)[c][1])}</b></div>`+ns.map(([n,k,ln])=>nodeHTML(n,k,`<span class="lt">${esc(T(ln)[0])}</span>`)).join("");
+ }
+ $("mapm").innerHTML=m;
+ document.querySelectorAll("#map .node,#mapm .node").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;opened.has(k)?opened.delete(k):opened.add(k);renderMap()});
+ $("mapTitle").textContent=U().mapT(endName(cur));
+ $("mapLede").textContent=(T(STORY.lede)[cur]||"")+U().offNote;
+ $("expand").textContent=U().expand[all?1:0];
+}
+function stepsFor(){const S=T(STORY.steps);if(S.own&&S.own[cur])return S.own[cur];
+ const ov=(S.over&&S.over[cur])||{};
+ return S.base.filter(s=>!(s[2]&&ov[s[2]]===null)).map(s=>s[2]&&ov[s[2]]?ov[s[2]]:s);}
+function renderSide(){
+ $("stepTitle").textContent=U().stepT(endName(cur));$("stepLede").textContent=U().stepL;
+ $("steps").innerHTML=stepsFor().map(s=>s[0][0]==="#"?`<div class="chh">${esc(T(STORY.ch)[+s[0].slice(1)-1].join(U().chSep))}</div>`:`<li class="${s[1]?"key":""}">${esc(s[0])}</li>`).join("");
+ let h="";
+ (STORY.meters||[]).forEach(m=>{const t=T(m),v=m.vals[cur],max=m.max,seg=m.seg||5;
+  h+=`<div class="card"><h2>${esc(t.t)}</h2><p class="lede" style="margin:0">${esc(t.l)}</p>`;
+  if(v!==undefined&&v!==null){h+=`<div class="gauge" style="grid-template-columns:repeat(${seg},minmax(0,1fr))">`+Array.from({length:seg},(_,i)=>`<span class="${(i+1)*max/seg<=v+1e-9?"f":""}"></span>`).join("")+`</div><div class="gnote"><span>${esc(U().gval(v))}</span><span>${esc(t.need||"")}</span><span>${max}</span></div>`}
+  h+=`<ul class="tl">`+t.items.map(x=>`<li><span>${esc(x[0])}</span><span class="v ${x[1]>0?"up":"dn"}">${typeof x[1]==="number"?(x[1]>0?"+":"−")+Math.abs(x[1]):esc(x[1])}</span></li>`).join("")+`</ul></div>`});
+ (STORY.tables||[]).forEach(tb=>{if(tb.hid&&!open)return;const t=T(tb);
+  h+=`<div class="card"><h2>${esc(t.t)}</h2>${t.l?`<p class="lede" style="margin:0">${esc(t.l)}</p>`:""}<div class="scroll"><table class="stack"><thead><tr>${t.head.map(x=>`<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>`+
+  t.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${esc(t.head[i])}">${esc(c)}</td>`).join("")}</tr>`).join("")+`</tbody></table></div></div>`});
+ $("side").innerHTML=h;$("lower").classList.toggle("solo",!h);
+}
+function render(){
+ document.documentElement.lang={zh:"zh-CN",tc:"zh-TW",en:"en"}[L];
+ document.title=T(STORY.ui).title+(L==="en"?": Every Ending Guide":"　全結局攻略".replace("結",L==="zh"?"结":"結"));
+ document.body.classList.toggle("hidmode",!!(STORY.ends.find(e=>e.id===cur)||{}).hid);
+ $("brand").innerHTML=U().brand;$("title").textContent=T(STORY.ui).title;$("sub").textContent=T(STORY.ui).sub;$("foot").textContent=U().foot;
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ renderEnds();renderMap();renderSide();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;save("narra_guide_lang",L);render()});
+$("expand").onclick=()=>{all=!all;opened.clear();renderMap()};
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Narra Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&family=Inter:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&display=swap" rel="stylesheet">
+<style>
+/* 叙界全结局攻略模板（tools/make_guides.py 把 data/<故事>.json 填进 {"id":"floor37","accent":"#4fb0a5","start":"nine","ui":{"zh":{"title":"《第三十七层》","sub":"一周五天，你的工作是删掉一个离职同事的账号。五个结局，看你钉对几条证据、风控分涨到多少、谁肯帮你，以及周五下班前你按下哪个键。"},"en":{"title":"Floor 37","sub":"Five workdays, and your job is to delete a former colleague's account. Five endings, decided by how much evidence you pin, how high your Risk Score climbs, who's willing to help, and which button you press before Friday's close."},"tc":{"title":"《第三十七層》","sub":"一週五天，你的工作是刪掉一個離職同事的賬號。五個結局，看你釘對幾條證據、風控分漲到多少、誰肯幫你，以及週五下班前你按下哪個鍵。"}},"ends":[{"id":"archive","zh":["归档","最后删除账号。"],"en":["Archived","Delete the account."],"tc":["歸檔","最後刪除賬號。"]},{"id":"exit","zh":["离职面谈","第四章末风控分 ≥ 8。"],"en":["Exit Interview","Risk Score 8+ at the end of Ch. 4."],"tc":["離職面談","第四章末風控分 ≥ 8。"]},{"id":"key","zh":["第三十七层的钥匙","最后接受邵总的提议。"],"en":["The Key to Floor 37","Accept Mr. Shao's offer."],"tc":["第三十七層的鑰匙","最後接受邵總的提議。"]},{"id":"bell","zh":["敲钟","至少 3 条证据，举报。"],"en":["Ringing the Bell","3+ pieces of evidence, then report it."],"tc":["敲鐘","至少 3 條證據，舉報。"]},{"id":"nine","hid":true,"zh":["早上九点","五条证据、两个肯帮你的人、风控分 ≤ 4。"],"en":["Nine A.M.","All five pieces of evidence, two allies, Risk Score 4 or less."],"tc":["早上九點","五條證據、兩個肯幫你的人、風控分 ≤ 4。"]}],"ch":{"zh":[["第一章","周一"],["第二章","周二"],["第三章","周三"],["第四章","周四"],["第五章","周五"]],"en":[["Chapter 1","Monday"],["Chapter 2","Tuesday"],["Chapter 3","Wednesday"],["Chapter 4","Thursday"],["Chapter 5","Friday"]],"tc":[["第一章","週一"],["第二章","週二"],["第三章","週三"],["第四章","週四"],["第五章","週五"]]},"lanes":[{"id":"ev","zh":["证据","钉两条记录，按「对不上」"],"en":["Evidence","Pin two records, press Doesn't Add Up"],"tc":["證據","釘兩條記錄，按「對不上」"]},{"id":"risk","zh":["风控分","≥ 8 被约谈"],"en":["Risk Score","8+: you're called in"],"tc":["風控分","≥ 8 被約談"]},{"id":"ally","zh":["何蕾・老马","隐藏结局各要 ≥ 2"],"en":["He Lei & Old Ma","2+ each for the hidden ending"],"hid":true,"tc":["何蕾・老馬","隱藏結局各要 ≥ 2"]},{"id":"final","zh":["最后","决定结局"],"en":["The end","Decides the ending"],"tc":["最後","決定結局"]}],"nodes":[{"ch":0,"lane":"ev","zh":["证据① 离职是 HR 代交的",[["钉：【全员通报】顾北的处理决定 ＋ 【HR 系统】您的离职申请已提交",""],["钉错一对","风控分 +1"]]],"en":["Evidence 1: HR filed his resignation",[["Pin: 【All Staff】Decision Regarding Gu Bei's Misconduct + 【HR System】Your resignation has been submitted",""],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據① 離職是 HR 代交的",[["釘：【全員通報】顧北的處理決定 ＋ 【HR 系統】您的離職申請已提交",""],["釘錯一對","風控分 +1"]]]},{"ch":0,"lane":"risk","zh":["打印机坏了",[["先去修打印机","风控分 −1"],["等会儿再说，先看顾北的邮箱",""]]],"en":["The printer's broken",[["Fix the printer first","Risk −1"],["Later — read Gu Bei's mail first",""]]],"p":{"nine":"r0","exit":1},"tc":["打印機壞了",[["先去修打印機","風控分 −1"],["等會兒再說，先看顧北的郵箱",""]]]},{"ch":0,"lane":"ally","zh":["老马的手机",[["帮他把手机字调大","老马 +1"],["不帮",""]]],"en":["Old Ma's phone",[["Make the text on his phone bigger","Old Ma +1"],["Don't",""]]],"p":{"nine":0},"tc":["老馬的手機",[["幫他把手機字調大","老馬 +1"],["不幫",""]]]},{"ch":1,"lane":"ev","zh":["证据② 拔牙的下午导出了数据",[["钉：顾北日历「11月7日 牙科」＋ 【审批通知】《用户数据导出申请》已提交",""],["钉错一对","风控分 +1"]]],"en":["Evidence 2: data exported during the dentist visit",[["Pin: “Fri, Nov 7 — Dentist” + 【Approvals】Your “User Data Export Request” has been submitted",""],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據② 拔牙的下午導出了數據",[["釘：顧北日曆「11月7日 牙科」＋ 【審批通知】《用戶數據導出申請》已提交",""],["釘錯一對","風控分 +1"]]]},{"ch":1,"lane":"ally","zh":["何蕾在哭",[["（把纸巾递过去，什么也不问）","何蕾 +1"],["「顾北的事，你是不是知道什么？」","何蕾 −1"]]],"en":["He Lei is crying",[["(Hand her a tissue and don't ask anything)","He Lei +1"],["“Do you know something about Gu Bei?”","He Lei −1"]]],"p":{"nine":0},"tc":["何蕾在哭",[["（把紙巾遞過去，什麼也不問）","何蕾 +1"],["「顧北的事，你是不是知道什麼？」","何蕾 −1"]]]},{"ch":1,"lane":"ally","zh":["要不要告诉章总监",[["不去",""],["去跟章总监说","何蕾 −1"]]],"en":["Tell Director Zhang?",[["Don't",""],["Tell Director Zhang","He Lei −1"]]],"p":{"nine":0},"tc":["要不要告訴章總監",[["不去",""],["去跟章總監說","何蕾 −1"]]]},{"ch":2,"lane":"ev","zh":["证据③④ 飞机上的审批、37 层网段",[["钉：《用户数据导出申请》#2071 ＋ 【改期】周五下午周会；再钉 #2071 ＋ 【IT】各楼层办公网段的通知","不用打开邵立衡的航班日历（会被审计 +1）"],["钉错一对","风控分 +1"]]],"en":["Evidence 3 & 4: plane approval, Floor 37 network",[["Pin: “User Data Export Request” #2071 + 【Rescheduled】Friday Afternoon Weekly Meeting; then #2071 + 【IT】Office Network Ranges by Floor","No need to open Shao Liheng's flight calendar (audited, +1)"],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據③④ 飛機上的審批、37 層網段",[["釘：《用戶數據導出申請》#2071 ＋ 【改期】週五下午週會；再釘 #2071 ＋ 【IT】各樓層辦公網段的通知","不用打開邵立衡的航班日曆（會被審計 +1）"],["釘錯一對","風控分 +1"]]]},{"ch":2,"lane":"ally","zh":["老马、何蕾",[["（把楼下买的热豆浆递给他）；何蕾信你时会给你看那条曲线","老马 +1，何蕾 +1"],["不给",""]]],"en":["Old Ma, He Lei",[["(Hand him the hot soy milk you bought downstairs); if He Lei trusts you, she shows you the curve","Old Ma +1, He Lei +1"],["Don't",""]]],"p":{"nine":0},"tc":["老馬、何蕾",[["（把樓下買的熱豆漿遞給他）；何蕾信你時會給你看那條曲線","老馬 +1，何蕾 +1"],["不給",""]]]},{"ch":3,"lane":"risk","zh":["门禁记录",[["去找老马帮忙","老马 +1，不加风控分"],["自己在运维后台查（风控分 +2）","风控分 +2"]]],"en":["The door logs",[["Ask Old Ma for help","Old Ma +1, no risk"],["Search it myself in the IT Ops console (Risk Score +2)","Risk +2"]]],"p":{"nine":0,"bell":"r0","exit":1},"tc":["門禁記錄",[["去找老馬幫忙","老馬 +1，不加風控分"],["自己在運維後臺查（風控分 +2）","風控分 +2"]]]},{"ch":3,"lane":"ev","zh":["证据⑤ 宋宁刷开了 37 层",[["钉：#2071 ＋ 门禁「11月7日 13:58 宋宁 36 层楼梯门（往上）」",""],["钉错一对","风控分 +1"]]],"en":["Evidence 5: Song Ning opened Floor 37",[["Pin: #2071 + “Nov 7, 13:58 — Song Ning — Floor 36 stairwell door (up)”",""],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據⑤ 宋寧刷開了 37 層",[["釘：#2071 ＋ 門禁「11月7日 13:58 宋寧 36 層樓梯門（往上）」",""],["釘錯一對","風控分 +1"]]]},{"ch":3,"lane":"ally","zh":["何蕾的生日",[["「顾北让我跟你说一声：生日快乐。」","何蕾 +1"],["（什么都不说，切蛋糕）",""]]],"en":["He Lei's birthday",[["“Gu Bei asked me to tell you: happy birthday.”","He Lei +1"],["(Say nothing and cut the cake)",""]]],"p":{"nine":0},"tc":["何蕾的生日",[["「顧北讓我跟你說一聲：生日快樂。」","何蕾 +1"],["（什麼都不說，切蛋糕）",""]]]},{"ch":4,"lane":"final","zh":["周五下班前",[["删除账号","→ 归档"],["接受邵总的提议","→ 钥匙"],["把证据发给交易所和财经媒体","要 ≥ 3 条证据"],["（学顾北）给全体员工，设一封定时邮件","条件够才出现"]]],"en":["Before Friday's close",[["Delete the account","→ Archived"],["Accept Mr. Shao's offer","→ The Key"],["Send the evidence to the stock exchange and the financial press","Needs 3+ pieces"],["(Like Gu Bei) Schedule an email to all staff","Only appears if you qualify"]]],"p":{"archive":0,"key":1,"bell":2,"nine":3},"hidNote":[3],"tc":["週五下班前",[["刪除賬號","→ 歸檔"],["接受邵總的提議","→ 鑰匙"],["把證據發給交易所和財經媒體","要 ≥ 3 條證據"],["（學顧北）給全體員工，設一封定時郵件","條件夠才出現"]]]}],"lede":{"zh":{"archive":"最后选「删除账号」就是归档，前面怎么选都行。","exit":"让风控分在第四章结束前到 8：多钉错几对、自己查门禁（+2）、不修打印机。杜可信任 ≥ 2 时她会替你挡下来。","key":"最后选「接受邵总的提议」。","bell":"至少钉出 3 条证据，最后举报。证据不够，这个选项会退回来。","nine":"五条证据全钉出来，何蕾、老马的信任都 ≥ 2，风控分 ≤ 4，最后设一封定时邮件。"},"en":{"archive":"Delete the account at the end. Nothing before it matters.","exit":"Push the Risk Score to 8 by the end of Ch. 4: wrong pairs, search the door logs yourself (+2), skip the printer. If Du Ke trusts you (2+), she covers for you.","key":"Accept Mr. Shao's offer at the end.","bell":"Pin at least 3 pieces of evidence, then report it. With too few, the option bounces back.","nine":"All five pieces, He Lei and Old Ma at 2+ each, Risk Score 4 or less, then schedule the email."},"tc":{"archive":"最後選「刪除賬號」就是歸檔，前面怎麼選都行。","exit":"讓風控分在第四章結束前到 8：多釘錯幾對、自己查門禁（+2）、不修打印機。杜可信任 ≥ 2 時她會替你擋下來。","key":"最後選「接受邵總的提議」。","bell":"至少釘出 3 條證據，最後舉報。證據不夠，這個選項會退回來。","nine":"五條證據全釘出來，何蕾、老馬的信任都 ≥ 2，風控分 ≤ 4，最後設一封定時郵件。"}},"meters":[{"max":10,"seg":5,"vals":{"nine":0,"exit":8},"zh":{"t":"风控分","l":"右上角的小盾牌。第四章结束时 ≥ 8 就被约谈；隐藏结局要 ≤ 4。","need":"隐藏 ≤ 4，≥ 8 约谈","items":[["自己查门禁记录",2],["钉错一对记录",1],["第一次打开邵立衡的航班日历",1],["先去修打印机",-1]]},"en":{"t":"Risk Score","l":"The little shield, top right. 8+ at the end of Ch. 4 and you're called in; the hidden ending needs 4 or less.","need":"Hidden ≤ 4; 8+ called in","items":[["Search the door logs yourself",2],["Pin a wrong pair",1],["First time opening Shao Liheng's flight",1],["Fix the printer first",-1]]},"tc":{"t":"風控分","l":"右上角的小盾牌。第四章結束時 ≥ 8 就被約談；隱藏結局要 ≤ 4。","need":"隱藏 ≤ 4，≥ 8 約談","items":[["自己查門禁記錄",2],["釘錯一對記錄",1],["第一次打開邵立衡的航班日曆",1],["先去修打印機",-1]]}}],"steps":{"zh":{"base":[["#1"],["先去修打印机"],["钉证据①：全员通报 ＋ HR 系统离职申请",1],["老马：帮他把手机字调大",0,"A"],["#2"],["何蕾在哭：（把纸巾递过去，什么也不问）",0,"A"],["钉证据②：牙科日历 ＋ 审批通知",1],["不去跟章总监说",0,"A"],["#3"],["钉证据③：#2071 ＋ 改期周会",1],["钉证据④：#2071 ＋ IT 网段通知",1],["老马：（把楼下买的热豆浆递给他）",0,"A"],["#4"],["门禁记录：去找老马帮忙",1],["钉证据⑤：#2071 ＋ 宋宁 13:58 门禁",1],["何蕾：「顾北让我跟你说一声：生日快乐。」",0,"A"],["#5"],["（学顾北）给全体员工，设一封定时邮件",1,"F"]],"over":{"bell":{"A":null,"F":["把证据发给交易所和财经媒体",1]}},"own":{"archive":[["#1"],["前面随意"],["#5"],["删除账号",1]],"key":[["#1"],["前面随意"],["#5"],["接受邵总的提议",1]],"exit":[["#1"],["不修打印机；第一章杜可问你时别站她那边"],["#2"],["钉错几对记录（每次 +1）",1],["#4"],["门禁：自己在运维后台查（+2）",1],["第四章末风控分 ≥ 8"]]}},"en":{"base":[["#1"],["Fix the printer first"],["Pin evidence 1: All Staff notice + HR System resignation",1],["Old Ma: make the text on his phone bigger",0,"A"],["#2"],["He Lei crying: (hand her a tissue and don't ask anything)",0,"A"],["Pin evidence 2: dentist calendar + approval notice",1],["Don't tell Director Zhang",0,"A"],["#3"],["Pin evidence 3: #2071 + rescheduled meeting",1],["Pin evidence 4: #2071 + IT network notice",1],["Old Ma: (hand him the hot soy milk)",0,"A"],["#4"],["Door logs: ask Old Ma for help",1],["Pin evidence 5: #2071 + Song Ning's 13:58 door entry",1],["He Lei: “Gu Bei asked me to tell you: happy birthday.”",0,"A"],["#5"],["(Like Gu Bei) Schedule an email to all staff",1,"F"]],"over":{"bell":{"A":null,"F":["Send the evidence to the stock exchange and the financial press",1]}},"own":{"archive":[["#1"],["Anything before the end"],["#5"],["Delete the account",1]],"key":[["#1"],["Anything before the end"],["#5"],["Accept Mr. Shao's offer",1]],"exit":[["#1"],["Skip the printer; don't side with Du Ke when she asks"],["#2"],["Pin a few wrong pairs (+1 each)",1],["#4"],["Door logs: search them yourself (+2)",1],["Risk Score 8+ by the end of Ch. 4"]]}},"tc":{"base":[["#1"],["先去修打印機"],["釘證據①：全員通報 ＋ HR 系統離職申請",1],["老馬：幫他把手機字調大",0,"A"],["#2"],["何蕾在哭：（把紙巾遞過去，什麼也不問）",0,"A"],["釘證據②：牙科日曆 ＋ 審批通知",1],["不去跟章總監說",0,"A"],["#3"],["釘證據③：#2071 ＋ 改期週會",1],["釘證據④：#2071 ＋ IT 網段通知",1],["老馬：（把樓下買的熱豆漿遞給他）",0,"A"],["#4"],["門禁記錄：去找老馬幫忙",1],["釘證據⑤：#2071 ＋ 宋寧 13:58 門禁",1],["何蕾：「顧北讓我跟你說一聲：生日快樂。」",0,"A"],["#5"],["（學顧北）給全體員工，設一封定時郵件",1,"F"]],"over":{"bell":{"A":null,"F":["把證據發給交易所和財經媒體",1]}},"own":{"archive":[["#1"],["前面隨意"],["#5"],["刪除賬號",1]],"key":[["#1"],["前面隨意"],["#5"],["接受邵總的提議",1]],"exit":[["#1"],["不修打印機；第一章杜可問你時別站她那邊"],["#2"],["釘錯幾對記錄（每次 +1）",1],["#4"],["門禁：自己在運維後臺查（+2）",1],["第四章末風控分 ≥ 8"]]}}}}，生成独立网页）
+   版式：标题 + 语言切换 + 结局卡；全宽路线图（章节 × 线索）；分数条、对照表；逐步攻略 */
+:root{color-scheme:dark;--bg:#0b0f1e;--panel:#131a30;--panel2:#18213d;--line:#26304f;--ink:#e9ecf7;--dim:#9aa3c2;--faint:#636c8f;--vio:#8f7ff5;--vio2:#2a2457;--acc:#ef7a45;--gold:#e8c27a;--gold2:#3a3020;--bad:#e2697a;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--serif:"Noto Serif SC",serif}
+:root[lang=en]{--sans:Inter,"Noto Sans SC",system-ui,sans-serif;--serif:"Source Serif 4","Noto Serif SC",Georgia,serif}
+:root[lang=zh-TW]{--sans:"Noto Sans TC","Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 22%,var(--bg)) 0%,var(--bg) 60%);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.brand{color:var(--dim);font-size:14px;margin:0}
+.brand b{color:var(--ink);font-weight:500}
+.brand a{color:inherit;text-decoration:none}
+.brand a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;border-radius:999px;padding:6px 12px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--vio);color:#fff}
+h1{font:900 clamp(34px,5vw,52px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
+.sub{color:var(--dim);margin:10px 0 0;max-width:46em}
+.ends{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:26px}
+.end{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;min-height:104px;transition:border-color .15s,background .15s}
+.end:hover{border-color:#3a4570}
+.end:focus-visible,.node:focus-visible{outline:2px solid var(--vio);outline-offset:2px}
+.end .n{font:600 19px/1.3 var(--serif);display:block}
+.end .c{display:block;color:var(--dim);font-size:14px;margin-top:6px;line-height:1.5}
+.end[aria-pressed=true]{border-color:var(--vio);background:var(--vio2)}
+.end.hid{border-style:dashed;border-color:#5a4a2a}
+.end.hid[aria-pressed=true]{border-color:var(--gold);background:var(--gold2);border-style:solid}
+.end.hid .n,.lock{color:var(--gold)}
+.lock{font-size:14px}
+h2{font:600 24px/1.3 var(--serif);margin:0 0 6px}
+.lede{color:var(--dim);margin:0 0 14px;font-size:15px;max-width:60em}
+.tools{display:flex;justify-content:flex-end;margin:0 0 10px}
+.ghost{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.map{display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.ch{padding:12px 12px 10px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);font-size:13px;color:var(--dim);line-height:1.4}
+.ch b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.lane{padding:14px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-direction:column;justify-content:center;gap:2px;line-height:1.4}
+.lane b{color:var(--ink);font-weight:500;font-size:15px}
+.cell{border-left:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.lastrow{border-bottom:0}
+.node{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 11px;text-align:left;cursor:pointer;width:100%;transition:opacity .2s,border-color .2s}
+.node h3{font-size:14px;font-weight:700;margin:0;line-height:1.4;display:flex;justify-content:space-between;gap:8px}
+.node h3 span{color:var(--faint);font-weight:400;white-space:nowrap}
+.opt{font-size:13.5px;line-height:1.45;padding:5px 8px;border-radius:8px;color:var(--dim);margin-top:5px}
+.opt i{font-style:normal;color:var(--faint);display:block;font-size:13px}
+.opt.on{background:var(--vio);color:#fff}
+.opt.on i{color:#e4dfff}
+.hidmode .opt.on{background:var(--gold);color:#241a08}
+.hidmode .opt.on i{color:#4a3a18}
+.opt.no{text-decoration:line-through;text-decoration-color:var(--bad)}
+.opt.on.rec{background:none;outline:1px solid var(--vio);outline-offset:-1px;color:var(--ink)}
+.opt.on.rec i{color:var(--dim)}
+.hidmode .opt.on.rec{background:none;outline-color:var(--gold);color:var(--ink)}
+.opt.any{color:var(--faint);padding-inline:0}
+.node.on{border-color:var(--vio)}
+.hidmode .node.on{border-color:var(--gold)}
+.node.off{opacity:.4}
+.lower{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.lower.solo{grid-template-columns:minmax(0,1fr)}
+.col{display:grid;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.gauge{display:grid;gap:4px;margin:14px 0 6px}
+.gauge span{height:14px;border-radius:4px;background:var(--line)}
+.gauge span.f{background:var(--acc)}
+.gnote{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
+.tl{list-style:none;padding:0;margin:14px 0 0}
+.tl li{display:flex;gap:10px;justify-content:space-between;font-size:14px;padding:6px 0;border-top:1px solid var(--line)}
+.tl .v{white-space:nowrap;font-weight:700}
+.up{color:#7fd6a4}.dn{color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}
+th{text-align:left;color:var(--dim);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--ink);font-weight:500}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0}
+.steps .chh{font-weight:700;color:var(--acc);font-size:14px;margin:16px 0 4px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px;padding:5px 0;font-size:15px}
+.steps li::before{content:counter(s);color:var(--faint);font-variant-numeric:tabular-nums}
+.steps li.key{color:#fff}
+.steps li.key::before{color:var(--vio);font-weight:700}
+.hidmode .steps li.key::before{color:var(--gold)}
+.foot{color:var(--faint);font-size:13px}
+.mapm{display:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:4px 12px 12px}
+.mch{font-size:14px;color:var(--acc);font-weight:700;margin:14px 0 8px}
+.mch b{color:var(--ink);font-weight:500;margin-left:6px}
+.mapm .node{margin-bottom:8px}
+.lt{display:inline-block;font-size:12px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+@media(max-width:900px){.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.ends{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map{display:none}
+.mapm{display:block}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}
+.stack td::before{content:attr(data-l);color:var(--faint);font-weight:400}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="bar"><p class="brand" id="brand"></p>
+  <div class="lang" role="group" aria-label="Language"><button data-l="zh">简体</button><button data-l="tc">繁體</button><button data-l="en">English</button></div></div>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="ends" id="ends"></div>
+</div></header>
+<main>
+<section class="band"><div class="wrap">
+  <h2 id="mapTitle"></h2>
+  <p class="lede" id="mapLede"></p>
+  <div class="tools"><button class="ghost" id="expand"></button></div>
+  <div class="map" id="map"></div>
+  <div class="mapm" id="mapm"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap lower" id="lower">
+  <div class="col" id="side"></div>
+  <div class="card">
+    <h2 id="stepTitle"></h2>
+    <p class="lede" style="margin:0" id="stepLede"></p>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></footer>
+</main>
+<script>
+{
+const STORY={"id":"floor37","accent":"#4fb0a5","start":"nine","ui":{"zh":{"title":"《第三十七层》","sub":"一周五天，你的工作是删掉一个离职同事的账号。五个结局，看你钉对几条证据、风控分涨到多少、谁肯帮你，以及周五下班前你按下哪个键。"},"en":{"title":"Floor 37","sub":"Five workdays, and your job is to delete a former colleague's account. Five endings, decided by how much evidence you pin, how high your Risk Score climbs, who's willing to help, and which button you press before Friday's close."},"tc":{"title":"《第三十七層》","sub":"一週五天，你的工作是刪掉一個離職同事的賬號。五個結局，看你釘對幾條證據、風控分漲到多少、誰肯幫你，以及週五下班前你按下哪個鍵。"}},"ends":[{"id":"archive","zh":["归档","最后删除账号。"],"en":["Archived","Delete the account."],"tc":["歸檔","最後刪除賬號。"]},{"id":"exit","zh":["离职面谈","第四章末风控分 ≥ 8。"],"en":["Exit Interview","Risk Score 8+ at the end of Ch. 4."],"tc":["離職面談","第四章末風控分 ≥ 8。"]},{"id":"key","zh":["第三十七层的钥匙","最后接受邵总的提议。"],"en":["The Key to Floor 37","Accept Mr. Shao's offer."],"tc":["第三十七層的鑰匙","最後接受邵總的提議。"]},{"id":"bell","zh":["敲钟","至少 3 条证据，举报。"],"en":["Ringing the Bell","3+ pieces of evidence, then report it."],"tc":["敲鐘","至少 3 條證據，舉報。"]},{"id":"nine","hid":true,"zh":["早上九点","五条证据、两个肯帮你的人、风控分 ≤ 4。"],"en":["Nine A.M.","All five pieces of evidence, two allies, Risk Score 4 or less."],"tc":["早上九點","五條證據、兩個肯幫你的人、風控分 ≤ 4。"]}],"ch":{"zh":[["第一章","周一"],["第二章","周二"],["第三章","周三"],["第四章","周四"],["第五章","周五"]],"en":[["Chapter 1","Monday"],["Chapter 2","Tuesday"],["Chapter 3","Wednesday"],["Chapter 4","Thursday"],["Chapter 5","Friday"]],"tc":[["第一章","週一"],["第二章","週二"],["第三章","週三"],["第四章","週四"],["第五章","週五"]]},"lanes":[{"id":"ev","zh":["证据","钉两条记录，按「对不上」"],"en":["Evidence","Pin two records, press Doesn't Add Up"],"tc":["證據","釘兩條記錄，按「對不上」"]},{"id":"risk","zh":["风控分","≥ 8 被约谈"],"en":["Risk Score","8+: you're called in"],"tc":["風控分","≥ 8 被約談"]},{"id":"ally","zh":["何蕾・老马","隐藏结局各要 ≥ 2"],"en":["He Lei & Old Ma","2+ each for the hidden ending"],"hid":true,"tc":["何蕾・老馬","隱藏結局各要 ≥ 2"]},{"id":"final","zh":["最后","决定结局"],"en":["The end","Decides the ending"],"tc":["最後","決定結局"]}],"nodes":[{"ch":0,"lane":"ev","zh":["证据① 离职是 HR 代交的",[["钉：【全员通报】顾北的处理决定 ＋ 【HR 系统】您的离职申请已提交",""],["钉错一对","风控分 +1"]]],"en":["Evidence 1: HR filed his resignation",[["Pin: 【All Staff】Decision Regarding Gu Bei's Misconduct + 【HR System】Your resignation has been submitted",""],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據① 離職是 HR 代交的",[["釘：【全員通報】顧北的處理決定 ＋ 【HR 系統】您的離職申請已提交",""],["釘錯一對","風控分 +1"]]]},{"ch":0,"lane":"risk","zh":["打印机坏了",[["先去修打印机","风控分 −1"],["等会儿再说，先看顾北的邮箱",""]]],"en":["The printer's broken",[["Fix the printer first","Risk −1"],["Later — read Gu Bei's mail first",""]]],"p":{"nine":"r0","exit":1},"tc":["打印機壞了",[["先去修打印機","風控分 −1"],["等會兒再說，先看顧北的郵箱",""]]]},{"ch":0,"lane":"ally","zh":["老马的手机",[["帮他把手机字调大","老马 +1"],["不帮",""]]],"en":["Old Ma's phone",[["Make the text on his phone bigger","Old Ma +1"],["Don't",""]]],"p":{"nine":0},"tc":["老馬的手機",[["幫他把手機字調大","老馬 +1"],["不幫",""]]]},{"ch":1,"lane":"ev","zh":["证据② 拔牙的下午导出了数据",[["钉：顾北日历「11月7日 牙科」＋ 【审批通知】《用户数据导出申请》已提交",""],["钉错一对","风控分 +1"]]],"en":["Evidence 2: data exported during the dentist visit",[["Pin: “Fri, Nov 7 — Dentist” + 【Approvals】Your “User Data Export Request” has been submitted",""],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據② 拔牙的下午導出了數據",[["釘：顧北日曆「11月7日 牙科」＋ 【審批通知】《用戶數據導出申請》已提交",""],["釘錯一對","風控分 +1"]]]},{"ch":1,"lane":"ally","zh":["何蕾在哭",[["（把纸巾递过去，什么也不问）","何蕾 +1"],["「顾北的事，你是不是知道什么？」","何蕾 −1"]]],"en":["He Lei is crying",[["(Hand her a tissue and don't ask anything)","He Lei +1"],["“Do you know something about Gu Bei?”","He Lei −1"]]],"p":{"nine":0},"tc":["何蕾在哭",[["（把紙巾遞過去，什麼也不問）","何蕾 +1"],["「顧北的事，你是不是知道什麼？」","何蕾 −1"]]]},{"ch":1,"lane":"ally","zh":["要不要告诉章总监",[["不去",""],["去跟章总监说","何蕾 −1"]]],"en":["Tell Director Zhang?",[["Don't",""],["Tell Director Zhang","He Lei −1"]]],"p":{"nine":0},"tc":["要不要告訴章總監",[["不去",""],["去跟章總監說","何蕾 −1"]]]},{"ch":2,"lane":"ev","zh":["证据③④ 飞机上的审批、37 层网段",[["钉：《用户数据导出申请》#2071 ＋ 【改期】周五下午周会；再钉 #2071 ＋ 【IT】各楼层办公网段的通知","不用打开邵立衡的航班日历（会被审计 +1）"],["钉错一对","风控分 +1"]]],"en":["Evidence 3 & 4: plane approval, Floor 37 network",[["Pin: “User Data Export Request” #2071 + 【Rescheduled】Friday Afternoon Weekly Meeting; then #2071 + 【IT】Office Network Ranges by Floor","No need to open Shao Liheng's flight calendar (audited, +1)"],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據③④ 飛機上的審批、37 層網段",[["釘：《用戶數據導出申請》#2071 ＋ 【改期】週五下午週會；再釘 #2071 ＋ 【IT】各樓層辦公網段的通知","不用打開邵立衡的航班日曆（會被審計 +1）"],["釘錯一對","風控分 +1"]]]},{"ch":2,"lane":"ally","zh":["老马、何蕾",[["（把楼下买的热豆浆递给他）；何蕾信你时会给你看那条曲线","老马 +1，何蕾 +1"],["不给",""]]],"en":["Old Ma, He Lei",[["(Hand him the hot soy milk you bought downstairs); if He Lei trusts you, she shows you the curve","Old Ma +1, He Lei +1"],["Don't",""]]],"p":{"nine":0},"tc":["老馬、何蕾",[["（把樓下買的熱豆漿遞給他）；何蕾信你時會給你看那條曲線","老馬 +1，何蕾 +1"],["不給",""]]]},{"ch":3,"lane":"risk","zh":["门禁记录",[["去找老马帮忙","老马 +1，不加风控分"],["自己在运维后台查（风控分 +2）","风控分 +2"]]],"en":["The door logs",[["Ask Old Ma for help","Old Ma +1, no risk"],["Search it myself in the IT Ops console (Risk Score +2)","Risk +2"]]],"p":{"nine":0,"bell":"r0","exit":1},"tc":["門禁記錄",[["去找老馬幫忙","老馬 +1，不加風控分"],["自己在運維後臺查（風控分 +2）","風控分 +2"]]]},{"ch":3,"lane":"ev","zh":["证据⑤ 宋宁刷开了 37 层",[["钉：#2071 ＋ 门禁「11月7日 13:58 宋宁 36 层楼梯门（往上）」",""],["钉错一对","风控分 +1"]]],"en":["Evidence 5: Song Ning opened Floor 37",[["Pin: #2071 + “Nov 7, 13:58 — Song Ning — Floor 36 stairwell door (up)”",""],["A wrong pair","Risk +1"]]],"p":{"nine":0,"bell":"r0"},"tc":["證據⑤ 宋寧刷開了 37 層",[["釘：#2071 ＋ 門禁「11月7日 13:58 宋寧 36 層樓梯門（往上）」",""],["釘錯一對","風控分 +1"]]]},{"ch":3,"lane":"ally","zh":["何蕾的生日",[["「顾北让我跟你说一声：生日快乐。」","何蕾 +1"],["（什么都不说，切蛋糕）",""]]],"en":["He Lei's birthday",[["“Gu Bei asked me to tell you: happy birthday.”","He Lei +1"],["(Say nothing and cut the cake)",""]]],"p":{"nine":0},"tc":["何蕾的生日",[["「顧北讓我跟你說一聲：生日快樂。」","何蕾 +1"],["（什麼都不說，切蛋糕）",""]]]},{"ch":4,"lane":"final","zh":["周五下班前",[["删除账号","→ 归档"],["接受邵总的提议","→ 钥匙"],["把证据发给交易所和财经媒体","要 ≥ 3 条证据"],["（学顾北）给全体员工，设一封定时邮件","条件够才出现"]]],"en":["Before Friday's close",[["Delete the account","→ Archived"],["Accept Mr. Shao's offer","→ The Key"],["Send the evidence to the stock exchange and the financial press","Needs 3+ pieces"],["(Like Gu Bei) Schedule an email to all staff","Only appears if you qualify"]]],"p":{"archive":0,"key":1,"bell":2,"nine":3},"hidNote":[3],"tc":["週五下班前",[["刪除賬號","→ 歸檔"],["接受邵總的提議","→ 鑰匙"],["把證據發給交易所和財經媒體","要 ≥ 3 條證據"],["（學顧北）給全體員工，設一封定時郵件","條件夠才出現"]]]}],"lede":{"zh":{"archive":"最后选「删除账号」就是归档，前面怎么选都行。","exit":"让风控分在第四章结束前到 8：多钉错几对、自己查门禁（+2）、不修打印机。杜可信任 ≥ 2 时她会替你挡下来。","key":"最后选「接受邵总的提议」。","bell":"至少钉出 3 条证据，最后举报。证据不够，这个选项会退回来。","nine":"五条证据全钉出来，何蕾、老马的信任都 ≥ 2，风控分 ≤ 4，最后设一封定时邮件。"},"en":{"archive":"Delete the account at the end. Nothing before it matters.","exit":"Push the Risk Score to 8 by the end of Ch. 4: wrong pairs, search the door logs yourself (+2), skip the printer. If Du Ke trusts you (2+), she covers for you.","key":"Accept Mr. Shao's offer at the end.","bell":"Pin at least 3 pieces of evidence, then report it. With too few, the option bounces back.","nine":"All five pieces, He Lei and Old Ma at 2+ each, Risk Score 4 or less, then schedule the email."},"tc":{"archive":"最後選「刪除賬號」就是歸檔，前面怎麼選都行。","exit":"讓風控分在第四章結束前到 8：多釘錯幾對、自己查門禁（+2）、不修打印機。杜可信任 ≥ 2 時她會替你擋下來。","key":"最後選「接受邵總的提議」。","bell":"至少釘出 3 條證據，最後舉報。證據不夠，這個選項會退回來。","nine":"五條證據全釘出來，何蕾、老馬的信任都 ≥ 2，風控分 ≤ 4，最後設一封定時郵件。"}},"meters":[{"max":10,"seg":5,"vals":{"nine":0,"exit":8},"zh":{"t":"风控分","l":"右上角的小盾牌。第四章结束时 ≥ 8 就被约谈；隐藏结局要 ≤ 4。","need":"隐藏 ≤ 4，≥ 8 约谈","items":[["自己查门禁记录",2],["钉错一对记录",1],["第一次打开邵立衡的航班日历",1],["先去修打印机",-1]]},"en":{"t":"Risk Score","l":"The little shield, top right. 8+ at the end of Ch. 4 and you're called in; the hidden ending needs 4 or less.","need":"Hidden ≤ 4; 8+ called in","items":[["Search the door logs yourself",2],["Pin a wrong pair",1],["First time opening Shao Liheng's flight",1],["Fix the printer first",-1]]},"tc":{"t":"風控分","l":"右上角的小盾牌。第四章結束時 ≥ 8 就被約談；隱藏結局要 ≤ 4。","need":"隱藏 ≤ 4，≥ 8 約談","items":[["自己查門禁記錄",2],["釘錯一對記錄",1],["第一次打開邵立衡的航班日曆",1],["先去修打印機",-1]]}}],"steps":{"zh":{"base":[["#1"],["先去修打印机"],["钉证据①：全员通报 ＋ HR 系统离职申请",1],["老马：帮他把手机字调大",0,"A"],["#2"],["何蕾在哭：（把纸巾递过去，什么也不问）",0,"A"],["钉证据②：牙科日历 ＋ 审批通知",1],["不去跟章总监说",0,"A"],["#3"],["钉证据③：#2071 ＋ 改期周会",1],["钉证据④：#2071 ＋ IT 网段通知",1],["老马：（把楼下买的热豆浆递给他）",0,"A"],["#4"],["门禁记录：去找老马帮忙",1],["钉证据⑤：#2071 ＋ 宋宁 13:58 门禁",1],["何蕾：「顾北让我跟你说一声：生日快乐。」",0,"A"],["#5"],["（学顾北）给全体员工，设一封定时邮件",1,"F"]],"over":{"bell":{"A":null,"F":["把证据发给交易所和财经媒体",1]}},"own":{"archive":[["#1"],["前面随意"],["#5"],["删除账号",1]],"key":[["#1"],["前面随意"],["#5"],["接受邵总的提议",1]],"exit":[["#1"],["不修打印机；第一章杜可问你时别站她那边"],["#2"],["钉错几对记录（每次 +1）",1],["#4"],["门禁：自己在运维后台查（+2）",1],["第四章末风控分 ≥ 8"]]}},"en":{"base":[["#1"],["Fix the printer first"],["Pin evidence 1: All Staff notice + HR System resignation",1],["Old Ma: make the text on his phone bigger",0,"A"],["#2"],["He Lei crying: (hand her a tissue and don't ask anything)",0,"A"],["Pin evidence 2: dentist calendar + approval notice",1],["Don't tell Director Zhang",0,"A"],["#3"],["Pin evidence 3: #2071 + rescheduled meeting",1],["Pin evidence 4: #2071 + IT network notice",1],["Old Ma: (hand him the hot soy milk)",0,"A"],["#4"],["Door logs: ask Old Ma for help",1],["Pin evidence 5: #2071 + Song Ning's 13:58 door entry",1],["He Lei: “Gu Bei asked me to tell you: happy birthday.”",0,"A"],["#5"],["(Like Gu Bei) Schedule an email to all staff",1,"F"]],"over":{"bell":{"A":null,"F":["Send the evidence to the stock exchange and the financial press",1]}},"own":{"archive":[["#1"],["Anything before the end"],["#5"],["Delete the account",1]],"key":[["#1"],["Anything before the end"],["#5"],["Accept Mr. Shao's offer",1]],"exit":[["#1"],["Skip the printer; don't side with Du Ke when she asks"],["#2"],["Pin a few wrong pairs (+1 each)",1],["#4"],["Door logs: search them yourself (+2)",1],["Risk Score 8+ by the end of Ch. 4"]]}},"tc":{"base":[["#1"],["先去修打印機"],["釘證據①：全員通報 ＋ HR 系統離職申請",1],["老馬：幫他把手機字調大",0,"A"],["#2"],["何蕾在哭：（把紙巾遞過去，什麼也不問）",0,"A"],["釘證據②：牙科日曆 ＋ 審批通知",1],["不去跟章總監說",0,"A"],["#3"],["釘證據③：#2071 ＋ 改期週會",1],["釘證據④：#2071 ＋ IT 網段通知",1],["老馬：（把樓下買的熱豆漿遞給他）",0,"A"],["#4"],["門禁記錄：去找老馬幫忙",1],["釘證據⑤：#2071 ＋ 宋寧 13:58 門禁",1],["何蕾：「顧北讓我跟你說一聲：生日快樂。」",0,"A"],["#5"],["（學顧北）給全體員工，設一封定時郵件",1,"F"]],"over":{"bell":{"A":null,"F":["把證據發給交易所和財經媒體",1]}},"own":{"archive":[["#1"],["前面隨意"],["#5"],["刪除賬號",1]],"key":[["#1"],["前面隨意"],["#5"],["接受邵總的提議",1]],"exit":[["#1"],["不修打印機；第一章杜可問你時別站她那邊"],["#2"],["釘錯幾對記錄（每次 +1）",1],["#4"],["門禁：自己在運維後臺查（+2）",1],["第四章末風控分 ≥ 8"]]}}}};
+const UI={
+ zh:{brand:"<a href=\"./\"><b>叙界 Narra</b> ・ 全结局攻略</a>",lockN:"？？？",lockC:"隐藏结局。不怕剧透的话，点开看。",lockB:"点开 ›",mapT:e=>"路线图：走到「"+e+"」",offNote:" 灰掉的格子，这个结局选什么都不影响；只有框线的是推荐，不选也行。点任意一格看全部选项。",expand:["展开全部选项","只看要选的"],any:"这个结局选哪个都行",more:n=>"全部 "+n+" 项",gval:v=>"照这条路线："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色编号是关键的一步。其余照着选更稳，但不是必须。",chSep:"　",foot:"路线按剧本的结局判定倒推，并用可达性测试实走核对过。游戏里看过一个结局后，故事页的「？？？」也能点开看提示。"},
+ tc:{brand:"<a href=\"./\"><b>敘界 Narra</b> ・ 全結局攻略</a>",lockN:"？？？",lockC:"隱藏結局。不怕劇透的話，點開看。",lockB:"點開 ›",mapT:e=>"路線圖：走到「"+e+"」",offNote:" 灰掉的格子，這個結局選什麼都不影響；只有框線的是推薦，不選也行。點任意一格看全部選項。",expand:["展開全部選項","只看要選的"],any:"這個結局選哪個都行",more:n=>"全部 "+n+" 項",gval:v=>"照這條路線："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色編號是關鍵的一步。其餘照著選更穩，但不是必須。",chSep:"　",foot:"路線按劇本的結局判定倒推，並用可達性測試實走核對過。遊戲裡看過一個結局後，故事頁的「？？？」也能點開看提示。"},
+ en:{brand:"<a href=\"./\"><b>Narra</b> · Every Ending Guide</a>",lockN:"???",lockC:"Hidden ending. Open it if you don't mind spoilers.",lockB:"Reveal ›",mapT:e=>"Route map: "+e,offNote:" Greyed-out cells don't matter for this ending; outlined picks are recommended but optional. Tap any cell to see every option.",expand:["Show all options","Show only the picks"],any:"Any option works for this ending",more:n=>"all "+n,gval:v=>"On this route: "+v,stepT:e=>"Step by step: "+e,stepL:"Highlighted numbers are the key steps. The rest make the run safer but aren't required.",chSep:": ",foot:"Routes are worked back from the game's ending checks and verified by an automated playthrough. After you've seen one ending, the ??? on the story page in the game also opens a hint."}
+};
+const HKEY="narra_hid_"+STORY.id;
+const hasHid=STORY.ends.some(e=>e.hid);
+document.documentElement.style.setProperty("--acc",STORY.accent);
+let L=(navigator.language||"zh").toLowerCase();L=L.startsWith("zh")?(/tw|hk|mo|hant/.test(L)?"tc":"zh"):"en";
+let cur=STORY.start||STORY.ends[0].id,open=!hasHid,all=false;const opened=new Set();
+try{const s=localStorage.getItem("narra_guide_lang");if(UI[s])L=s;if(localStorage.getItem(HKEY)==="1")open=true}catch(e){}
+/* 从游戏里打开时网址带 #zh-Hans / #zh-Hant / #en，跟游戏语言走 */
+{const h={"#zh-Hans":"zh","#zh-Hant":"tc","#en":"en"}[location.hash];if(h)L=h}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const U=()=>UI[L],T=o=>o[L];
+const endName=id=>T(STORY.ends.find(e=>e.id===id))[0];
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const NCH=STORY.ch.zh.length;
+function renderEnds(){
+ $("ends").innerHTML=STORY.ends.map(e=>{const locked=e.hid&&!open;
+  return `<button class="end${e.hid?" hid":""}" data-id="${e.id}" aria-pressed="${cur===e.id}">`+
+  (locked?`<span class="n">${U().lockN}</span><span class="c">${esc(U().lockC)}</span><span class="lock">${esc(U().lockB)}</span>`
+  :`<span class="n">${esc(T(e)[0])}</span><span class="c">${esc(T(e)[1])}</span>`)+`</button>`}).join("");
+ $("ends").querySelectorAll(".end").forEach(b=>b.onclick=()=>{const e=STORY.ends.find(x=>x.id===b.dataset.id);
+  if(e.hid&&!open){open=true;save(HKEY,"1")}cur=e.id;render()});
+}
+function nodeHTML(n,k,tag){
+    const p0=n.p[cur],rec=typeof p0==="string"&&p0[0]==="r",p=rec?+p0.slice(1):p0,rel=p0!==undefined,[t,opts]=T(n),full=all||opened.has(k);
+    const shown=opts.map((o,i)=>[o,i]).filter(([o,i])=>full||(rel&&p===i));
+    let body=shown.map(([o,i])=>{let cls="opt";if(p===i)cls+=" on"+(rec?" rec":"");else if(rel&&p!=="any"&&!rec)cls+=" no";
+     let note=o[1]||"";if(n.hidNote&&n.hidNote.includes(i)&&!open)note="";return `<div class="${cls}">${esc(o[0])}${note?`<i>${esc(note)}</i>`:""}</div>`}).join("");
+    if(p==="any"&&!full)body+=`<div class="opt any">${esc(U().any)}</div>`;
+    return `<button class="node ${rel?"on":"off"}" data-k="${k}" aria-expanded="${full}"><h3><span style="color:inherit;white-space:normal;font-weight:inherit">${tag}${esc(t)}</span><span>${full?"▴":esc(U().more(opts.length))+" ▾"}</span></h3>${body}</button>`}
+function renderMap(){
+ const lanes=STORY.lanes.filter(l=>!l.hid||open);
+ $("map").style.gridTemplateColumns=`96px repeat(${NCH},minmax(0,1fr))`;
+ let h=`<div class="ch" style="border-left:0"></div>`+T(STORY.ch).map(c=>`<div class="ch">${esc(c[0])}<b>${esc(c[1])}</b></div>`).join("");
+ lanes.forEach((ln,li)=>{const last=li===lanes.length-1?" lastrow":"";
+  h+=`<div class="lane${last}"><b>${esc(T(ln)[0])}</b>${esc(T(ln)[1])}</div>`;
+  for(let c=0;c<NCH;c++){
+   const ns=STORY.nodes.map((n,k)=>[n,k]).filter(([n])=>n.ch===c&&n.lane===ln.id);
+   h+=`<div class="cell${ns.length?" has":""}${last}">`+ns.map(([n,k])=>nodeHTML(n,k,"")).join("")+`</div>`;
+  }});
+ $("map").innerHTML=h;
+ /* 手机：按章节顺序排，同一章里按线索顺序，每格前面标是哪条线 */
+ let m="";
+ for(let c=0;c<NCH;c++){
+  const ns=[];lanes.forEach(ln=>STORY.nodes.forEach((n,k)=>{if(n.ch===c&&n.lane===ln.id)ns.push([n,k,ln])}));
+  if(!ns.length)continue;
+  m+=`<div class="mch">${esc(T(STORY.ch)[c][0])}<b>${esc(T(STORY.ch)[c][1])}</b></div>`+ns.map(([n,k,ln])=>nodeHTML(n,k,`<span class="lt">${esc(T(ln)[0])}</span>`)).join("");
+ }
+ $("mapm").innerHTML=m;
+ document.querySelectorAll("#map .node,#mapm .node").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;opened.has(k)?opened.delete(k):opened.add(k);renderMap()});
+ $("mapTitle").textContent=U().mapT(endName(cur));
+ $("mapLede").textContent=(T(STORY.lede)[cur]||"")+U().offNote;
+ $("expand").textContent=U().expand[all?1:0];
+}
+function stepsFor(){const S=T(STORY.steps);if(S.own&&S.own[cur])return S.own[cur];
+ const ov=(S.over&&S.over[cur])||{};
+ return S.base.filter(s=>!(s[2]&&ov[s[2]]===null)).map(s=>s[2]&&ov[s[2]]?ov[s[2]]:s);}
+function renderSide(){
+ $("stepTitle").textContent=U().stepT(endName(cur));$("stepLede").textContent=U().stepL;
+ $("steps").innerHTML=stepsFor().map(s=>s[0][0]==="#"?`<div class="chh">${esc(T(STORY.ch)[+s[0].slice(1)-1].join(U().chSep))}</div>`:`<li class="${s[1]?"key":""}">${esc(s[0])}</li>`).join("");
+ let h="";
+ (STORY.meters||[]).forEach(m=>{const t=T(m),v=m.vals[cur],max=m.max,seg=m.seg||5;
+  h+=`<div class="card"><h2>${esc(t.t)}</h2><p class="lede" style="margin:0">${esc(t.l)}</p>`;
+  if(v!==undefined&&v!==null){h+=`<div class="gauge" style="grid-template-columns:repeat(${seg},minmax(0,1fr))">`+Array.from({length:seg},(_,i)=>`<span class="${(i+1)*max/seg<=v+1e-9?"f":""}"></span>`).join("")+`</div><div class="gnote"><span>${esc(U().gval(v))}</span><span>${esc(t.need||"")}</span><span>${max}</span></div>`}
+  h+=`<ul class="tl">`+t.items.map(x=>`<li><span>${esc(x[0])}</span><span class="v ${x[1]>0?"up":"dn"}">${typeof x[1]==="number"?(x[1]>0?"+":"−")+Math.abs(x[1]):esc(x[1])}</span></li>`).join("")+`</ul></div>`});
+ (STORY.tables||[]).forEach(tb=>{if(tb.hid&&!open)return;const t=T(tb);
+  h+=`<div class="card"><h2>${esc(t.t)}</h2>${t.l?`<p class="lede" style="margin:0">${esc(t.l)}</p>`:""}<div class="scroll"><table class="stack"><thead><tr>${t.head.map(x=>`<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>`+
+  t.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${esc(t.head[i])}">${esc(c)}</td>`).join("")}</tr>`).join("")+`</tbody></table></div></div>`});
+ $("side").innerHTML=h;$("lower").classList.toggle("solo",!h);
+}
+function render(){
+ document.documentElement.lang={zh:"zh-CN",tc:"zh-TW",en:"en"}[L];
+ document.title=T(STORY.ui).title+(L==="en"?": Every Ending Guide":"　全結局攻略".replace("結",L==="zh"?"结":"結"));
+ document.body.classList.toggle("hidmode",!!(STORY.ends.find(e=>e.id===cur)||{}).hid);
+ $("brand").innerHTML=U().brand;$("title").textContent=T(STORY.ui).title;$("sub").textContent=T(STORY.ui).sub;$("foot").textContent=U().foot;
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ renderEnds();renderMap();renderSide();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;save("narra_guide_lang",L);render()});
+$("expand").onclick=()=>{all=!all;opened.clear();renderMap()};
+render();
+}
+</script>
+</body>
+</html>

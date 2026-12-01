@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Narra Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&family=Inter:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&display=swap" rel="stylesheet">
+<style>
+/* 叙界全结局攻略模板（tools/make_guides.py 把 data/<故事>.json 填进 {"id":"before_the_rain","accent":"#5fb3d9","start":"sq","ui":{"zh":{"title":"《雨停之前》","sub":"三条线，只看暴雨夜你先拿起哪把伞。进了线就不会有坏结局，其余选择只让结尾更圆满。三个结局都看完，还会解锁后日谈「青梧巷・十年后」。"},"en":{"title":"Before the Rain Stops","sub":"Three routes, decided by which umbrella you pick up on the night of the storm. No route has a bad ending; every other choice only makes the ending fuller. See all three to unlock the epilogue, Qingwu Lane, Ten Years Later."},"tc":{"title":"《雨停之前》","sub":"三條線，只看暴雨夜你先拿起哪把傘。進了線就不會有壞結局，其餘選擇只讓結尾更圓滿。三個結局都看完，還會解鎖後日談「青梧巷・十年後」。"}},"ends":[{"id":"sq","zh":["苏晴线「雨停之后」","守住晴天面包，和苏晴一起。"],"en":["Su Qing Route: “After the Rain”","Save the Sunny Day Bakery, together with Su Qing."],"tc":["蘇晴線「雨停之後」","守住晴天麵包，和蘇晴一起。"]},{"id":"sn","zh":["沈念线「雨中的婚礼」","陪沈念走完她给自己定的清单。"],"en":["Shen Nian Route: “A Wedding in the Rain”","Walk Shen Nian through the list she wrote for herself."],"tc":["沈念線「雨中的婚禮」","陪沈念走完她給自己定的清單。"]},{"id":"zx","zh":["许知夏线「底片」","七年前没说的话，在石桥上说完。"],"en":["Xu Zhixia Route: “Negatives”","Finish, on the stone bridge, what went unsaid seven years ago."],"tc":["許知夏線「底片」","七年前沒說的話，在石橋上說完。"]}],"ch":{"zh":[["第一章","春・雨落青梧"],["第二章","春末・三把伞"],["第三章","夏"],["第四章","秋"],["第五章","冬"],["第六章","春"]],"en":[["Chapter 1","Spring: Rain on Qingwu Lane"],["Chapter 2","Late Spring: Three Umbrellas"],["Chapter 3","Summer"],["Chapter 4","Autumn"],["Chapter 5","Winter"],["Chapter 6","Spring"]],"tc":[["第一章","春・雨落青梧"],["第二章","春末・三把傘"],["第三章","夏"],["第四章","秋"],["第五章","冬"],["第六章","春"]]},"lanes":[{"id":"split","zh":["分线","只看这一个选择"],"en":["The split","The only choice that decides"],"tc":["分線","只看這一個選擇"]},{"id":"sq","zh":["苏晴","晴天面包"],"en":["Su Qing","Sunny Day Bakery"],"tc":["蘇晴","晴天麵包"]},{"id":"sn","zh":["沈念","拾光书店"],"en":["Shen Nian","Shiguang Bookstore"],"tc":["沈念","拾光書店"]},{"id":"zx","zh":["许知夏","石桥"],"en":["Xu Zhixia","The stone bridge"],"tc":["許知夏","石橋"]}],"nodes":[{"ch":1,"lane":"split","zh":["暴雨夜，拿哪把伞",[["拿起黄伞——去「晴天面包」","苏晴线"],["拿起黑伞——去「拾光书店」","沈念线"],["拿起透明伞——去石桥","许知夏线"]]],"en":["Storm night: which umbrella",[["Take the yellow umbrella — go to Sunny Day Bakery","Su Qing route"],["Take the black umbrella — go to Shiguang Bookstore","Shen Nian route"],["Take the clear umbrella — go to the stone bridge","Xu Zhixia route"]]],"p":{"sq":0,"sn":1,"zx":2},"tc":["暴雨夜，拿哪把傘",[["拿起黃傘——去「晴天麵包」","蘇晴線"],["拿起黑傘——去「拾光書店」","沈念線"],["拿起透明傘——去石橋","許知夏線"]]]},{"ch":0,"lane":"sq","zh":["初见苏晴",[["实话实说：「是。我是负责设计方案的建筑师。」","结尾多一段回忆"],["含糊过去",""]]],"en":["Meeting Su Qing",[["Tell the truth: “Yes. I'm the architect in charge of the design.”","Adds a memory to the ending"],["Dodge the question",""]]],"p":{"sq":"r0"},"tc":["初見蘇晴",[["實話實說：「是。我是負責設計方案的建築師。」","結尾多一段回憶"],["含糊過去",""]]]},{"ch":4,"lane":"sq","zh":["张伯和那堵墙",[["什么都不说，坐到他旁边的台阶上","张伯会记得"],["把锤子递给苏晴：「这是你爸的墙。第一下，你来。」",""]]],"en":["Uncle Zhang and the wall",[["Say nothing, and sit down on the step beside him","Uncle Zhang remembers"],["Hand the hammer to Su Qing: “This is your dad's wall. You take the first swing.”",""]]],"p":{"sq":"r0"},"tc":["張伯和那堵牆",[["什麼都不說，坐到他旁邊的臺階上","張伯會記得"],["把錘子遞給蘇晴：「這是你爸的牆。第一下，你來。」",""]]]},{"ch":5,"lane":"sq","zh":["评审会",[["把话筒递给台下的街坊","街坊自己说话"],["讲清楚：他们签字，是因为没有别的路",""]]],"en":["The review hearing",[["Pass the microphone to the neighbors in the audience","The neighbors speak for themselves"],["Explain it yourself",""]]],"p":{"sq":"r0"},"tc":["評審會",[["把話筒遞給臺下的街坊","街坊自己說話"],["講清楚：他們簽字，是因為沒有別的路",""]]]},{"ch":0,"lane":"sn","zh":["第一次见沈念",[["去巷口的便利店，给她买一杯热咖啡","她会记得这杯咖啡"],["不去",""]]],"en":["First time with Shen Nian",[["Go to the convenience store at the end of the lane and buy her a hot coffee","She remembers the coffee"],["Don't go",""]]],"p":{"sn":"r0"},"tc":["第一次見沈念",[["去巷口的便利店，給她買一杯熱咖啡","她會記得這杯咖啡"],["不去",""]]]},{"ch":2,"lane":"sn","zh":["借伞簿、复查那天",[["「雨停了就还。」再去医院门口等她","结尾会在借伞簿上写「已还」"],["别的回答",""]]],"en":["The umbrella ledger, the check-up",[["“When the rain stops, I'll return it.” Then wait outside the hospital","The ending marks the ledger “returned”"],["Other answers",""]]],"p":{"sn":"r0"},"tc":["借傘簿、複查那天",[["「雨停了就還。」再去醫院門口等她","結尾會在借傘簿上寫「已還」"],["別的回答",""]]]},{"ch":3,"lane":"sn","zh":["她的清单",[["在清单最后，添上一条","「十三、明年，全部再做一遍」"],["不添",""]]],"en":["Her list",[["Add one more item at the end of the list","“13. Next year, do it all again”"],["Don't add one",""]]],"p":{"sn":"r0"},"tc":["她的清單",[["在清單最後，添上一條","「十三、明年，全部再做一遍」"],["不添",""]]]},{"ch":4,"lane":"sn","zh":["订婚宴、婚礼",[["「你看着我。再说一遍。」/ 穿过马路，走到台阶下面","两处都会回到结局"],["一言不发 / 站在马路对面",""]]],"en":["Engagement banquet, the wedding",[["“Look at me. Say it again.” / Cross the street to the foot of the steps","Both come back in the ending"],["Stay silent / stay across the street",""]]],"p":{"sn":"r0"},"tc":["訂婚宴、婚禮",[["「你看著我。再說一遍。」/ 穿過馬路，走到臺階下面","兩處都會回到結局"],["一言不發 / 站在馬路對面",""]]]},{"ch":0,"lane":"zx","zh":["重逢许知夏",[["「……'夏天'，你一点都没变。」（叫她大学时的外号）","她会笑"],["「好久不见，许知夏。」",""]]],"en":["Seeing Xu Zhixia again",[["“…‘Summer.’ You haven't changed a bit.” (Call her by her college nickname)","She smiles"],["“Long time no see, Xu Zhixia.”",""]]],"p":{"zx":"r0"},"tc":["重逢許知夏",[["「……'夏天'，你一點都沒變。」（叫她大學時的外號）","她會笑"],["「好久不見，許知夏。」",""]]]},{"ch":2,"lane":"zx","zh":["采访、图书馆台阶",[["「不在了。大部分，会拆。」/ 这一次，看着镜头","说实话，也不再躲开"],["「我在想办法」/ 像当年一样看天",""]]],"en":["The interview, the library steps",[["“No. Most of it will be torn down.” / This time, look at the camera","Honest, and no longer looking away"],["“I'm working on it” / look at the sky like before",""]]],"p":{"zx":"r0"},"tc":["採訪、圖書館臺階",[["「不在了。大部分，會拆。」/ 這一次，看著鏡頭","說實話，也不再躲開"],["「我在想辦法」/ 像當年一樣看天",""]]]},{"ch":3,"lane":"zx","zh":["那张机票",[["「买过一张机票。没有去。」再问她「你想去吗？」","让她自己决定"],["不承认 / 直接说「你去」",""]]],"en":["The plane ticket",[["“I bought a plane ticket once. I didn't go.” Then ask, “Do you want to go?”","Let her decide"],["Deny it / just tell her to go",""]]],"p":{"zx":"r0"},"tc":["那張機票",[["「買過一張機票。沒有去。」再問她「你想去嗎？」","讓她自己決定"],["不承認 / 直接說「你去」",""]]]},{"ch":5,"lane":"zx","zh":["火车站",[["握紧伞柄：「我留着。」","透明伞会回到结局"],["把伞还给她",""]]],"en":["The train station",[["Grip the handle: “I'm keeping it.”","The clear umbrella returns in the ending"],["Give the umbrella back",""]]],"p":{"zx":"r0"},"tc":["火車站",[["握緊傘柄：「我留著。」","透明傘會回到結局"],["把傘還給她",""]]]}],"lede":{"zh":{"sq":"第二章暴雨夜拿黄伞，就进苏晴线。线里只有一个结局，不会选错。","sn":"第二章暴雨夜拿黑伞，就进沈念线。线里只有一个结局，不会选错。","zx":"第二章暴雨夜拿透明伞，就进许知夏线。线里只有一个结局，不会选错。"},"en":{"sq":"Take the yellow umbrella on storm night and you're on Su Qing's route. There's only one ending on the route, so you can't go wrong.","sn":"Take the black umbrella on storm night and you're on Shen Nian's route. There's only one ending on the route, so you can't go wrong.","zx":"Take the clear umbrella on storm night and you're on Xu Zhixia's route. There's only one ending on the route, so you can't go wrong."},"tc":{"sq":"第二章暴雨夜拿黃傘，就進蘇晴線。線裡只有一個結局，不會選錯。","sn":"第二章暴雨夜拿黑傘，就進沈念線。線裡只有一個結局，不會選錯。","zx":"第二章暴雨夜拿透明傘，就進許知夏線。線裡只有一個結局，不會選錯。"}},"tables":[{"zh":{"t":"最快的全收集","l":"","head":["步骤","做什么"],"rows":[["1","第一、二章随意"],["2","在第二章末「暴雨夜」拿伞之前存档"],["3","读档三次，黄伞、黑伞、透明伞各走一遍"],["4","回到故事页，打开「青梧巷・十年后」"]]},"en":{"t":"Fastest full collection","l":"","head":["Step","What to do"],"rows":[["1","Play Chapters 1 and 2 however you like"],["2","Save before taking an umbrella on storm night, end of Chapter 2"],["3","Load three times: yellow, black, clear"],["4","Back on the story page, open Qingwu Lane, Ten Years Later"]]},"tc":{"t":"最快的全收集","l":"","head":["步驟","做什麼"],"rows":[["1","第一、二章隨意"],["2","在第二章末「暴雨夜」拿傘之前存檔"],["3","讀檔三次，黃傘、黑傘、透明傘各走一遍"],["4","回到故事頁，打開「青梧巷・十年後」"]]}}],"steps":{"zh":{"own":{"sq":[["#1"],["初见苏晴：实话实说「是。我是负责设计方案的建筑师。」"],["#2"],["暴雨夜：拿起黄伞——去「晴天面包」",1],["#5"],["张伯：什么都不说，坐到他旁边的台阶上"],["#6"],["评审会：把话筒递给台下的街坊"]],"sn":[["#1"],["去巷口的便利店，给她买一杯热咖啡"],["#2"],["暴雨夜：拿起黑伞——去「拾光书店」",1],["#3"],["借伞簿：「雨停了就还。」"],["复查那天：买一杯便利店的咖啡，去医院门口等"],["#4"],["清单：在清单最后，添上一条"],["#5"],["订婚宴：「你看着我。再说一遍。」"],["#6"],["婚礼：穿过马路，走到台阶下面"]],"zx":[["#1"],["「……'夏天'，你一点都没变。」（叫她大学时的外号）"],["#2"],["暴雨夜：拿起透明伞——去石桥",1],["#3"],["采访：「不在了。大部分，会拆。」"],["图书馆台阶：这一次，看着镜头"],["#4"],["「买过一张机票。没有去。」"],["「你想去吗？」"],["#6"],["火车站：握紧伞柄「我留着。」"]]}},"en":{"own":{"sq":[["#1"],["Meeting Su Qing: “Yes. I'm the architect in charge of the design.”"],["#2"],["Storm night: take the yellow umbrella — go to Sunny Day Bakery",1],["#5"],["Uncle Zhang: say nothing, and sit down on the step beside him"],["#6"],["Review hearing: pass the microphone to the neighbors in the audience"]],"sn":[["#1"],["Buy her a hot coffee at the convenience store"],["#2"],["Storm night: take the black umbrella — go to Shiguang Bookstore",1],["#3"],["Umbrella ledger: “When the rain stops, I'll return it.”"],["Check-up day: buy a coffee and wait outside the hospital"],["#4"],["Her list: add one more item at the end"],["#5"],["Engagement banquet: “Look at me. Say it again.”"],["#6"],["The wedding: cross the street and walk to the foot of the steps"]],"zx":[["#1"],["“…‘Summer.’ You haven't changed a bit.”"],["#2"],["Storm night: take the clear umbrella — go to the stone bridge",1],["#3"],["Interview: “No. Most of it will be torn down.”"],["Library steps: this time, look at the camera"],["#4"],["“I bought a plane ticket once. I didn't go.”"],["“Do you want to go?”"],["#6"],["Train station: grip the handle, “I'm keeping it.”"]]}},"tc":{"own":{"sq":[["#1"],["初見蘇晴：實話實說「是。我是負責設計方案的建築師。」"],["#2"],["暴雨夜：拿起黃傘——去「晴天麵包」",1],["#5"],["張伯：什麼都不說，坐到他旁邊的臺階上"],["#6"],["評審會：把話筒遞給臺下的街坊"]],"sn":[["#1"],["去巷口的便利店，給她買一杯熱咖啡"],["#2"],["暴雨夜：拿起黑傘——去「拾光書店」",1],["#3"],["借傘簿：「雨停了就還。」"],["複查那天：買一杯便利店的咖啡，去醫院門口等"],["#4"],["清單：在清單最後，添上一條"],["#5"],["訂婚宴：「你看著我。再說一遍。」"],["#6"],["婚禮：穿過馬路，走到臺階下面"]],"zx":[["#1"],["「……'夏天'，你一點都沒變。」（叫她大學時的外號）"],["#2"],["暴雨夜：拿起透明傘——去石橋",1],["#3"],["採訪：「不在了。大部分，會拆。」"],["圖書館臺階：這一次，看著鏡頭"],["#4"],["「買過一張機票。沒有去。」"],["「你想去嗎？」"],["#6"],["火車站：握緊傘柄「我留著。」"]]}}}}，生成独立网页）
+   版式：标题 + 语言切换 + 结局卡；全宽路线图（章节 × 线索）；分数条、对照表；逐步攻略 */
+:root{color-scheme:dark;--bg:#0b0f1e;--panel:#131a30;--panel2:#18213d;--line:#26304f;--ink:#e9ecf7;--dim:#9aa3c2;--faint:#636c8f;--vio:#8f7ff5;--vio2:#2a2457;--acc:#ef7a45;--gold:#e8c27a;--gold2:#3a3020;--bad:#e2697a;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--serif:"Noto Serif SC",serif}
+:root[lang=en]{--sans:Inter,"Noto Sans SC",system-ui,sans-serif;--serif:"Source Serif 4","Noto Serif SC",Georgia,serif}
+:root[lang=zh-TW]{--sans:"Noto Sans TC","Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 22%,var(--bg)) 0%,var(--bg) 60%);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.brand{color:var(--dim);font-size:14px;margin:0}
+.brand b{color:var(--ink);font-weight:500}
+.brand a{color:inherit;text-decoration:none}
+.brand a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;border-radius:999px;padding:6px 12px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--vio);color:#fff}
+h1{font:900 clamp(34px,5vw,52px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
+.sub{color:var(--dim);margin:10px 0 0;max-width:46em}
+.ends{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:26px}
+.end{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;min-height:104px;transition:border-color .15s,background .15s}
+.end:hover{border-color:#3a4570}
+.end:focus-visible,.node:focus-visible{outline:2px solid var(--vio);outline-offset:2px}
+.end .n{font:600 19px/1.3 var(--serif);display:block}
+.end .c{display:block;color:var(--dim);font-size:14px;margin-top:6px;line-height:1.5}
+.end[aria-pressed=true]{border-color:var(--vio);background:var(--vio2)}
+.end.hid{border-style:dashed;border-color:#5a4a2a}
+.end.hid[aria-pressed=true]{border-color:var(--gold);background:var(--gold2);border-style:solid}
+.end.hid .n,.lock{color:var(--gold)}
+.lock{font-size:14px}
+h2{font:600 24px/1.3 var(--serif);margin:0 0 6px}
+.lede{color:var(--dim);margin:0 0 14px;font-size:15px;max-width:60em}
+.tools{display:flex;justify-content:flex-end;margin:0 0 10px}
+.ghost{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--dim);cursor:pointer;min-height:36px}
+.map{display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.ch{padding:12px 12px 10px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);font-size:13px;color:var(--dim);line-height:1.4}
+.ch b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.lane{padding:14px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-direction:column;justify-content:center;gap:2px;line-height:1.4}
+.lane b{color:var(--ink);font-weight:500;font-size:15px}
+.cell{border-left:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.lastrow{border-bottom:0}
+.node{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 11px;text-align:left;cursor:pointer;width:100%;transition:opacity .2s,border-color .2s}
+.node h3{font-size:14px;font-weight:700;margin:0;line-height:1.4;display:flex;justify-content:space-between;gap:8px}
+.node h3 span{color:var(--faint);font-weight:400;white-space:nowrap}
+.opt{font-size:13.5px;line-height:1.45;padding:5px 8px;border-radius:8px;color:var(--dim);margin-top:5px}
+.opt i{font-style:normal;color:var(--faint);display:block;font-size:13px}
+.opt.on{background:var(--vio);color:#fff}
+.opt.on i{color:#e4dfff}
+.hidmode .opt.on{background:var(--gold);color:#241a08}
+.hidmode .opt.on i{color:#4a3a18}
+.opt.no{text-decoration:line-through;text-decoration-color:var(--bad)}
+.opt.on.rec{background:none;outline:1px solid var(--vio);outline-offset:-1px;color:var(--ink)}
+.opt.on.rec i{color:var(--dim)}
+.hidmode .opt.on.rec{background:none;outline-color:var(--gold);color:var(--ink)}
+.opt.any{color:var(--faint);padding-inline:0}
+.node.on{border-color:var(--vio)}
+.hidmode .node.on{border-color:var(--gold)}
+.node.off{opacity:.4}
+.lower{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.lower.solo{grid-template-columns:minmax(0,1fr)}
+.col{display:grid;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.gauge{display:grid;gap:4px;margin:14px 0 6px}
+.gauge span{height:14px;border-radius:4px;background:var(--line)}
+.gauge span.f{background:var(--acc)}
+.gnote{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
+.tl{list-style:none;padding:0;margin:14px 0 0}
+.tl li{display:flex;gap:10px;justify-content:space-between;font-size:14px;padding:6px 0;border-top:1px solid var(--line)}
+.tl .v{white-space:nowrap;font-weight:700}
+.up{color:#7fd6a4}.dn{color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}
+th{text-align:left;color:var(--dim);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--ink);font-weight:500}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0}
+.steps .chh{font-weight:700;color:var(--acc);font-size:14px;margin:16px 0 4px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px;padding:5px 0;font-size:15px}
+.steps li::before{content:counter(s);color:var(--faint);font-variant-numeric:tabular-nums}
+.steps li.key{color:#fff}
+.steps li.key::before{color:var(--vio);font-weight:700}
+.hidmode .steps li.key::before{color:var(--gold)}
+.foot{color:var(--faint);font-size:13px}
+.mapm{display:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:4px 12px 12px}
+.mch{font-size:14px;color:var(--acc);font-weight:700;margin:14px 0 8px}
+.mch b{color:var(--ink);font-weight:500;margin-left:6px}
+.mapm .node{margin-bottom:8px}
+.lt{display:inline-block;font-size:12px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+@media(max-width:900px){.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.ends{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map{display:none}
+.mapm{display:block}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}
+.stack td::before{content:attr(data-l);color:var(--faint);font-weight:400}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="bar"><p class="brand" id="brand"></p>
+  <div class="lang" role="group" aria-label="Language"><button data-l="zh">简体</button><button data-l="tc">繁體</button><button data-l="en">English</button></div></div>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="ends" id="ends"></div>
+</div></header>
+<main>
+<section class="band"><div class="wrap">
+  <h2 id="mapTitle"></h2>
+  <p class="lede" id="mapLede"></p>
+  <div class="tools"><button class="ghost" id="expand"></button></div>
+  <div class="map" id="map"></div>
+  <div class="mapm" id="mapm"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap lower" id="lower">
+  <div class="col" id="side"></div>
+  <div class="card">
+    <h2 id="stepTitle"></h2>
+    <p class="lede" style="margin:0" id="stepLede"></p>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap foot" id="foot"></div></footer>
+</main>
+<script>
+{
+const STORY={"id":"before_the_rain","accent":"#5fb3d9","start":"sq","ui":{"zh":{"title":"《雨停之前》","sub":"三条线，只看暴雨夜你先拿起哪把伞。进了线就不会有坏结局，其余选择只让结尾更圆满。三个结局都看完，还会解锁后日谈「青梧巷・十年后」。"},"en":{"title":"Before the Rain Stops","sub":"Three routes, decided by which umbrella you pick up on the night of the storm. No route has a bad ending; every other choice only makes the ending fuller. See all three to unlock the epilogue, Qingwu Lane, Ten Years Later."},"tc":{"title":"《雨停之前》","sub":"三條線，只看暴雨夜你先拿起哪把傘。進了線就不會有壞結局，其餘選擇只讓結尾更圓滿。三個結局都看完，還會解鎖後日談「青梧巷・十年後」。"}},"ends":[{"id":"sq","zh":["苏晴线「雨停之后」","守住晴天面包，和苏晴一起。"],"en":["Su Qing Route: “After the Rain”","Save the Sunny Day Bakery, together with Su Qing."],"tc":["蘇晴線「雨停之後」","守住晴天麵包，和蘇晴一起。"]},{"id":"sn","zh":["沈念线「雨中的婚礼」","陪沈念走完她给自己定的清单。"],"en":["Shen Nian Route: “A Wedding in the Rain”","Walk Shen Nian through the list she wrote for herself."],"tc":["沈念線「雨中的婚禮」","陪沈念走完她給自己定的清單。"]},{"id":"zx","zh":["许知夏线「底片」","七年前没说的话，在石桥上说完。"],"en":["Xu Zhixia Route: “Negatives”","Finish, on the stone bridge, what went unsaid seven years ago."],"tc":["許知夏線「底片」","七年前沒說的話，在石橋上說完。"]}],"ch":{"zh":[["第一章","春・雨落青梧"],["第二章","春末・三把伞"],["第三章","夏"],["第四章","秋"],["第五章","冬"],["第六章","春"]],"en":[["Chapter 1","Spring: Rain on Qingwu Lane"],["Chapter 2","Late Spring: Three Umbrellas"],["Chapter 3","Summer"],["Chapter 4","Autumn"],["Chapter 5","Winter"],["Chapter 6","Spring"]],"tc":[["第一章","春・雨落青梧"],["第二章","春末・三把傘"],["第三章","夏"],["第四章","秋"],["第五章","冬"],["第六章","春"]]},"lanes":[{"id":"split","zh":["分线","只看这一个选择"],"en":["The split","The only choice that decides"],"tc":["分線","只看這一個選擇"]},{"id":"sq","zh":["苏晴","晴天面包"],"en":["Su Qing","Sunny Day Bakery"],"tc":["蘇晴","晴天麵包"]},{"id":"sn","zh":["沈念","拾光书店"],"en":["Shen Nian","Shiguang Bookstore"],"tc":["沈念","拾光書店"]},{"id":"zx","zh":["许知夏","石桥"],"en":["Xu Zhixia","The stone bridge"],"tc":["許知夏","石橋"]}],"nodes":[{"ch":1,"lane":"split","zh":["暴雨夜，拿哪把伞",[["拿起黄伞——去「晴天面包」","苏晴线"],["拿起黑伞——去「拾光书店」","沈念线"],["拿起透明伞——去石桥","许知夏线"]]],"en":["Storm night: which umbrella",[["Take the yellow umbrella — go to Sunny Day Bakery","Su Qing route"],["Take the black umbrella — go to Shiguang Bookstore","Shen Nian route"],["Take the clear umbrella — go to the stone bridge","Xu Zhixia route"]]],"p":{"sq":0,"sn":1,"zx":2},"tc":["暴雨夜，拿哪把傘",[["拿起黃傘——去「晴天麵包」","蘇晴線"],["拿起黑傘——去「拾光書店」","沈念線"],["拿起透明傘——去石橋","許知夏線"]]]},{"ch":0,"lane":"sq","zh":["初见苏晴",[["实话实说：「是。我是负责设计方案的建筑师。」","结尾多一段回忆"],["含糊过去",""]]],"en":["Meeting Su Qing",[["Tell the truth: “Yes. I'm the architect in charge of the design.”","Adds a memory to the ending"],["Dodge the question",""]]],"p":{"sq":"r0"},"tc":["初見蘇晴",[["實話實說：「是。我是負責設計方案的建築師。」","結尾多一段回憶"],["含糊過去",""]]]},{"ch":4,"lane":"sq","zh":["张伯和那堵墙",[["什么都不说，坐到他旁边的台阶上","张伯会记得"],["把锤子递给苏晴：「这是你爸的墙。第一下，你来。」",""]]],"en":["Uncle Zhang and the wall",[["Say nothing, and sit down on the step beside him","Uncle Zhang remembers"],["Hand the hammer to Su Qing: “This is your dad's wall. You take the first swing.”",""]]],"p":{"sq":"r0"},"tc":["張伯和那堵牆",[["什麼都不說，坐到他旁邊的臺階上","張伯會記得"],["把錘子遞給蘇晴：「這是你爸的牆。第一下，你來。」",""]]]},{"ch":5,"lane":"sq","zh":["评审会",[["把话筒递给台下的街坊","街坊自己说话"],["讲清楚：他们签字，是因为没有别的路",""]]],"en":["The review hearing",[["Pass the microphone to the neighbors in the audience","The neighbors speak for themselves"],["Explain it yourself",""]]],"p":{"sq":"r0"},"tc":["評審會",[["把話筒遞給臺下的街坊","街坊自己說話"],["講清楚：他們簽字，是因為沒有別的路",""]]]},{"ch":0,"lane":"sn","zh":["第一次见沈念",[["去巷口的便利店，给她买一杯热咖啡","她会记得这杯咖啡"],["不去",""]]],"en":["First time with Shen Nian",[["Go to the convenience store at the end of the lane and buy her a hot coffee","She remembers the coffee"],["Don't go",""]]],"p":{"sn":"r0"},"tc":["第一次見沈念",[["去巷口的便利店，給她買一杯熱咖啡","她會記得這杯咖啡"],["不去",""]]]},{"ch":2,"lane":"sn","zh":["借伞簿、复查那天",[["「雨停了就还。」再去医院门口等她","结尾会在借伞簿上写「已还」"],["别的回答",""]]],"en":["The umbrella ledger, the check-up",[["“When the rain stops, I'll return it.” Then wait outside the hospital","The ending marks the ledger “returned”"],["Other answers",""]]],"p":{"sn":"r0"},"tc":["借傘簿、複查那天",[["「雨停了就還。」再去醫院門口等她","結尾會在借傘簿上寫「已還」"],["別的回答",""]]]},{"ch":3,"lane":"sn","zh":["她的清单",[["在清单最后，添上一条","「十三、明年，全部再做一遍」"],["不添",""]]],"en":["Her list",[["Add one more item at the end of the list","“13. Next year, do it all again”"],["Don't add one",""]]],"p":{"sn":"r0"},"tc":["她的清單",[["在清單最後，添上一條","「十三、明年，全部再做一遍」"],["不添",""]]]},{"ch":4,"lane":"sn","zh":["订婚宴、婚礼",[["「你看着我。再说一遍。」/ 穿过马路，走到台阶下面","两处都会回到结局"],["一言不发 / 站在马路对面",""]]],"en":["Engagement banquet, the wedding",[["“Look at me. Say it again.” / Cross the street to the foot of the steps","Both come back in the ending"],["Stay silent / stay across the street",""]]],"p":{"sn":"r0"},"tc":["訂婚宴、婚禮",[["「你看著我。再說一遍。」/ 穿過馬路，走到臺階下面","兩處都會回到結局"],["一言不發 / 站在馬路對面",""]]]},{"ch":0,"lane":"zx","zh":["重逢许知夏",[["「……'夏天'，你一点都没变。」（叫她大学时的外号）","她会笑"],["「好久不见，许知夏。」",""]]],"en":["Seeing Xu Zhixia again",[["“…‘Summer.’ You haven't changed a bit.” (Call her by her college nickname)","She smiles"],["“Long time no see, Xu Zhixia.”",""]]],"p":{"zx":"r0"},"tc":["重逢許知夏",[["「……'夏天'，你一點都沒變。」（叫她大學時的外號）","她會笑"],["「好久不見，許知夏。」",""]]]},{"ch":2,"lane":"zx","zh":["采访、图书馆台阶",[["「不在了。大部分，会拆。」/ 这一次，看着镜头","说实话，也不再躲开"],["「我在想办法」/ 像当年一样看天",""]]],"en":["The interview, the library steps",[["“No. Most of it will be torn down.” / This time, look at the camera","Honest, and no longer looking away"],["“I'm working on it” / look at the sky like before",""]]],"p":{"zx":"r0"},"tc":["採訪、圖書館臺階",[["「不在了。大部分，會拆。」/ 這一次，看著鏡頭","說實話，也不再躲開"],["「我在想辦法」/ 像當年一樣看天",""]]]},{"ch":3,"lane":"zx","zh":["那张机票",[["「买过一张机票。没有去。」再问她「你想去吗？」","让她自己决定"],["不承认 / 直接说「你去」",""]]],"en":["The plane ticket",[["“I bought a plane ticket once. I didn't go.” Then ask, “Do you want to go?”","Let her decide"],["Deny it / just tell her to go",""]]],"p":{"zx":"r0"},"tc":["那張機票",[["「買過一張機票。沒有去。」再問她「你想去嗎？」","讓她自己決定"],["不承認 / 直接說「你去」",""]]]},{"ch":5,"lane":"zx","zh":["火车站",[["握紧伞柄：「我留着。」","透明伞会回到结局"],["把伞还给她",""]]],"en":["The train station",[["Grip the handle: “I'm keeping it.”","The clear umbrella returns in the ending"],["Give the umbrella back",""]]],"p":{"zx":"r0"},"tc":["火車站",[["握緊傘柄：「我留著。」","透明傘會回到結局"],["把傘還給她",""]]]}],"lede":{"zh":{"sq":"第二章暴雨夜拿黄伞，就进苏晴线。线里只有一个结局，不会选错。","sn":"第二章暴雨夜拿黑伞，就进沈念线。线里只有一个结局，不会选错。","zx":"第二章暴雨夜拿透明伞，就进许知夏线。线里只有一个结局，不会选错。"},"en":{"sq":"Take the yellow umbrella on storm night and you're on Su Qing's route. There's only one ending on the route, so you can't go wrong.","sn":"Take the black umbrella on storm night and you're on Shen Nian's route. There's only one ending on the route, so you can't go wrong.","zx":"Take the clear umbrella on storm night and you're on Xu Zhixia's route. There's only one ending on the route, so you can't go wrong."},"tc":{"sq":"第二章暴雨夜拿黃傘，就進蘇晴線。線裡只有一個結局，不會選錯。","sn":"第二章暴雨夜拿黑傘，就進沈念線。線裡只有一個結局，不會選錯。","zx":"第二章暴雨夜拿透明傘，就進許知夏線。線裡只有一個結局，不會選錯。"}},"tables":[{"zh":{"t":"最快的全收集","l":"","head":["步骤","做什么"],"rows":[["1","第一、二章随意"],["2","在第二章末「暴雨夜」拿伞之前存档"],["3","读档三次，黄伞、黑伞、透明伞各走一遍"],["4","回到故事页，打开「青梧巷・十年后」"]]},"en":{"t":"Fastest full collection","l":"","head":["Step","What to do"],"rows":[["1","Play Chapters 1 and 2 however you like"],["2","Save before taking an umbrella on storm night, end of Chapter 2"],["3","Load three times: yellow, black, clear"],["4","Back on the story page, open Qingwu Lane, Ten Years Later"]]},"tc":{"t":"最快的全收集","l":"","head":["步驟","做什麼"],"rows":[["1","第一、二章隨意"],["2","在第二章末「暴雨夜」拿傘之前存檔"],["3","讀檔三次，黃傘、黑傘、透明傘各走一遍"],["4","回到故事頁，打開「青梧巷・十年後」"]]}}],"steps":{"zh":{"own":{"sq":[["#1"],["初见苏晴：实话实说「是。我是负责设计方案的建筑师。」"],["#2"],["暴雨夜：拿起黄伞——去「晴天面包」",1],["#5"],["张伯：什么都不说，坐到他旁边的台阶上"],["#6"],["评审会：把话筒递给台下的街坊"]],"sn":[["#1"],["去巷口的便利店，给她买一杯热咖啡"],["#2"],["暴雨夜：拿起黑伞——去「拾光书店」",1],["#3"],["借伞簿：「雨停了就还。」"],["复查那天：买一杯便利店的咖啡，去医院门口等"],["#4"],["清单：在清单最后，添上一条"],["#5"],["订婚宴：「你看着我。再说一遍。」"],["#6"],["婚礼：穿过马路，走到台阶下面"]],"zx":[["#1"],["「……'夏天'，你一点都没变。」（叫她大学时的外号）"],["#2"],["暴雨夜：拿起透明伞——去石桥",1],["#3"],["采访：「不在了。大部分，会拆。」"],["图书馆台阶：这一次，看着镜头"],["#4"],["「买过一张机票。没有去。」"],["「你想去吗？」"],["#6"],["火车站：握紧伞柄「我留着。」"]]}},"en":{"own":{"sq":[["#1"],["Meeting Su Qing: “Yes. I'm the architect in charge of the design.”"],["#2"],["Storm night: take the yellow umbrella — go to Sunny Day Bakery",1],["#5"],["Uncle Zhang: say nothing, and sit down on the step beside him"],["#6"],["Review hearing: pass the microphone to the neighbors in the audience"]],"sn":[["#1"],["Buy her a hot coffee at the convenience store"],["#2"],["Storm night: take the black umbrella — go to Shiguang Bookstore",1],["#3"],["Umbrella ledger: “When the rain stops, I'll return it.”"],["Check-up day: buy a coffee and wait outside the hospital"],["#4"],["Her list: add one more item at the end"],["#5"],["Engagement banquet: “Look at me. Say it again.”"],["#6"],["The wedding: cross the street and walk to the foot of the steps"]],"zx":[["#1"],["“…‘Summer.’ You haven't changed a bit.”"],["#2"],["Storm night: take the clear umbrella — go to the stone bridge",1],["#3"],["Interview: “No. Most of it will be torn down.”"],["Library steps: this time, look at the camera"],["#4"],["“I bought a plane ticket once. I didn't go.”"],["“Do you want to go?”"],["#6"],["Train station: grip the handle, “I'm keeping it.”"]]}},"tc":{"own":{"sq":[["#1"],["初見蘇晴：實話實說「是。我是負責設計方案的建築師。」"],["#2"],["暴雨夜：拿起黃傘——去「晴天麵包」",1],["#5"],["張伯：什麼都不說，坐到他旁邊的臺階上"],["#6"],["評審會：把話筒遞給臺下的街坊"]],"sn":[["#1"],["去巷口的便利店，給她買一杯熱咖啡"],["#2"],["暴雨夜：拿起黑傘——去「拾光書店」",1],["#3"],["借傘簿：「雨停了就還。」"],["複查那天：買一杯便利店的咖啡，去醫院門口等"],["#4"],["清單：在清單最後，添上一條"],["#5"],["訂婚宴：「你看著我。再說一遍。」"],["#6"],["婚禮：穿過馬路，走到臺階下面"]],"zx":[["#1"],["「……'夏天'，你一點都沒變。」（叫她大學時的外號）"],["#2"],["暴雨夜：拿起透明傘——去石橋",1],["#3"],["採訪：「不在了。大部分，會拆。」"],["圖書館臺階：這一次，看著鏡頭"],["#4"],["「買過一張機票。沒有去。」"],["「你想去嗎？」"],["#6"],["火車站：握緊傘柄「我留著。」"]]}}}};
+const UI={
+ zh:{brand:"<a href=\"./\"><b>叙界 Narra</b> ・ 全结局攻略</a>",lockN:"？？？",lockC:"隐藏结局。不怕剧透的话，点开看。",lockB:"点开 ›",mapT:e=>"路线图：走到「"+e+"」",offNote:" 灰掉的格子，这个结局选什么都不影响；只有框线的是推荐，不选也行。点任意一格看全部选项。",expand:["展开全部选项","只看要选的"],any:"这个结局选哪个都行",more:n=>"全部 "+n+" 项",gval:v=>"照这条路线："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色编号是关键的一步。其余照着选更稳，但不是必须。",chSep:"　",foot:"路线按剧本的结局判定倒推，并用可达性测试实走核对过。游戏里看过一个结局后，故事页的「？？？」也能点开看提示。"},
+ tc:{brand:"<a href=\"./\"><b>敘界 Narra</b> ・ 全結局攻略</a>",lockN:"？？？",lockC:"隱藏結局。不怕劇透的話，點開看。",lockB:"點開 ›",mapT:e=>"路線圖：走到「"+e+"」",offNote:" 灰掉的格子，這個結局選什麼都不影響；只有框線的是推薦，不選也行。點任意一格看全部選項。",expand:["展開全部選項","只看要選的"],any:"這個結局選哪個都行",more:n=>"全部 "+n+" 項",gval:v=>"照這條路線："+v,stepT:e=>"逐步攻略：「"+e+"」",stepL:"亮色編號是關鍵的一步。其餘照著選更穩，但不是必須。",chSep:"　",foot:"路線按劇本的結局判定倒推，並用可達性測試實走核對過。遊戲裡看過一個結局後，故事頁的「？？？」也能點開看提示。"},
+ en:{brand:"<a href=\"./\"><b>Narra</b> · Every Ending Guide</a>",lockN:"???",lockC:"Hidden ending. Open it if you don't mind spoilers.",lockB:"Reveal ›",mapT:e=>"Route map: "+e,offNote:" Greyed-out cells don't matter for this ending; outlined picks are recommended but optional. Tap any cell to see every option.",expand:["Show all options","Show only the picks"],any:"Any option works for this ending",more:n=>"all "+n,gval:v=>"On this route: "+v,stepT:e=>"Step by step: "+e,stepL:"Highlighted numbers are the key steps. The rest make the run safer but aren't required.",chSep:": ",foot:"Routes are worked back from the game's ending checks and verified by an automated playthrough. After you've seen one ending, the ??? on the story page in the game also opens a hint."}
+};
+const HKEY="narra_hid_"+STORY.id;
+const hasHid=STORY.ends.some(e=>e.hid);
+document.documentElement.style.setProperty("--acc",STORY.accent);
+let L=(navigator.language||"zh").toLowerCase();L=L.startsWith("zh")?(/tw|hk|mo|hant/.test(L)?"tc":"zh"):"en";
+let cur=STORY.start||STORY.ends[0].id,open=!hasHid,all=false;const opened=new Set();
+try{const s=localStorage.getItem("narra_guide_lang");if(UI[s])L=s;if(localStorage.getItem(HKEY)==="1")open=true}catch(e){}
+/* 从游戏里打开时网址带 #zh-Hans / #zh-Hant / #en，跟游戏语言走 */
+{const h={"#zh-Hans":"zh","#zh-Hant":"tc","#en":"en"}[location.hash];if(h)L=h}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const U=()=>UI[L],T=o=>o[L];
+const endName=id=>T(STORY.ends.find(e=>e.id===id))[0];
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const NCH=STORY.ch.zh.length;
+function renderEnds(){
+ $("ends").innerHTML=STORY.ends.map(e=>{const locked=e.hid&&!open;
+  return `<button class="end${e.hid?" hid":""}" data-id="${e.id}" aria-pressed="${cur===e.id}">`+
+  (locked?`<span class="n">${U().lockN}</span><span class="c">${esc(U().lockC)}</span><span class="lock">${esc(U().lockB)}</span>`
+  :`<span class="n">${esc(T(e)[0])}</span><span class="c">${esc(T(e)[1])}</span>`)+`</button>`}).join("");
+ $("ends").querySelectorAll(".end").forEach(b=>b.onclick=()=>{const e=STORY.ends.find(x=>x.id===b.dataset.id);
+  if(e.hid&&!open){open=true;save(HKEY,"1")}cur=e.id;render()});
+}
+function nodeHTML(n,k,tag){
+    const p0=n.p[cur],rec=typeof p0==="string"&&p0[0]==="r",p=rec?+p0.slice(1):p0,rel=p0!==undefined,[t,opts]=T(n),full=all||opened.has(k);
+    const shown=opts.map((o,i)=>[o,i]).filter(([o,i])=>full||(rel&&p===i));
+    let body=shown.map(([o,i])=>{let cls="opt";if(p===i)cls+=" on"+(rec?" rec":"");else if(rel&&p!=="any"&&!rec)cls+=" no";
+     let note=o[1]||"";if(n.hidNote&&n.hidNote.includes(i)&&!open)note="";return `<div class="${cls}">${esc(o[0])}${note?`<i>${esc(note)}</i>`:""}</div>`}).join("");
+    if(p==="any"&&!full)body+=`<div class="opt any">${esc(U().any)}</div>`;
+    return `<button class="node ${rel?"on":"off"}" data-k="${k}" aria-expanded="${full}"><h3><span style="color:inherit;white-space:normal;font-weight:inherit">${tag}${esc(t)}</span><span>${full?"▴":esc(U().more(opts.length))+" ▾"}</span></h3>${body}</button>`}
+function renderMap(){
+ const lanes=STORY.lanes.filter(l=>!l.hid||open);
+ $("map").style.gridTemplateColumns=`96px repeat(${NCH},minmax(0,1fr))`;
+ let h=`<div class="ch" style="border-left:0"></div>`+T(STORY.ch).map(c=>`<div class="ch">${esc(c[0])}<b>${esc(c[1])}</b></div>`).join("");
+ lanes.forEach((ln,li)=>{const last=li===lanes.length-1?" lastrow":"";
+  h+=`<div class="lane${last}"><b>${esc(T(ln)[0])}</b>${esc(T(ln)[1])}</div>`;
+  for(let c=0;c<NCH;c++){
+   const ns=STORY.nodes.map((n,k)=>[n,k]).filter(([n])=>n.ch===c&&n.lane===ln.id);
+   h+=`<div class="cell${ns.length?" has":""}${last}">`+ns.map(([n,k])=>nodeHTML(n,k,"")).join("")+`</div>`;
+  }});
+ $("map").innerHTML=h;
+ /* 手机：按章节顺序排，同一章里按线索顺序，每格前面标是哪条线 */
+ let m="";
+ for(let c=0;c<NCH;c++){
+  const ns=[];lanes.forEach(ln=>STORY.nodes.forEach((n,k)=>{if(n.ch===c&&n.lane===ln.id)ns.push([n,k,ln])}));
+  if(!ns.length)continue;
+  m+=`<div class="mch">${esc(T(STORY.ch)[c][0])}<b>${esc(T(STORY.ch)[c][1])}</b></div>`+ns.map(([n,k,ln])=>nodeHTML(n,k,`<span class="lt">${esc(T(ln)[0])}</span>`)).join("");
+ }
+ $("mapm").innerHTML=m;
+ document.querySelectorAll("#map .node,#mapm .node").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;opened.has(k)?opened.delete(k):opened.add(k);renderMap()});
+ $("mapTitle").textContent=U().mapT(endName(cur));
+ $("mapLede").textContent=(T(STORY.lede)[cur]||"")+U().offNote;
+ $("expand").textContent=U().expand[all?1:0];
+}
+function stepsFor(){const S=T(STORY.steps);if(S.own&&S.own[cur])return S.own[cur];
+ const ov=(S.over&&S.over[cur])||{};
+ return S.base.filter(s=>!(s[2]&&ov[s[2]]===null)).map(s=>s[2]&&ov[s[2]]?ov[s[2]]:s);}
+function renderSide(){
+ $("stepTitle").textContent=U().stepT(endName(cur));$("stepLede").textContent=U().stepL;
+ $("steps").innerHTML=stepsFor().map(s=>s[0][0]==="#"?`<div class="chh">${esc(T(STORY.ch)[+s[0].slice(1)-1].join(U().chSep))}</div>`:`<li class="${s[1]?"key":""}">${esc(s[0])}</li>`).join("");
+ let h="";
+ (STORY.meters||[]).forEach(m=>{const t=T(m),v=m.vals[cur],max=m.max,seg=m.seg||5;
+  h+=`<div class="card"><h2>${esc(t.t)}</h2><p class="lede" style="margin:0">${esc(t.l)}</p>`;
+  if(v!==undefined&&v!==null){h+=`<div class="gauge" style="grid-template-columns:repeat(${seg},minmax(0,1fr))">`+Array.from({length:seg},(_,i)=>`<span class="${(i+1)*max/seg<=v+1e-9?"f":""}"></span>`).join("")+`</div><div class="gnote"><span>${esc(U().gval(v))}</span><span>${esc(t.need||"")}</span><span>${max}</span></div>`}
+  h+=`<ul class="tl">`+t.items.map(x=>`<li><span>${esc(x[0])}</span><span class="v ${x[1]>0?"up":"dn"}">${typeof x[1]==="number"?(x[1]>0?"+":"−")+Math.abs(x[1]):esc(x[1])}</span></li>`).join("")+`</ul></div>`});
+ (STORY.tables||[]).forEach(tb=>{if(tb.hid&&!open)return;const t=T(tb);
+  h+=`<div class="card"><h2>${esc(t.t)}</h2>${t.l?`<p class="lede" style="margin:0">${esc(t.l)}</p>`:""}<div class="scroll"><table class="stack"><thead><tr>${t.head.map(x=>`<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>`+
+  t.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${esc(t.head[i])}">${esc(c)}</td>`).join("")}</tr>`).join("")+`</tbody></table></div></div>`});
+ $("side").innerHTML=h;$("lower").classList.toggle("solo",!h);
+}
+function render(){
+ document.documentElement.lang={zh:"zh-CN",tc:"zh-TW",en:"en"}[L];
+ document.title=T(STORY.ui).title+(L==="en"?": Every Ending Guide":"　全結局攻略".replace("結",L==="zh"?"结":"結"));
+ document.body.classList.toggle("hidmode",!!(STORY.ends.find(e=>e.id===cur)||{}).hid);
+ $("brand").innerHTML=U().brand;$("title").textContent=T(STORY.ui).title;$("sub").textContent=T(STORY.ui).sub;$("foot").textContent=U().foot;
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ renderEnds();renderMap();renderSide();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;save("narra_guide_lang",L);render()});
+$("expand").onclick=()=>{all=!all;opened.clear();renderMap()};
+render();
+}
+</script>
+</body>
+</html>
